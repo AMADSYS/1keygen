@@ -330,7 +330,7 @@ tool,inclOther,Other locked lists exported with it: {0},一緒に書き出され
 tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,この翻訳は AI が作成したもので、修正が必要な箇所があるかもしれません。言語メニューから英語に切り替えられます。
 landing,cand,Release candidate for review. Not the public release yet.,レビュー用のリリース候補版です。まだ公開版ではありません。
 landing,navHow,How it works,しくみ
-landing,navCheck,Check it yourself,自分で確かめる
+landing,navCheck,Use it offline,オフラインで使う
 landing,themeAria,Switch between light and dark,ライトとダークを切り替え
 landing,langA,Language,言語
 landing,h1a,One sentence.,ひとつの文。
@@ -378,13 +378,14 @@ landing,knowT,Know this before you start,始める前に知っておくこと
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",文を忘れると、そこから作ったすべての鍵が失われます。私たちを含め、誰にも復元できません。
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.",あなたの文を知った人は、あなたの鍵をすべて作れます。チャット、メール、メモには決して入力しないでください。
 landing,k3,Use a different sentence for disks than for passwords.,ディスクにはパスワードとは別の文を使ってください。
-landing,chkT,Check it yourself,自分で確かめる
-landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.",このツールは、中身を読める 1 つのファイルです。インターネットなしで動作し、受け取ったコピーが私たちの公開したものと同じかどうかを確かめられます。
+landing,chkT,Use it offline,オフラインで使う
+landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.",1keygen は小さなファイル 1 つです。一度ダウンロードすれば、どの端末でもインターネットなしで使えます。
+landing,dlBtn,Download from GitHub,GitHub からダウンロード
+landing,verT,Verify your copy,コピーを検証する
 landing,fpL,SHA-256 of the tool file (1keygen.html),ツールファイル（1keygen.html）の SHA-256
-landing,c1,Download the tool file (1keygen.html).,ツールファイル（1keygen.html）をダウンロードします。
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,ダウンロードしたファイルの SHA-256 を計算し、上のフィンガープリントと比べます。
 landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",ツール内の「ツール」で「このコピーを検証」を選びます。公開テスト用の鍵を 12 個作り、照合します。
-landing,later,The offline version and the written method will be published on GitHub with the public release.,オフライン版と方式の説明書は、公開版と同時に GitHub で公開します。
+landing,later,Ideas and corrections are welcome there too.,ご意見や修正もそちらで受け付けています。
 landing,by,A public tool from,公開ツール。提供:
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.",方式 1.0。同じ入力からは、どの端末でもいつも同じ鍵ができます。
 landing,vid1T,"Why 1keygen, in 30 seconds",なぜ 1keygen か、30 秒で
@@ -392,4 +393,4 @@ landing,vid2T,"Watch it used, step by step · 90 seconds",使い方を順を追�
 landing,vidPlay,Play the video,動画を再生
 landing,vidOpen,Watch on YouTube,YouTube で見る
 landing,priv,No cookies and no tracking script in the tool.,ツールには Cookie も追跡スクリプトもありません。
-landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,この翻訳は AI が作成したもので、修正が必要な箇所があるかもしれません。言語メニューから英語に切り替えられます。
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,この翻訳は AI が作成したもので、修正が必要な箇所があるかもしれません。言語メニューから英語に切り替えられます。 修正は GitHub で受け付けています。

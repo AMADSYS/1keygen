@@ -330,7 +330,7 @@ tool,inclOther,Other locked lists exported with it: {0},一同匯出的其他已
 tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,此譯文由 AI 產生，個別地方可能需要修正。你可以在語言選單中切換到英文。
 landing,cand,Release candidate for review. Not the public release yet.,供審閱的候選版本，尚非正式公開版本。
 landing,navHow,How it works,工作原理
-landing,navCheck,Check it yourself,自己驗證
+landing,navCheck,Use it offline,離線使用
 landing,themeAria,Switch between light and dark,切換淺色和深色
 landing,langA,Language,語言
 landing,h1a,One sentence.,一句話。
@@ -378,13 +378,14 @@ landing,knowT,Know this before you start,開始之前請了解
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",如果你忘了自己的句子，由它生成的所有金鑰都會丟失。包括我們在內，沒有人能找回。
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.",任何知道你句子的人都能生成你的全部金鑰。絕不要把它輸入聊天、郵件或備忘錄。
 landing,k3,Use a different sentence for disks than for passwords.,磁碟請使用與密碼不同的句子。
-landing,chkT,Check it yourself,自己驗證
-landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.",這個工具是一個可以直接閱讀的檔案。它完全不需要聯網，你還可以驗證收到的副本就是我們釋出的那一份。
+landing,chkT,Use it offline,離線使用
+landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.",1keygen 只是一個小檔案。下載一次，就能在任何裝置上無需連網使用。
+landing,dlBtn,Download from GitHub,從 GitHub 下載
+landing,verT,Verify your copy,驗證您的副本
 landing,fpL,SHA-256 of the tool file (1keygen.html),工具檔案（1keygen.html）的 SHA-256
-landing,c1,Download the tool file (1keygen.html).,下載工具檔案（1keygen.html）。
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,計算所下載檔案的 SHA-256，並與上面的指紋比對。
 landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",在工具內的「工具」中選擇「檢查這份副本」：它會生成 12 個公開的測試金鑰並進行比對。
-landing,later,The offline version and the written method will be published on GitHub with the public release.,離線版本和書面的方法說明將隨正式公開版本一同釋出在 GitHub 上。
+landing,later,Ideas and corrections are welcome there too.,也歡迎在那裡提交想法和更正。
 landing,by,A public tool from,公開工具，出自
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.",方法 1.0。相同的輸入在任何裝置上總是得到相同的金鑰。
 landing,vid1T,"Why 1keygen, in 30 seconds",為什麼用 1keygen，30 秒看懂
@@ -392,4 +393,4 @@ landing,vid2T,"Watch it used, step by step · 90 seconds",一步一步看怎麼�
 landing,vidPlay,Play the video,播放影片
 landing,vidOpen,Watch on YouTube,在 YouTube 上觀看
 landing,priv,No cookies and no tracking script in the tool.,工具中沒有 Cookie，也沒有追蹤指令碼。
-landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,此譯文由 AI 產生，個別地方可能需要修正。你可以在語言選單中切換到英文。
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,此譯文由 AI 產生，個別地方可能需要修正。你可以在語言選單中切換到英文。 歡迎在 GitHub 上提交更正。

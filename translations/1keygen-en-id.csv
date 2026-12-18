@@ -330,7 +330,7 @@ tool,inclOther,Other locked lists exported with it: {0},Daftar terkunci lain yan
 tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Terjemahan ini dibuat oleh AI dan mungkin perlu perbaikan di beberapa bagian. Anda dapat beralih ke bahasa Inggris dari menu bahasa.
 landing,cand,Release candidate for review. Not the public release yet.,Versi kandidat untuk ditinjau. Belum rilis publik.
 landing,navHow,How it works,Cara kerjanya
-landing,navCheck,Check it yourself,Periksa sendiri
+landing,navCheck,Use it offline,Gunakan secara offline
 landing,themeAria,Switch between light and dark,Ganti antara terang dan gelap
 landing,langA,Language,Bahasa
 landing,h1a,One sentence.,Satu kalimat.
@@ -378,13 +378,14 @@ landing,knowT,Know this before you start,Ketahui ini sebelum mulai
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.","Jika Anda lupa kalimat Anda, semua kunci yang dibuat darinya hilang. Tidak ada yang bisa memulihkannya, termasuk kami."
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","Siapa pun yang mengetahui kalimat Anda dapat membuat semua kunci Anda. Jangan pernah mengetiknya di obrolan, email, atau catatan."
 landing,k3,Use a different sentence for disks than for passwords.,Gunakan kalimat yang berbeda untuk disk dan untuk kata sandi.
-landing,chkT,Check it yourself,Periksa sendiri
-landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","Alat ini adalah satu berkas yang bisa dibaca. Alat ini bekerja tanpa internet sama sekali, dan Anda bisa memeriksa bahwa salinan yang Anda terima adalah yang kami terbitkan."
+landing,chkT,Use it offline,Gunakan secara offline
+landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.","1keygen adalah satu file kecil. Unduh sekali dan ia berfungsi tanpa internet, di perangkat apa pun."
+landing,dlBtn,Download from GitHub,Unduh dari GitHub
+landing,verT,Verify your copy,Verifikasi salinan Anda
 landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 berkas alat (1keygen.html)
-landing,c1,Download the tool file (1keygen.html).,Unduh berkas alat (1keygen.html).
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,Hitung SHA-256 berkas yang diunduh dan bandingkan dengan sidik jari di atas.
 landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.","Di bagian Alat dalam alat ini, pilih “Periksa salinan ini”: alat membuat 12 kunci uji publik dan membandingkannya."
-landing,later,The offline version and the written method will be published on GitHub with the public release.,Versi offline dan metode tertulis akan diterbitkan di GitHub bersama rilis publik.
+landing,later,Ideas and corrections are welcome there too.,Ide dan koreksi juga dipersilakan di sana.
 landing,by,A public tool from,Alat publik dari
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.","Metode 1.0. Masukan yang sama selalu menghasilkan kunci yang sama, di perangkat mana pun."
 landing,vid1T,"Why 1keygen, in 30 seconds","Mengapa 1keygen, dalam 30 detik"
@@ -392,4 +393,4 @@ landing,vid2T,"Watch it used, step by step · 90 seconds","Lihat cara pakainya, 
 landing,vidPlay,Play the video,Putar video
 landing,vidOpen,Watch on YouTube,Tonton di YouTube
 landing,priv,No cookies and no tracking script in the tool.,Tanpa cookie dan tanpa skrip pelacak di alat ini.
-landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Terjemahan ini dibuat oleh AI dan mungkin perlu perbaikan di beberapa bagian. Anda dapat beralih ke bahasa Inggris dari menu bahasa.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,Terjemahan ini dibuat oleh AI dan mungkin perlu perbaikan di beberapa bagian. Anda dapat beralih ke bahasa Inggris dari menu bahasa. Koreksi dipersilakan di GitHub.

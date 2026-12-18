@@ -330,7 +330,7 @@ tool,inclOther,Other locked lists exported with it: {0},"Weitere gesperrte Liste
 tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Diese Übersetzung wurde von einer KI erstellt und kann stellenweise Korrekturen brauchen. Du kannst über das Sprachmenü zu Englisch wechseln.
 landing,cand,Release candidate for review. Not the public release yet.,Vorabversion zur Prüfung. Noch nicht die öffentliche Version.
 landing,navHow,How it works,So funktioniert es
-landing,navCheck,Check it yourself,Selbst prüfen
+landing,navCheck,Use it offline,Offline nutzen
 landing,themeAria,Switch between light and dark,Zwischen hell und dunkel wechseln
 landing,langA,Language,Sprache
 landing,h1a,One sentence.,Ein Satz.
@@ -378,13 +378,14 @@ landing,knowT,Know this before you start,Das solltest du vorher wissen
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.","Wenn du deinen Satz vergisst, ist jeder daraus erzeugte Schlüssel verloren. Niemand kann ihn wiederherstellen, auch wir nicht."
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","Wer deinen Satz erfährt, kann alle deine Schlüssel erzeugen. Tippe ihn nie in einen Chat, eine E-Mail oder eine Notiz."
 landing,k3,Use a different sentence for disks than for passwords.,Verwende für Laufwerke einen anderen Satz als für Passwörter.
-landing,chkT,Check it yourself,Selbst prüfen
-landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","Das Werkzeug ist eine einzige lesbare Datei. Es funktioniert ganz ohne Internet, und du kannst prüfen, ob die erhaltene Kopie die von uns veröffentlichte ist."
+landing,chkT,Use it offline,Offline nutzen
+landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.","1keygen ist eine einzige kleine Datei. Einmal herunterladen, und es funktioniert ohne Internet auf jedem Gerät."
+landing,dlBtn,Download from GitHub,Von GitHub herunterladen
+landing,verT,Verify your copy,Kopie überprüfen
 landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 der Werkzeugdatei (1keygen.html)
-landing,c1,Download the tool file (1keygen.html).,Lade die Werkzeugdatei herunter (1keygen.html).
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,Berechne den SHA-256 der heruntergeladenen Datei und vergleiche ihn mit dem Fingerabdruck oben.
 landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",Wähle im Werkzeug unter Werkzeuge „Diese Kopie prüfen“: Es erzeugt 12 öffentliche Testschlüssel und vergleicht sie.
-landing,later,The offline version and the written method will be published on GitHub with the public release.,Die Offline-Version und die schriftliche Methode werden mit der öffentlichen Version auf GitHub veröffentlicht.
+landing,later,Ideas and corrections are welcome there too.,Ideen und Korrekturen sind dort ebenfalls willkommen.
 landing,by,A public tool from,Ein öffentliches Werkzeug von
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.","Methode 1.0. Dieselben Eingaben ergeben immer denselben Schlüssel, auf jedem Gerät."
 landing,vid1T,"Why 1keygen, in 30 seconds","Warum 1keygen, in 30 Sekunden"
@@ -392,4 +393,4 @@ landing,vid2T,"Watch it used, step by step · 90 seconds",Schritt für Schritt a
 landing,vidPlay,Play the video,Video abspielen
 landing,vidOpen,Watch on YouTube,Auf YouTube ansehen
 landing,priv,No cookies and no tracking script in the tool.,Keine Cookies und kein Tracking-Skript im Werkzeug.
-landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Diese Übersetzung wurde von einer KI erstellt und kann stellenweise Korrekturen brauchen. Du kannst über das Sprachmenü zu Englisch wechseln.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,Diese Übersetzung wurde von einer KI erstellt und kann stellenweise Korrekturen brauchen. Du kannst über das Sprachmenü zu Englisch wechseln. Korrekturen sind auf GitHub willkommen.

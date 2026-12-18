@@ -330,7 +330,7 @@ tool,inclOther,Other locked lists exported with it: {0},รายการที
 tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,คำแปลนี้จัดทำโดย AI และอาจต้องแก้ไขในบางจุด คุณสลับเป็นภาษาอังกฤษได้จากเมนูภาษา
 landing,cand,Release candidate for review. Not the public release yet.,รุ่นทดสอบก่อนเผยแพร่ สำหรับตรวจทาน ยังไม่ใช่รุ่นสาธารณะ
 landing,navHow,How it works,วิธีการทำงาน
-landing,navCheck,Check it yourself,ตรวจสอบด้วยตัวเอง
+landing,navCheck,Use it offline,ใช้งานแบบออฟไลน์
 landing,themeAria,Switch between light and dark,สลับระหว่างสว่างและมืด
 landing,langA,Language,ภาษา
 landing,h1a,One sentence.,ประโยคเดียว
@@ -378,13 +378,14 @@ landing,knowT,Know this before you start,ควรรู้เรื่องน
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",หากคุณลืมประโยค กุญแจทุกดอกที่สร้างจากมันจะหายไป ไม่มีใครกู้คืนได้ รวมถึงเราด้วย
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.",ใครก็ตามที่รู้ประโยคของคุณสร้างกุญแจของคุณได้ทุกดอก อย่าพิมพ์มันลงในแชต อีเมล หรือโน้ต
 landing,k3,Use a different sentence for disks than for passwords.,ใช้ประโยคสำหรับดิสก์ที่ต่างจากประโยคสำหรับรหัสผ่าน
-landing,chkT,Check it yourself,ตรวจสอบด้วยตัวเอง
-landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.",เครื่องมือนี้เป็นไฟล์เดียวที่อ่านได้ ใช้งานได้โดยไม่ต้องมีอินเทอร์เน็ตเลย และคุณตรวจได้ว่าสำเนาที่ได้รับเป็นฉบับที่เราเผยแพร่
+landing,chkT,Use it offline,ใช้งานแบบออฟไลน์
+landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.",1keygen เป็นไฟล์ขนาดเล็กเพียงไฟล์เดียว ดาวน์โหลดครั้งเดียวก็ใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต บนอุปกรณ์ใดก็ได้
+landing,dlBtn,Download from GitHub,ดาวน์โหลดจาก GitHub
+landing,verT,Verify your copy,ตรวจสอบสำเนาของคุณ
 landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 ของไฟล์เครื่องมือ (1keygen.html)
-landing,c1,Download the tool file (1keygen.html).,ดาวน์โหลดไฟล์เครื่องมือ (1keygen.html)
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,คำนวณ SHA-256 ของไฟล์ที่ดาวน์โหลด แล้วเทียบกับลายนิ้วมือด้านบน
 landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",ในเมนู เครื่องมือ ภายในเครื่องมือ เลือก “ตรวจสอบสำเนานี้”: มันสร้างกุญแจทดสอบสาธารณะ 12 ดอกแล้วเปรียบเทียบ
-landing,later,The offline version and the written method will be published on GitHub with the public release.,รุ่นออฟไลน์และเอกสารอธิบายวิธีจะเผยแพร่บน GitHub พร้อมกับรุ่นสาธารณะ
+landing,later,Ideas and corrections are welcome there too.,ยินดีรับข้อเสนอแนะและคำแก้ไขที่นั่นเช่นกัน
 landing,by,A public tool from,เครื่องมือสาธารณะจาก
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.",วิธี 1.0 ข้อมูลนำเข้าเดิมให้กุญแจเดิมเสมอ บนทุกอุปกรณ์
 landing,vid1T,"Why 1keygen, in 30 seconds",ทำไมต้อง 1keygen ใน 30 วินาที
@@ -392,4 +393,4 @@ landing,vid2T,"Watch it used, step by step · 90 seconds",ดูวิธีใ�
 landing,vidPlay,Play the video,เล่นวิดีโอ
 landing,vidOpen,Watch on YouTube,ดูบน YouTube
 landing,priv,No cookies and no tracking script in the tool.,เครื่องมือนี้ไม่มีคุกกี้และไม่มีสคริปต์ติดตาม
-landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,คำแปลนี้จัดทำโดย AI และอาจต้องแก้ไขในบางจุด คุณสลับเป็นภาษาอังกฤษได้จากเมนูภาษา
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,คำแปลนี้จัดทำโดย AI และอาจต้องแก้ไขในบางจุด คุณสลับเป็นภาษาอังกฤษได้จากเมนูภาษา ยินดีรับคำแก้ไขบน GitHub

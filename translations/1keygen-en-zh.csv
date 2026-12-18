@@ -330,7 +330,7 @@ tool,inclOther,Other locked lists exported with it: {0},一同导出的其他已
 tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,此译文由 AI 生成，个别地方可能需要修正。你可以在语言菜单中切换到英语。
 landing,cand,Release candidate for review. Not the public release yet.,供审阅的候选版本，尚非正式公开版本。
 landing,navHow,How it works,工作原理
-landing,navCheck,Check it yourself,自己验证
+landing,navCheck,Use it offline,离线使用
 landing,themeAria,Switch between light and dark,切换浅色和深色
 landing,langA,Language,语言
 landing,h1a,One sentence.,一句话。
@@ -378,13 +378,14 @@ landing,knowT,Know this before you start,开始之前请了解
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",如果你忘了自己的句子，由它生成的所有密钥都会丢失。包括我们在内，没有人能找回。
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.",任何知道你句子的人都能生成你的全部密钥。绝不要把它输入聊天、邮件或备忘录。
 landing,k3,Use a different sentence for disks than for passwords.,磁盘请使用与密码不同的句子。
-landing,chkT,Check it yourself,自己验证
-landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.",这个工具是一个可以直接阅读的文件。它完全不需要联网，你还可以验证收到的副本就是我们发布的那一份。
+landing,chkT,Use it offline,离线使用
+landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.",1keygen 只是一个小文件。下载一次，就能在任何设备上无需联网使用。
+landing,dlBtn,Download from GitHub,从 GitHub 下载
+landing,verT,Verify your copy,验证您的副本
 landing,fpL,SHA-256 of the tool file (1keygen.html),工具文件（1keygen.html）的 SHA-256
-landing,c1,Download the tool file (1keygen.html).,下载工具文件（1keygen.html）。
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,计算所下载文件的 SHA-256，并与上面的指纹比对。
 landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",在工具内的“工具”中选择“检查这份副本”：它会生成 12 个公开的测试密钥并进行比对。
-landing,later,The offline version and the written method will be published on GitHub with the public release.,离线版本和书面的方法说明将随正式公开版本一同发布在 GitHub 上。
+landing,later,Ideas and corrections are welcome there too.,也欢迎在那里提交想法和更正。
 landing,by,A public tool from,公开工具，出自
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.",方法 1.0。相同的输入在任何设备上总是得到相同的密钥。
 landing,vid1T,"Why 1keygen, in 30 seconds",为什么用 1keygen，30 秒看懂
@@ -392,4 +393,4 @@ landing,vid2T,"Watch it used, step by step · 90 seconds",一步一步看怎么�
 landing,vidPlay,Play the video,播放视频
 landing,vidOpen,Watch on YouTube,在 YouTube 上观看
 landing,priv,No cookies and no tracking script in the tool.,工具中没有 Cookie，也没有跟踪脚本。
-landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,此译文由 AI 生成，个别地方可能需要修正。你可以在语言菜单中切换到英语。
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,此译文由 AI 生成，个别地方可能需要修正。你可以在语言菜单中切换到英语。 欢迎在 GitHub 上提交更正。

@@ -330,7 +330,7 @@ tool,inclOther,Other locked lists exported with it: {0},Andere vergrendelde lijs
 tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Deze vertaling is door AI gemaakt en kan hier en daar correcties nodig hebben. Je kunt via het taalmenu naar Engels overschakelen.
 landing,cand,Release candidate for review. Not the public release yet.,Kandidaatversie ter beoordeling. Nog niet de openbare versie.
 landing,navHow,How it works,Hoe het werkt
-landing,navCheck,Check it yourself,Controleer het zelf
+landing,navCheck,Use it offline,Offline gebruiken
 landing,themeAria,Switch between light and dark,Wisselen tussen licht en donker
 landing,langA,Language,Taal
 landing,h1a,One sentence.,Eén zin.
@@ -378,13 +378,14 @@ landing,knowT,Know this before you start,Weet dit voordat je begint
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.","Als je je zin vergeet, is elke sleutel die ermee gemaakt is verloren. Niemand kan hem terughalen, ook wij niet."
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","Wie je zin te weten komt, kan al je sleutels maken. Typ hem nooit in een chat, een e-mail of een notitie."
 landing,k3,Use a different sentence for disks than for passwords.,Gebruik voor schijven een andere zin dan voor wachtwoorden.
-landing,chkT,Check it yourself,Controleer het zelf
-landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","Het hulpmiddel is één leesbaar bestand. Het werkt helemaal zonder internet, en je kunt controleren of de kopie die je kreeg de kopie is die wij hebben gepubliceerd."
+landing,chkT,Use it offline,Offline gebruiken
+landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.","1keygen is één klein bestand. Download het één keer en het werkt zonder internet, op elk apparaat."
+landing,dlBtn,Download from GitHub,Downloaden van GitHub
+landing,verT,Verify your copy,Controleer uw kopie
 landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 van het bestand van het hulpmiddel (1keygen.html)
-landing,c1,Download the tool file (1keygen.html).,Download het bestand van het hulpmiddel (1keygen.html).
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,Bereken de SHA-256 van het gedownloade bestand en vergelijk die met de vingerafdruk hierboven.
 landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",Kies in het hulpmiddel onder Hulpmiddelen ‘Deze kopie controleren’: het maakt 12 openbare testsleutels en vergelijkt ze.
-landing,later,The offline version and the written method will be published on GitHub with the public release.,De offline versie en de beschreven methode worden bij de openbare versie op GitHub gepubliceerd.
+landing,later,Ideas and corrections are welcome there too.,Ideeën en correcties zijn daar ook welkom.
 landing,by,A public tool from,Een openbaar hulpmiddel van
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.","Methode 1.0. Dezelfde invoer geeft altijd dezelfde sleutel, op elk apparaat."
 landing,vid1T,"Why 1keygen, in 30 seconds","Waarom 1keygen, in 30 seconden"
@@ -392,4 +393,4 @@ landing,vid2T,"Watch it used, step by step · 90 seconds","Bekijk het gebruik, s
 landing,vidPlay,Play the video,Video afspelen
 landing,vidOpen,Watch on YouTube,Bekijken op YouTube
 landing,priv,No cookies and no tracking script in the tool.,Geen cookies en geen trackingscript in de tool.
-landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Deze vertaling is door AI gemaakt en kan hier en daar correcties nodig hebben. Je kunt via het taalmenu naar Engels overschakelen.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,Deze vertaling is door AI gemaakt en kan hier en daar correcties nodig hebben. Je kunt via het taalmenu naar Engels overschakelen. Correcties zijn welkom op GitHub.

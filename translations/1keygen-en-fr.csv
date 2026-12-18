@@ -330,7 +330,7 @@ tool,inclOther,Other locked lists exported with it: {0},Autres listes verrouill�
 tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Cette traduction a été réalisée par une IA et peut nécessiter des corrections par endroits. Vous pouvez passer à l’anglais depuis le menu des langues.
 landing,cand,Release candidate for review. Not the public release yet.,Version candidate pour relecture. Pas encore la version publique.
 landing,navHow,How it works,Comment ça marche
-landing,navCheck,Check it yourself,Vérifiez vous-même
+landing,navCheck,Use it offline,Utilisez-le hors ligne
 landing,themeAria,Switch between light and dark,Basculer entre clair et sombre
 landing,langA,Language,Langue
 landing,h1a,One sentence.,Une phrase.
@@ -378,13 +378,14 @@ landing,knowT,Know this before you start,À savoir avant de commencer
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.","Si vous oubliez votre phrase, toutes les clés créées avec elle sont perdues. Personne ne peut la retrouver, pas même nous."
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","Quiconque apprend votre phrase peut créer toutes vos clés. Ne la tapez jamais dans une discussion, un e-mail ou une note."
 landing,k3,Use a different sentence for disks than for passwords.,Utilisez pour les disques une autre phrase que pour les mots de passe.
-landing,chkT,Check it yourself,Vérifiez vous-même
-landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","L’outil est un seul fichier lisible. Il fonctionne sans aucune connexion, et vous pouvez vérifier que la copie reçue est bien celle que nous avons publiée."
+landing,chkT,Use it offline,Utilisez-le hors ligne
+landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.","1keygen est un seul petit fichier. Téléchargez-le une fois et il fonctionne sans internet, sur n’importe quel appareil."
+landing,dlBtn,Download from GitHub,Télécharger depuis GitHub
+landing,verT,Verify your copy,Vérifier votre copie
 landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 du fichier de l’outil (1keygen.html)
-landing,c1,Download the tool file (1keygen.html).,Téléchargez le fichier de l’outil (1keygen.html).
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,Calculez le SHA-256 du fichier téléchargé et comparez-le à l’empreinte ci-dessus.
 landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.","Dans Outils, à l’intérieur de l’outil, choisissez « Vérifier cette copie » : il crée 12 clés de test publiques et les compare."
-landing,later,The offline version and the written method will be published on GitHub with the public release.,La version hors ligne et la méthode écrite seront publiées sur GitHub avec la version publique.
+landing,later,Ideas and corrections are welcome there too.,Vos idées et corrections y sont aussi les bienvenues.
 landing,by,A public tool from,Un outil public de
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.","Méthode 1.0. Les mêmes entrées donnent toujours la même clé, sur n’importe quel appareil."
 landing,vid1T,"Why 1keygen, in 30 seconds","Pourquoi 1keygen, en 30 secondes"
@@ -392,4 +393,4 @@ landing,vid2T,"Watch it used, step by step · 90 seconds","Voir l’utilisation,
 landing,vidPlay,Play the video,Lire la vidéo
 landing,vidOpen,Watch on YouTube,Regarder sur YouTube
 landing,priv,No cookies and no tracking script in the tool.,Aucun cookie ni script de suivi dans l’outil.
-landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Cette traduction a été réalisée par une IA et peut nécessiter des corrections par endroits. Vous pouvez passer à l’anglais depuis le menu des langues.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,Cette traduction a été réalisée par une IA et peut nécessiter des corrections par endroits. Vous pouvez passer à l’anglais depuis le menu des langues. Les corrections sont les bienvenues sur GitHub.

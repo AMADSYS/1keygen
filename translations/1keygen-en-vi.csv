@@ -330,7 +330,7 @@ tool,inclOther,Other locked lists exported with it: {0},Danh sách đã khóa kh
 tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Bản dịch này do AI thực hiện và có thể cần chỉnh sửa ở một số chỗ. Bạn có thể chuyển sang tiếng Anh từ trình đơn ngôn ngữ.
 landing,cand,Release candidate for review. Not the public release yet.,Bản ứng viên để xem xét. Chưa phải bản phát hành công khai.
 landing,navHow,How it works,Cách hoạt động
-landing,navCheck,Check it yourself,Tự kiểm tra
+landing,navCheck,Use it offline,Dùng ngoại tuyến
 landing,themeAria,Switch between light and dark,Chuyển giữa sáng và tối
 landing,langA,Language,Ngôn ngữ
 landing,h1a,One sentence.,Một câu.
@@ -378,13 +378,14 @@ landing,knowT,Know this before you start,Hãy biết điều này trước khi b
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.","Nếu bạn quên câu của mình, mọi khóa tạo từ nó đều mất. Không ai khôi phục được, kể cả chúng tôi."
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","Ai biết câu của bạn đều có thể tạo mọi khóa của bạn. Đừng bao giờ gõ nó vào cuộc trò chuyện, email hay ghi chú."
 landing,k3,Use a different sentence for disks than for passwords.,Hãy dùng cho ổ đĩa một câu khác với câu dùng cho mật khẩu.
-landing,chkT,Check it yourself,Tự kiểm tra
-landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","Công cụ là một tệp duy nhất đọc được. Nó hoạt động hoàn toàn không cần internet, và bạn có thể kiểm tra rằng bản sao bạn nhận là bản chúng tôi đã công bố."
+landing,chkT,Use it offline,Dùng ngoại tuyến
+landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.","1keygen là một tệp nhỏ duy nhất. Tải về một lần là dùng được mà không cần internet, trên mọi thiết bị."
+landing,dlBtn,Download from GitHub,Tải về từ GitHub
+landing,verT,Verify your copy,Xác minh bản sao của bạn
 landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 của tệp công cụ (1keygen.html)
-landing,c1,Download the tool file (1keygen.html).,Tải tệp công cụ (1keygen.html).
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,Tính SHA-256 của tệp đã tải và so với dấu vân tay ở trên.
 landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.","Trong mục Công cụ bên trong công cụ, chọn “Kiểm tra bản sao này”: nó tạo 12 khóa kiểm thử công khai và so sánh chúng."
-landing,later,The offline version and the written method will be published on GitHub with the public release.,Bản ngoại tuyến và tài liệu phương pháp sẽ được đăng trên GitHub cùng bản phát hành công khai.
+landing,later,Ideas and corrections are welcome there too.,Ý tưởng và chỉnh sửa cũng được hoan nghênh tại đó.
 landing,by,A public tool from,Một công cụ công khai của
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.","Phương pháp 1.0. Cùng dữ liệu vào luôn cho cùng một khóa, trên mọi thiết bị."
 landing,vid1T,"Why 1keygen, in 30 seconds","Vì sao dùng 1keygen, trong 30 giây"
@@ -392,4 +393,4 @@ landing,vid2T,"Watch it used, step by step · 90 seconds","Xem cách dùng, từ
 landing,vidPlay,Play the video,Phát video
 landing,vidOpen,Watch on YouTube,Xem trên YouTube
 landing,priv,No cookies and no tracking script in the tool.,Công cụ không có cookie và không có mã theo dõi.
-landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Bản dịch này do AI thực hiện và có thể cần chỉnh sửa ở một số chỗ. Bạn có thể chuyển sang tiếng Anh từ trình đơn ngôn ngữ.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,Bản dịch này do AI thực hiện và có thể cần chỉnh sửa ở một số chỗ. Bạn có thể chuyển sang tiếng Anh từ trình đơn ngôn ngữ. Rất hoan nghênh các chỉnh sửa trên GitHub.

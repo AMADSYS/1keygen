@@ -330,7 +330,7 @@ tool,inclOther,Other locked lists exported with it: {0},Birlikte dışa aktarıl
 tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Bu çeviri yapay zekâ tarafından yapılmıştır ve bazı yerlerde düzeltme gerektirebilir. Dil menüsünden İngilizceye geçebilirsiniz.
 landing,cand,Release candidate for review. Not the public release yet.,İnceleme için aday sürüm. Henüz genel sürüm değil.
 landing,navHow,How it works,Nasıl çalışır
-landing,navCheck,Check it yourself,Kendiniz denetleyin
+landing,navCheck,Use it offline,Çevrimdışı kullanın
 landing,themeAria,Switch between light and dark,Açık ve koyu arasında geçiş yap
 landing,langA,Language,Dil
 landing,h1a,One sentence.,Tek cümle.
@@ -378,13 +378,14 @@ landing,knowT,Know this before you start,Başlamadan önce bunu bilin
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",Cümlenizi unutursanız ondan üretilen her anahtar kaybolur. Biz dâhil hiç kimse onu geri getiremez.
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","Cümlenizi öğrenen herkes tüm anahtarlarınızı üretebilir. Onu asla bir sohbete, e-postaya ya da nota yazmayın."
 landing,k3,Use a different sentence for disks than for passwords.,Diskler için parolalardan farklı bir cümle kullanın.
-landing,chkT,Check it yourself,Kendiniz denetleyin
-landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","Araç, okunabilir tek bir dosyadır. İnternet olmadan da çalışır ve elinize ulaşan kopyanın bizim yayımladığımız kopya olduğunu denetleyebilirsiniz."
+landing,chkT,Use it offline,Çevrimdışı kullanın
+landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.",1keygen tek ve küçük bir dosyadır. Bir kez indirin; internet olmadan her cihazda çalışır.
+landing,dlBtn,Download from GitHub,GitHub’dan indir
+landing,verT,Verify your copy,Kopyanızı doğrulayın
 landing,fpL,SHA-256 of the tool file (1keygen.html),Araç dosyasının (1keygen.html) SHA-256 değeri
-landing,c1,Download the tool file (1keygen.html).,Araç dosyasını indirin (1keygen.html).
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,İndirilen dosyanın SHA-256 değerini hesaplayın ve yukarıdaki parmak iziyle karşılaştırın.
 landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",Aracın içindeki Araçlar bölümünde “Bu kopyayı denetle”yi seçin: herkese açık 12 test anahtarı üretir ve karşılaştırır.
-landing,later,The offline version and the written method will be published on GitHub with the public release.,"Çevrimdışı sürüm ve yazılı yöntem, genel sürümle birlikte GitHub'da yayımlanacak."
+landing,later,Ideas and corrections are welcome there too.,Fikir ve düzeltmelerinizi de oradan gönderebilirsiniz.
 landing,by,A public tool from,Herkese açık bir araç:
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.",Yöntem 1.0. Aynı girdiler her cihazda her zaman aynı anahtarı verir.
 landing,vid1T,"Why 1keygen, in 30 seconds","Neden 1keygen, 30 saniyede"
@@ -392,4 +393,4 @@ landing,vid2T,"Watch it used, step by step · 90 seconds",Kullanımını adım a
 landing,vidPlay,Play the video,Videoyu oynat
 landing,vidOpen,Watch on YouTube,YouTube’da izle
 landing,priv,No cookies and no tracking script in the tool.,Araçta çerez ve izleme betiği yoktur.
-landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Bu çeviri yapay zekâ tarafından yapılmıştır ve bazı yerlerde düzeltme gerektirebilir. Dil menüsünden İngilizceye geçebilirsiniz.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,Bu çeviri yapay zekâ tarafından yapılmıştır ve bazı yerlerde düzeltme gerektirebilir. Dil menüsünden İngilizceye geçebilirsiniz. Düzeltmelerinizi GitHub üzerinden gönderebilirsiniz.

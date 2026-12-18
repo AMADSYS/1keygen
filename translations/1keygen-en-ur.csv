@@ -330,7 +330,7 @@ tool,inclOther,Other locked lists exported with it: {0},ساتھ برآمد ہو
 tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,یہ ترجمہ AI نے کیا ہے اور کچھ جگہوں پر اس میں درستی کی ضرورت ہو سکتی ہے۔ آپ زبانوں کے مینو سے انگریزی منتخب کر سکتے ہیں۔
 landing,cand,Release candidate for review. Not the public release yet.,جائزے کے لیے امیدوار ورژن۔ یہ ابھی عوامی اجرا نہیں ہے۔
 landing,navHow,How it works,یہ کیسے کام کرتا ہے
-landing,navCheck,Check it yourself,خود جانچیں
+landing,navCheck,Use it offline,آف لائن استعمال کریں
 landing,themeAria,Switch between light and dark,ہلکے اور گہرے انداز کے درمیان بدلیں
 landing,langA,Language,زبان
 landing,h1a,One sentence.,ایک جملہ۔
@@ -378,13 +378,14 @@ landing,knowT,Know this before you start,شروع کرنے سے پہلے یہ ج
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",اگر آپ اپنا جملہ بھول گئے تو اس سے بنی ہر کلید ضائع ہو جائے گی۔ کوئی اسے واپس نہیں لا سکتا، ہم بھی نہیں۔
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.",جو بھی آپ کا جملہ جان لے وہ آپ کی تمام کلیدیں بنا سکتا ہے۔ اسے کبھی کسی چیٹ، ای میل یا نوٹ میں نہ لکھیں۔
 landing,k3,Use a different sentence for disks than for passwords.,ڈسکوں کے لیے پاس ورڈ والے جملے سے مختلف جملہ رکھیں۔
-landing,chkT,Check it yourself,خود جانچیں
-landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.",یہ ٹول ایک پڑھی جا سکنے والی فائل ہے۔ یہ بغیر انٹرنیٹ کے کام کرتا ہے، اور آپ جانچ سکتے ہیں کہ آپ کو ملی ہوئی نقل وہی ہے جو ہم نے شائع کی۔
+landing,chkT,Use it offline,آف لائن استعمال کریں
+landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.",1keygen ایک چھوٹی سی فائل ہے۔ اسے ایک بار ڈاؤن لوڈ کریں اور یہ بغیر انٹرنیٹ کے کسی بھی آلے پر کام کرتی ہے۔
+landing,dlBtn,Download from GitHub,GitHub سے ڈاؤن لوڈ کریں
+landing,verT,Verify your copy,اپنی نقل کی جانچ کریں
 landing,fpL,SHA-256 of the tool file (1keygen.html),ٹول کی فائل (1keygen.html) کا SHA-256
-landing,c1,Download the tool file (1keygen.html).,ٹول کی فائل ڈاؤن لوڈ کریں (1keygen.html)۔
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,ڈاؤن لوڈ کی گئی فائل کا SHA-256 نکالیں اور اوپر دیے گئے نشان سے ملائیں۔
 landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",ٹول کے اندر ٹولز میں «اس نقل کی جانچ کریں» منتخب کریں: یہ 12 عوامی آزمائشی کلیدیں بنا کر انہیں ملاتا ہے۔
-landing,later,The offline version and the written method will be published on GitHub with the public release.,آف لائن ورژن اور تحریری طریقہ عوامی اجرا کے ساتھ GitHub پر شائع ہوں گے۔
+landing,later,Ideas and corrections are welcome there too.,تجاویز اور درستیاں بھی وہیں بھیجی جا سکتی ہیں۔
 landing,by,A public tool from,ایک عوامی ٹول، منجانب
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.",طریقہ 1.0۔ وہی اِن پٹ ہر آلے پر ہمیشہ وہی کلید دیتے ہیں۔
 landing,vid1T,"Why 1keygen, in 30 seconds",1keygen کیوں، 30 سیکنڈ میں
@@ -392,4 +393,4 @@ landing,vid2T,"Watch it used, step by step · 90 seconds",استعمال ہوت�
 landing,vidPlay,Play the video,ویڈیو چلائیں
 landing,vidOpen,Watch on YouTube,یوٹیوب پر دیکھیں
 landing,priv,No cookies and no tracking script in the tool.,ٹول میں نہ کوئی کوکی ہے نہ کوئی ٹریکنگ اسکرپٹ۔
-landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,یہ ترجمہ AI نے کیا ہے اور کچھ جگہوں پر اس میں درستی کی ضرورت ہو سکتی ہے۔ آپ زبانوں کے مینو سے انگریزی منتخب کر سکتے ہیں۔
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,یہ ترجمہ AI نے کیا ہے اور کچھ جگہوں پر اس میں درستی کی ضرورت ہو سکتی ہے۔ آپ زبانوں کے مینو سے انگریزی منتخب کر سکتے ہیں۔ درستیاں GitHub پر بھیجی جا سکتی ہیں۔

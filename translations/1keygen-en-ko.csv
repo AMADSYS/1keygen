@@ -330,7 +330,7 @@ tool,inclOther,Other locked lists exported with it: {0},함께 내보내는 다�
 tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,"이 번역은 AI가 만든 것으로, 일부 수정이 필요할 수 있습니다. 언어 메뉴에서 영어로 전환할 수 있습니다."
 landing,cand,Release candidate for review. Not the public release yet.,검토용 출시 후보 버전입니다. 아직 공개 버전이 아닙니다.
 landing,navHow,How it works,작동 방식
-landing,navCheck,Check it yourself,직접 확인하기
+landing,navCheck,Use it offline,오프라인으로 사용하기
 landing,themeAria,Switch between light and dark,밝게/어둡게 전환
 landing,langA,Language,언어
 landing,h1a,One sentence.,한 문장.
@@ -378,13 +378,14 @@ landing,knowT,Know this before you start,시작하기 전에 알아 두세요
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",문장을 잊으면 그것으로 만든 모든 키를 잃습니다. 저희를 포함해 누구도 복구할 수 없습니다.
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","내 문장을 알게 된 사람은 내 키를 모두 만들 수 있습니다. 채팅, 이메일, 메모에 절대 입력하지 마세요."
 landing,k3,Use a different sentence for disks than for passwords.,디스크에는 비밀번호와 다른 문장을 사용하세요.
-landing,chkT,Check it yourself,직접 확인하기
-landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","이 도구는 읽을 수 있는 파일 하나입니다. 인터넷 없이도 작동하며, 받은 사본이 저희가 공개한 것과 같은지 확인할 수 있습니다."
+landing,chkT,Use it offline,오프라인으로 사용하기
+landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.",1keygen은 작은 파일 하나입니다. 한 번 내려받으면 어떤 기기에서든 인터넷 없이 작동합니다.
+landing,dlBtn,Download from GitHub,GitHub에서 내려받기
+landing,verT,Verify your copy,사본 확인하기
 landing,fpL,SHA-256 of the tool file (1keygen.html),도구 파일(1keygen.html)의 SHA-256
-landing,c1,Download the tool file (1keygen.html).,도구 파일(1keygen.html)을 다운로드하세요.
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,다운로드한 파일의 SHA-256을 계산해 위의 지문과 비교하세요.
 landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",도구 안의 도구 메뉴에서 “이 사본 검사”를 선택하세요. 공개 테스트 키 12개를 만들어 비교합니다.
-landing,later,The offline version and the written method will be published on GitHub with the public release.,오프라인 버전과 방식 설명서는 공개 버전과 함께 GitHub에 게시됩니다.
+landing,later,Ideas and corrections are welcome there too.,의견과 수정 사항도 그곳에서 환영합니다.
 landing,by,A public tool from,공개 도구. 제공:
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.",방식 1.0. 같은 입력은 어느 기기에서나 언제나 같은 키를 만듭니다.
 landing,vid1T,"Why 1keygen, in 30 seconds","왜 1keygen인가, 30초 만에"
@@ -392,4 +393,4 @@ landing,vid2T,"Watch it used, step by step · 90 seconds",사용하는 모습을
 landing,vidPlay,Play the video,동영상 재생
 landing,vidOpen,Watch on YouTube,YouTube에서 보기
 landing,priv,No cookies and no tracking script in the tool.,도구에는 쿠키도 추적 스크립트도 없습니다.
-landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,"이 번역은 AI가 만든 것으로, 일부 수정이 필요할 수 있습니다. 언어 메뉴에서 영어로 전환할 수 있습니다."
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,"이 번역은 AI가 만든 것으로, 일부 수정이 필요할 수 있습니다. 언어 메뉴에서 영어로 전환할 수 있습니다. 수정 사항은 GitHub에서 환영합니다."

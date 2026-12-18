@@ -330,7 +330,7 @@ tool,inclOther,Other locked lists exported with it: {0},"Другие запер
 tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Этот перевод сделан ИИ и местами может требовать исправлений. Вы можете переключиться на английский в меню языков.
 landing,cand,Release candidate for review. Not the public release yet.,Версия-кандидат для проверки. Это ещё не публичный выпуск.
 landing,navHow,How it works,Как это работает
-landing,navCheck,Check it yourself,Проверьте сами
+landing,navCheck,Use it offline,Используйте без интернета
 landing,themeAria,Switch between light and dark,Переключить светлую и тёмную тему
 landing,langA,Language,Язык
 landing,h1a,One sentence.,Одна фраза.
@@ -378,13 +378,14 @@ landing,knowT,Know this before you start,Что нужно знать заран
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.","Если вы забудете фразу, все созданные из неё ключи будут потеряны. Никто не сможет её восстановить, включая нас."
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","Тот, кто узнает вашу фразу, сможет создать все ваши ключи. Никогда не вводите её в чат, письмо или заметку."
 landing,k3,Use a different sentence for disks than for passwords.,"Для дисков используйте другую фразу, не ту, что для паролей."
-landing,chkT,Check it yourself,Проверьте сами
-landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","Инструмент — это один читаемый файл. Он работает совсем без интернета, и вы можете убедиться, что полученная копия — та самая, которую мы опубликовали."
+landing,chkT,Use it offline,Используйте без интернета
+landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.","1keygen — это один небольшой файл. Скачайте его один раз, и он будет работать без интернета на любом устройстве."
+landing,dlBtn,Download from GitHub,Скачать с GitHub
+landing,verT,Verify your copy,Проверьте свою копию
 landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 файла инструмента (1keygen.html)
-landing,c1,Download the tool file (1keygen.html).,Скачайте файл инструмента (1keygen.html).
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,Вычислите SHA-256 скачанного файла и сравните с отпечатком выше.
 landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",В разделе «Инструменты» внутри инструмента выберите «Проверить эту копию»: он создаст 12 открытых тестовых ключей и сравнит их.
-landing,later,The offline version and the written method will be published on GitHub with the public release.,Офлайн-версия и описание метода будут опубликованы на GitHub вместе с публичным выпуском.
+landing,later,Ideas and corrections are welcome there too.,Там же мы рады идеям и исправлениям.
 landing,by,A public tool from,Общедоступный инструмент от
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.",Метод 1.0. Одни и те же входные данные всегда дают один и тот же ключ на любом устройстве.
 landing,vid1T,"Why 1keygen, in 30 seconds","Зачем нужен 1keygen, за 30 секунд"
@@ -392,4 +393,4 @@ landing,vid2T,"Watch it used, step by step · 90 seconds","Посмотрите,
 landing,vidPlay,Play the video,Воспроизвести видео
 landing,vidOpen,Watch on YouTube,Смотреть на YouTube
 landing,priv,No cookies and no tracking script in the tool.,В инструменте нет файлов cookie и скриптов отслеживания.
-landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Этот перевод сделан ИИ и местами может требовать исправлений. Вы можете переключиться на английский в меню языков.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,Этот перевод сделан ИИ и местами может требовать исправлений. Вы можете переключиться на английский в меню языков. Исправления приветствуются на GitHub.
