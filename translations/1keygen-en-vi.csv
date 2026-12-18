@@ -1,0 +1,395 @@
+﻿where,key,English,vi
+tool,tag,Strong keys from one sentence only you know. Works offline. Sends nothing.,Khóa mạnh từ một câu chỉ mình bạn biết. Hoạt động ngoại tuyến. Không gửi gì đi.
+tool,show,Show what I type,Hiện nội dung tôi gõ
+tool,again,Type it again (when you create a new key),Gõ lại lần nữa (khi tạo khóa mới)
+tool,s1n,"Write it in your own language. Only letters and numbers count: capitals, spaces and punctuation make no difference.","Hãy viết bằng ngôn ngữ của bạn. Chỉ chữ cái và chữ số được tính: chữ hoa, dấu cách và dấu câu không tạo khác biệt."
+tool,s1b,"First time: generate one key here and on a second device, and check that they match. Keyboards can differ.","Lần đầu: tạo một khóa ở đây và trên thiết bị thứ hai, rồi kiểm tra xem chúng có giống nhau không. Bàn phím có thể khác nhau."
+tool,s2,What do you need?,Bạn cần gì?
+tool,c_password,Password,Mật khẩu
+tool,c_password_d,"Email, websites and apps","Email, trang web và ứng dụng"
+tool,c_pin,PIN,Mã PIN
+tool,c_pin_d,"Bank, card or phone code","Mã ngân hàng, thẻ hoặc điện thoại"
+tool,c_pattern,Pattern,Hình mở khóa
+tool,c_pattern_d,Swipe lock for a phone,Khóa vuốt của điện thoại
+tool,c_vault,Vault,Kho
+tool,c_vault_d,Password manager master key,Khóa chính của trình quản lý mật khẩu
+tool,c_disk,Disk,Ổ đĩa
+tool,c_disk_d,BitLocker recovery key,Khóa khôi phục BitLocker
+tool,c_dev,Developer,Lập trình viên
+tool,c_dev_d,Hex or Base64 secret,Bí mật dạng Hex hoặc Base64
+tool,n_password,Website or app name,Tên trang web hoặc ứng dụng
+tool,n_vault,Password manager name,Tên trình quản lý mật khẩu
+tool,n_pin,What the PIN is for,Mã PIN dùng cho việc gì
+tool,n_pattern,Which phone,Điện thoại nào
+tool,n_dev,System or service name,Tên hệ thống hoặc dịch vụ
+tool,p_password,e.g. gmail,vd: gmail
+tool,p_vault,e.g. keepass,vd: keepass
+tool,p_pin,e.g. bank card,vd: thẻ ngân hàng
+tool,p_pattern,e.g. my phone,vd: điện thoại của tôi
+tool,p_dev,e.g. api server,vd: máy chủ api
+tool,len,Number of characters (8 to 256),Số ký tự (8 đến 256)
+tool,sym,Add symbols (for sites that demand them),Thêm ký hiệu (cho trang web yêu cầu)
+tool,digitsL,Number of digits,Số chữ số
+tool,dotsL,Number of dots,Số điểm
+tool,fmt,Format,Định dạng
+tool,bytes,Key size in bytes (16 to 256),Kích thước khóa tính bằng byte (16 đến 256)
+tool,diskWarn,"Use a different sentence for disks than for passwords. If an app ever leaks a password, an attacker can use it to guess that sentence offline.","Hãy dùng cho ổ đĩa một câu khác với câu dùng cho mật khẩu. Nếu một ứng dụng làm lộ mật khẩu, kẻ tấn công có thể dùng nó để đoán câu đó ngoại tuyến."
+tool,devType,Drive type,Loại ổ đĩa
+tool,internal,Internal,Gắn trong
+tool,external,External,Gắn ngoài
+tool,machine,Computer name,Tên máy tính
+tool,letter,Drive letter,Ký tự ổ đĩa
+tool,label,Drive label,Nhãn ổ đĩa
+tool,hintInt,"Use the letter the drive has now. If Windows changes the letter later, keep typing the original one here.","Dùng ký tự mà ổ đĩa đang có. Nếu sau này Windows đổi ký tự, hãy tiếp tục gõ ký tự ban đầu ở đây."
+tool,hintExt,"Drive label is the name shown for the drive in File Explorer. Type it the same way every time, even if you rename the drive later.","Nhãn ổ đĩa là tên hiển thị của ổ đĩa trong File Explorer. Hãy gõ giống nhau mỗi lần, kể cả khi sau này bạn đổi tên ổ đĩa."
+tool,go,Generate,Tạo
+tool,r_password,Your password,Mật khẩu của bạn
+tool,r_vault,Your vault key,Khóa kho của bạn
+tool,r_pin,Your PIN,Mã PIN của bạn
+tool,r_pattern,Your pattern,Hình mở khóa của bạn
+tool,r_dev,Your key,Khóa của bạn
+tool,r_disk,Your BitLocker recovery key,Khóa khôi phục BitLocker của bạn
+tool,patNote,"Start at the dot with the dark ring and follow the numbers. Dots are numbered 1 to 9, left to right, top to bottom.","Bắt đầu từ điểm có vòng tối màu và đi theo các số. Các điểm được đánh số từ 1 đến 9, từ trái sang phải, từ trên xuống dưới."
+tool,ariaPat,Phone pattern,Hình mở khóa điện thoại
+tool,replay,Show the pattern again,Hiện lại hình mở khóa
+tool,copy,Copy,Sao chép
+tool,copied,Copied,Đã sao chép
+tool,copyNA,Copy not available here,Không thể sao chép ở đây
+tool,copyBlocked,Copy blocked by browser,Trình duyệt chặn sao chép
+tool,cmdTitle,Commands to run in PowerShell (as Administrator),Lệnh để chạy trong PowerShell (với quyền Quản trị viên)
+tool,cLetter,Drive letter in Windows now,Ký tự ổ đĩa trong Windows hiện tại
+tool,cState,Drive is now,Ổ đĩa hiện đang
+tool,notEnc,Not encrypted,Chưa mã hóa
+tool,enc,Already encrypted,Đã mã hóa
+tool,cSpace,Encrypt,Mã hóa
+tool,whole,Whole drive (slower),Toàn bộ ổ đĩa (chậm hơn)
+tool,used,Used space only (faster),Chỉ phần đã dùng (nhanh hơn)
+tool,cOs,This is the drive Windows runs from,Đây là ổ đĩa mà Windows khởi động
+tool,cWarn,"The drive must be unlocked before you run these commands: you can open it in File Explorer, or it is the Windows drive you are signed in to. A locked drive rejects them. Step 0 checks this. If the drive is locked and you have no key or password for it, nothing can open it.","Ổ đĩa phải được mở khóa trước khi bạn chạy các lệnh này: bạn mở được nó trong File Explorer, hoặc đó là ổ Windows bạn đang đăng nhập. Ổ đĩa đang khóa sẽ từ chối các lệnh. Bước 0 kiểm tra điều này. Nếu ổ đĩa bị khóa và bạn không có khóa hay mật khẩu của nó, không gì mở được nó."
+tool,cCopy,Copy commands,Sao chép lệnh
+tool,cNote,"The commands contain no secret. PowerShell asks for the key when they run, so it stays out of the command history. Before your first drive, generate the same key on a second device and compare by eye.","Các lệnh không chứa bí mật nào. PowerShell hỏi khóa khi chạy, nên khóa không nằm trong lịch sử lệnh. Trước ổ đĩa đầu tiên, hãy tạo cùng một khóa trên thiết bị thứ hai và so sánh bằng mắt."
+tool,cNoLetter,Enter the drive letter to see the commands.,Nhập ký tự ổ đĩa để xem các lệnh.
+tool,foot3,A public tool from,Một công cụ công khai của
+tool,m_noSentence,Enter your secret sentence in step 1.,Nhập câu bí mật của bạn ở bước 1.
+tool,m_differ,The two sentence entries differ.,Hai lần gõ câu không giống nhau.
+tool,m_machine,Enter the computer name (run: hostname).,Nhập tên máy tính (chạy: hostname).
+tool,m_letter,Enter the drive letter (one letter).,Nhập ký tự ổ đĩa (một chữ cái).
+tool,m_label,Enter the drive label.,Nhập nhãn ổ đĩa.
+tool,m_ver,The key number must be 1 or higher.,Số khóa phải từ 1 trở lên.
+tool,m_name,"Enter a name, so each key is different.","Nhập một tên, để mỗi khóa khác nhau."
+tool,m_range,Enter a number from {0} to {1}.,Nhập một số từ {0} đến {1}.
+tool,m_weak,"Your sentence is short: {0} words, {1} letters. Make it at least 5 words or 20 letters. Press Next again to use it as it is.","Câu của bạn ngắn: {0} từ, {1} chữ cái. Hãy làm cho nó có ít nhất 5 từ hoặc 20 chữ cái. Nhấn Tiếp lần nữa để dùng nguyên như vậy."
+tool,m_error,Error: {0},Lỗi: {0}
+tool,i_res,Result: {0} characters. ,Kết quả: {0} ký tự. 
+tool,i_resHy,Result: {0} characters with hyphens. ,Kết quả: {0} ký tự có gạch nối. 
+tool,i_bits,Strength about {0} bits.,Độ mạnh khoảng {0} bit.
+tool,i_max,Strength about {0} bits (the most this method gives).,Độ mạnh khoảng {0} bit (mức tối đa của phương pháp này).
+tool,i_pat, Patterns are the weakest lock. Prefer a 6-digit PIN if the phone allows it., Hình mở khóa là loại khóa yếu nhất. Nên dùng mã PIN 6 chữ số nếu điện thoại cho phép.
+tool,i_pin," Fine where wrong guesses are limited, such as a card or phone."," Ổn ở những nơi giới hạn số lần đoán sai, như thẻ hoặc điện thoại."
+tool,i_short, Short: use 16 or more where the system allows., Ngắn: hãy dùng 16 trở lên nếu hệ thống cho phép.
+tool,i_disk,"48 digits, the format Windows expects for a BitLocker recovery key.","48 chữ số, đúng định dạng Windows yêu cầu cho khóa khôi phục BitLocker."
+tool,h1,One sentence. Every key.,Một câu. Mọi chiếc khóa.
+tool,sub,"Remember one sentence. Get any password or PIN back, on any device, whenever you need it.","Nhớ một câu. Lấy lại bất kỳ mật khẩu hay mã PIN nào, trên bất kỳ thiết bị nào, bất cứ khi nào bạn cần."
+tool,back,Back,Quay lại
+tool,next,Next,Tiếp
+tool,sentenceL,Your secret sentence,Câu bí mật của bạn
+tool,confirmLink,Type it again to be sure,Gõ lại lần nữa cho chắc
+tool,offline,Works offline. Sends nothing.,Hoạt động ngoại tuyến. Không gửi gì đi.
+tool,ask2,What do you need a key for?,Bạn cần khóa cho việc gì?
+tool,q3_password,What is this password for?,Mật khẩu này dùng cho gì?
+tool,q3_pin,What is this PIN for?,Mã PIN này dùng cho gì?
+tool,q3_pattern,Which phone is this pattern for?,Hình mở khóa này cho điện thoại nào?
+tool,q3_vault,Which password manager is it for?,Dùng cho trình quản lý mật khẩu nào?
+tool,q3_dev,Which system is this key for?,Khóa này dùng cho hệ thống nào?
+tool,q3_disk,Which drive do you want to protect?,Bạn muốn bảo vệ ổ đĩa nào?
+tool,mk_password,Generate my key,Tạo khóa của tôi
+tool,mk_pin,Generate my key,Tạo khóa của tôi
+tool,mk_pattern,Generate my key,Tạo khóa của tôi
+tool,mk_vault,Generate my key,Tạo khóa của tôi
+tool,mk_dev,Generate my key,Tạo khóa của tôi
+tool,mk_disk,Generate my key,Tạo khóa của tôi
+tool,more,More options,Thêm tùy chọn
+tool,verTag,Older key,Khóa cũ hơn
+tool,another,Make another key,Tạo khóa khác
+tool,expired,"For your safety, the key and the sentence were cleared after 10 minutes.","Để bảo vệ bạn, khóa và câu đã được xóa sau 10 phút."
+tool,themeAria,Switch between light and dark,Chuyển giữa sáng và tối
+tool,showAria,Show or hide what I type,Hiện hoặc ẩn nội dung tôi gõ
+tool,loading,Making your key,Đang tạo khóa của bạn
+tool,nameHint,"Use the name written on the thing itself: the site’s address, the app’s name, the phone’s model.","Dùng tên ghi trên chính thứ đó: địa chỉ trang web, tên ứng dụng, mẫu điện thoại."
+tool,copyShort,Copy,Sao chép
+tool,p_machine,e.g. vivobook,vd: vivobook
+tool,p_label,e.g. backup1,vd: backup1
+tool,cSpaceNote,"Used space only suits a new or empty drive. If the drive held private files before, choose Whole drive, so files you deleted earlier are protected too.","Chỉ phần đã dùng phù hợp với ổ đĩa mới hoặc trống. Nếu ổ đĩa từng chứa tệp riêng tư, hãy chọn Toàn bộ ổ đĩa, để các tệp bạn đã xóa trước đây cũng được bảo vệ."
+tool,howT,How to make a sentence you will not forget,Cách tạo một câu bạn sẽ không quên
+tool,how1,Think of a small private memory that nobody else knows.,Nghĩ về một kỷ niệm riêng nho nhỏ mà không ai khác biết.
+tool,how2,"Write it as one sentence of five words or more (or at least 20 letters), with details: a colour, a place, a number.","Viết nó thành một câu từ năm từ trở lên (hoặc ít nhất 20 chữ cái), có chi tiết: một màu sắc, một nơi chốn, một con số."
+tool,how3,"Do not use a saying, a verse, a song line, or anything you have posted online.","Đừng dùng tục ngữ, câu kinh, lời bài hát hay bất cứ thứ gì bạn đã đăng lên mạng."
+tool,exL,Example only. Make your own:,Chỉ là ví dụ. Hãy tự tạo câu của bạn:
+tool,ex,my red bike fell near grandma's gate in summer,chiếc xe đạp đỏ của tôi ngã gần cổng nhà bà vào mùa hè
+tool,m_example,"That is the example sentence, and everyone can see it. Make your own.","Đó là câu ví dụ, và ai cũng thấy được. Hãy tự tạo câu của bạn."
+tool,toolsT,Tools,Công cụ
+tool,opening,Opening your list,Đang mở danh sách của bạn
+tool,hintsT,{0} lists in your QR code,{0} danh sách trong mã QR của bạn
+tool,hintsT1,1 list in your QR code,1 danh sách trong mã QR của bạn
+tool,listStarted,List started {0},Danh sách bắt đầu ngày {0}
+tool,m_nomatch,This sentence does not open any list in your QR code. Check your typing first: one different word makes a different sentence.,Câu này không mở được danh sách nào trong mã QR của bạn. Hãy kiểm tra lại cách gõ trước: khác một từ là thành câu khác.
+tool,startNew,Start a new list with this sentence,Bắt đầu danh sách mới với câu này
+tool,startNote,"Starting a new list removes nothing. Older lists stay in your QR code, still locked, and open again with their own sentence.","Bắt đầu danh sách mới không xóa gì cả. Các danh sách cũ vẫn nằm trong mã QR của bạn, vẫn bị khóa, và mở bằng câu riêng của chúng."
+tool,m_twice,"Type the new sentence again in the second box, then press the button once more.","Gõ lại câu mới vào ô thứ hai, rồi nhấn nút thêm lần nữa."
+tool,m_again,Enter your sentence and press Next.,Nhập câu của bạn và nhấn Tiếp.
+tool,myKeys,My keys ({0}),Khóa của tôi ({0})
+tool,newKey,New key,Khóa mới
+tool,madeOn,made {0},tạo ngày {0}
+tool,stillOld,still on the old sentence,vẫn theo câu cũ
+tool,changedOn,changed {0},đổi ngày {0}
+tool,toChange,To change,Cần đổi
+tool,changed,Changed,Đã đổi
+tool,keysNote,Keys in the first group are made again from your sentence each time and are never stored. Your list keeps only their names and settings.,Các khóa trong nhóm đầu được tạo lại từ câu của bạn mỗi lần và không bao giờ được lưu trữ. Danh sách của bạn chỉ chứa tên và thiết lập của chúng.
+tool,pendB,"{0} of {1} keys still to change. Change each one at its account, then mark it here.","Còn {0} trong {1} khóa cần đổi. Đổi từng khóa tại tài khoản của nó, rồi đánh dấu ở đây."
+tool,pendNote,Keep your old sentence in mind until every key is changed. Your old list is still in your QR code and opens with the old sentence.,Hãy nhớ câu cũ cho đến khi đổi xong mọi khóa. Danh sách cũ vẫn nằm trong mã QR của bạn và mở bằng câu cũ.
+tool,activeTag,Current key,Khóa hiện tại
+tool,histT,History,Lịch sử
+tool,active,Current,Hiện tại
+tool,del,Delete,Xóa
+tool,histNote,Tap a date to show that key again. The current key cannot be deleted.,Chạm vào một ngày để hiện lại khóa đó. Không thể xóa khóa hiện tại.
+tool,sw1,Sign in with your old key,Đăng nhập bằng khóa cũ
+tool,sw2,Set your new key there,Đặt khóa mới của bạn ở đó
+tool,sw3,Tell your list it is done,Báo cho danh sách biết là đã xong
+tool,swOldL,Your old sentence,Câu cũ của bạn
+tool,swShow,Show my old key,Hiện khóa cũ của tôi
+tool,swOldNote,Made from your old sentence.,Được tạo từ câu cũ của bạn.
+tool,swNote,The tool cannot see your account. The mark is removed only when you confirm.,Công cụ không thể thấy tài khoản của bạn. Dấu chỉ được gỡ khi bạn xác nhận.
+tool,swDone,I changed it,Tôi đã đổi
+tool,m_oldNo,That sentence does not open an older list in your QR code.,Câu đó không mở được danh sách cũ nào trong mã QR của bạn.
+tool,m_marked,Marked as changed.,Đã đánh dấu là đã đổi.
+tool,swDisk,"For a drive, add the new key while the drive is unlocked, then remove the old one. Choose Already encrypted below to get both commands.","Với ổ đĩa, hãy thêm khóa mới khi ổ đĩa đang mở khóa, rồi gỡ khóa cũ. Chọn Đã mã hóa bên dưới để nhận cả hai lệnh."
+tool,tCheckT,Check this copy,Kiểm tra bản sao này
+tool,tCheckD,Runs the method's 12 published test values inside this copy.,Chạy 12 giá trị kiểm thử đã công bố của phương pháp ngay trong bản sao này.
+tool,tCheckB,Run the check,Chạy kiểm tra
+tool,m_checking,Checking {0} of 12,Đang kiểm tra {0} trên 12
+tool,m_checkOk,12 of 12 test values passed.,12 trên 12 giá trị kiểm thử đạt.
+tool,m_checkBad,Only {0} of 12 test values passed. Do not use this copy.,Chỉ {0} trên 12 giá trị kiểm thử đạt. Đừng dùng bản sao này.
+tool,saveT,Export my list,Xuất danh sách của tôi
+tool,tNewT,New sentence,Câu mới
+tool,tNewD,"Change your sentence, or start again if you forgot it. Nothing is removed: older lists stay in your QR code, still locked.","Đổi câu của bạn, hoặc bắt đầu lại nếu bạn quên. Không có gì bị xóa: các danh sách cũ vẫn nằm trong mã QR của bạn, vẫn bị khóa."
+tool,tNewB,Use a new sentence,Dùng câu mới
+tool,tFoot,None of these send anything. Your sentence and your keys never leave this device.,Không mục nào ở đây gửi gì đi. Câu và các khóa của bạn không bao giờ rời khỏi thiết bị này.
+tool,saveD,"One QR code holds your locked list. Next time, scan it and type your sentence.","Một mã QR chứa danh sách đã khóa của bạn. Lần sau, hãy quét nó và gõ câu của bạn."
+tool,hintL,List label or hint,Nhãn hoặc gợi ý cho danh sách
+tool,hintWarn,Anyone who has the QR code can read this label. Do not use words from your sentence.,Bất kỳ ai có mã QR đều đọc được nhãn này. Đừng dùng từ trong câu của bạn.
+tool,m_saveNone,There is no list to export yet. Make a key first.,Chưa có danh sách để xuất. Hãy tạo một khóa trước.
+tool,m_five,"Your sentence is too short to protect an exported list. Make it at least 5 words or 20 letters, then export.","Câu của bạn quá ngắn để bảo vệ một danh sách đã xuất. Hãy làm cho nó có ít nhất 5 từ hoặc 20 chữ cái, rồi xuất."
+tool,m_hintWord,The label repeats a word from your sentence. Choose different words.,Nhãn lặp lại một từ trong câu của bạn. Hãy chọn từ khác.
+tool,m_loaded,Locked lists found: {0}. Type a list’s sentence to open it.,Tìm thấy danh sách đã khóa: {0}. Gõ câu của một danh sách để mở nó.
+tool,m_loadNone,No new list was found in it.,Không tìm thấy danh sách mới nào trong đó.
+tool,m_loadBad,That is not a 1keygen code or keys file.,Đó không phải mã 1keygen hay tệp khóa.
+tool,nsD,"Use this if someone may know your sentence, or you want a better one. Nothing is removed.","Dùng mục này nếu có thể ai đó biết câu của bạn, hoặc bạn muốn một câu tốt hơn. Không có gì bị xóa."
+tool,ns0L,Your current sentence,Câu hiện tại của bạn
+tool,ns1L,Your new sentence,Câu mới của bạn
+tool,ns2L,Your new sentence again,Câu mới của bạn lần nữa
+tool,nsNextT,What happens next,Điều gì xảy ra tiếp theo
+tool,nsN1,"Your key names are copied into a new list, locked with the new sentence.","Tên các khóa của bạn được chép sang danh sách mới, khóa bằng câu mới."
+tool,nsN2,Each key is marked until you change it at its account.,Mỗi khóa được đánh dấu cho đến khi bạn đổi nó tại tài khoản của nó.
+tool,nsN3,Your old list stays in your QR code. It opens with your old sentence.,Danh sách cũ vẫn nằm trong mã QR của bạn. Nó mở bằng câu cũ.
+tool,nsForgotT,Forgot your current sentence?,Quên câu hiện tại?
+tool,nsForgotD,"Close this, type a new sentence on the first screen and choose Start a new list. Your old list stays, still locked, in case you remember.","Đóng mục này, gõ một câu mới ở màn hình đầu và chọn Bắt đầu danh sách mới. Danh sách cũ vẫn còn, vẫn bị khóa, phòng khi bạn nhớ ra."
+tool,nsDo,Make my new list,Tạo danh sách mới của tôi
+tool,m_nsNoList,Open your list first: type your current sentence on the first screen and make at least one key.,Hãy mở danh sách trước: gõ câu hiện tại ở màn hình đầu và tạo ít nhất một khóa.
+tool,m_nsCur,That is not the sentence you opened this list with.,Đó không phải câu bạn đã dùng để mở danh sách này.
+tool,m_nsSame,The new sentence is the same as the current one.,Câu mới giống câu hiện tại.
+tool,m_nsFive,Make the new sentence at least 5 words or 20 letters.,Hãy làm cho câu mới có ít nhất 5 từ hoặc 20 chữ cái.
+tool,m_nsDone,Your new list is ready. Change each marked key at its account.,Danh sách mới của bạn đã sẵn sàng. Hãy đổi từng khóa được đánh dấu tại tài khoản của nó.
+tool,m_nsExists,That sentence already opens a list in your QR code.,Câu đó đã mở một danh sách trong mã QR của bạn.
+tool,c_stored,A key I was given,Khóa tôi được cấp
+tool,c_stored_d,"Recovery codes, a bank PIN, a Wi-Fi password","Mã khôi phục, mã PIN ngân hàng, mật khẩu Wi-Fi"
+tool,q3_stored,Add a recovery key or a key you were given,Thêm khóa khôi phục hoặc khóa bạn được cấp
+tool,mk_stored,Add to my list,Thêm vào danh sách của tôi
+tool,r_stored,Your stored key,Khóa bạn đã lưu
+tool,stTitleL,Title,Tiêu đề
+tool,stTitleP,e.g. home wifi,vd: wifi nhà
+tool,stKeyL,The key,Khóa
+tool,stKeyN,Typed or pasted by you. The tool does not make or change it.,Do bạn gõ hoặc dán vào. Công cụ không tạo ra hay thay đổi nó.
+tool,stWarn,"This key is stored, not made. It is kept inside your list, locked with your sentence. It exists only in the QR code you export: if you lose that, this key is gone. Export your list after adding it.","Khóa này được lưu, không phải được tạo. Nó nằm trong danh sách của bạn, khóa bằng câu của bạn. Nó chỉ tồn tại trong mã QR bạn xuất ra: mất mã đó là mất khóa này. Hãy xuất danh sách sau khi thêm nó."
+tool,m_stTitle,Give the key a title.,Đặt tiêu đề cho khóa.
+tool,m_stKey,Type or paste the key.,Gõ hoặc dán khóa.
+tool,m_stVer,"The key number must be a whole number, 1 or more.","Số khóa phải là số nguyên, từ 1 trở lên."
+tool,i_stored,Stored in your list exactly as you typed it. It does not depend on your sentence.,Được lưu trong danh sách đúng như bạn đã gõ. Nó không phụ thuộc vào câu của bạn.
+tool,addedOn,added {0},thêm ngày {0}
+tool,grpMade,"Keys we regenerate, never stored","Khóa chúng tôi tạo lại, không bao giờ lưu trữ"
+tool,grpStored,Recovery keys and keys you were given,Khóa khôi phục và khóa bạn được cấp
+tool,unsavedStored,"Keys you added are not exported yet. Export your list, or they are lost when you close this page.","Các khóa bạn thêm chưa được xuất. Hãy xuất danh sách, nếu không chúng sẽ mất khi bạn đóng trang này."
+tool,symNote,Tap a symbol to add or remove it.,Chạm vào ký hiệu để thêm hoặc bỏ.
+tool,m_symNone,"Choose at least one symbol, or turn symbols off.","Chọn ít nhất một ký hiệu, hoặc tắt ký hiệu."
+tool,grpNote,Shown in groups of four for easy reading. The gaps are not part of the key.,Hiển thị theo nhóm bốn ký tự cho dễ đọc. Khoảng trống không thuộc về khóa.
+tool,replB,Regenerate,Tạo lại
+tool,replQ,"Make a new key? Use this when the key leaked, expired or must be changed. You will then change it at the account.","Tạo khóa mới? Dùng khi khóa bị lộ, hết hạn hoặc phải đổi. Sau đó bạn sẽ đổi nó tại tài khoản."
+tool,replDo,Make a new key,Tạo khóa mới
+tool,cancel,Cancel,Hủy
+tool,archT,Archived keys ({0}),Khóa đã lưu trữ ({0})
+tool,archDel,Delete all archived,Xóa tất cả khóa đã lưu trữ
+tool,archDelSure,Press again to delete all archived keys,Nhấn lần nữa để xóa tất cả khóa đã lưu trữ
+tool,selGo,Select,Chọn
+tool,selCount,{0} of {1} chosen,Đã chọn {0} trên {1}
+tool,selAll,Choose all,Chọn tất cả
+tool,selNote,Deleting removes a name and its history from your list.,Xóa sẽ gỡ một tên và lịch sử của nó khỏi danh sách của bạn.
+tool,selDo,Delete,Xóa
+tool,selSure,Sure? Delete {0},Chắc chứ? Xóa {0}
+tool,m_selDone,Deleted from your list: {0}.,Đã xóa khỏi danh sách của bạn: {0}.
+tool,m_hintNeed,Give this list a label or a hint before you export.,Hãy đặt nhãn hoặc gợi ý cho danh sách này trước khi xuất.
+tool,modIf,Modify key settings if refused,Sửa thiết lập khóa nếu bị từ chối
+tool,saveLong,Export my list,Xuất danh sách của tôi
+tool,myKeysB,My keys,Khóa của tôi
+tool,stUnsaved,Not exported yet,Chưa xuất
+tool,stSaved,Exported. Keep it somewhere safe.,Đã xuất. Hãy giữ nó ở nơi an toàn.
+tool,stCopy,Your exported list is up to date.,Danh sách đã xuất của bạn đang mới nhất.
+tool,haveCopy,Open my QR code,Mở mã QR của tôi
+tool,saveKey,Add to keys list,Thêm vào danh sách khóa
+tool,m_kept,Added to your list: {0}.,Đã thêm vào danh sách của bạn: {0}.
+tool,stChanged,Changes not exported yet,Thay đổi chưa được xuất
+tool,langA,Language,Ngôn ngữ
+tool,pmodeL,Pattern style,Kiểu hình mở khóa
+tool,pEasy,Easy,Dễ
+tool,pComplex,Complex,Phức tạp
+tool,pmodeN,"Easy: neighbouring dots only, and lines never cross. Complex: any move the phone allows.","Dễ: chỉ các điểm kề nhau, và các đường không bao giờ cắt nhau. Phức tạp: mọi nước đi mà điện thoại cho phép."
+tool,fileSaved,exported {0},xuất ngày {0}
+tool,m_savedSame,Exported to {0}.,Đã xuất vào {0}.
+tool,m_savedDl,"Exported as {0} in your downloads. If an older file with this name is there, keep this new one.","Đã xuất thành {0} trong thư mục tải xuống. Nếu có tệp cũ hơn cùng tên, hãy giữ tệp mới này."
+tool,selShow,Show,Hiện
+tool,m_showSkip,{0} of the chosen keys are still to be changed. Open them one at a time.,{0} trong số khóa đã chọn vẫn cần đổi. Hãy mở từng khóa một.
+tool,rowSet,Settings,Thiết lập
+tool,rowNew,Regenerate,Tạo lại
+tool,rowDel,Delete,Xóa
+tool,rowDelSure,Delete it?,Xóa nó?
+tool,rowMore,History and details,Lịch sử và chi tiết
+tool,rowShow,Show or hide this key,Hiện hoặc ẩn khóa này
+tool,rowMaking,Making your key…,Đang tạo khóa của bạn…
+tool,m_newV,A new key was made for {0}. Now change it at the account. The old key is in its history.,Đã tạo khóa mới cho {0}. Giờ hãy đổi nó tại tài khoản. Khóa cũ nằm trong lịch sử của nó.
+tool,pasteLink,I have it as text,Tôi có nó ở dạng văn bản
+tool,pasteL,Paste your text code or link,Dán mã văn bản hoặc liên kết của bạn
+tool,pasteDo,Open,Mở
+tool,m_codeLine,Line {0} of the text code has a mistake. Check that line and try again.,Dòng {0} của mã văn bản có lỗi. Hãy kiểm tra dòng đó và thử lại.
+tool,m_codeCut,This code is incomplete or was changed. Scan it or copy it again.,Mã này không đầy đủ hoặc đã bị thay đổi. Hãy quét hoặc sao chép lại.
+tool,m_oldBrowser,This browser is too old to open this list. Use a current browser.,Trình duyệt này quá cũ để mở danh sách này. Hãy dùng trình duyệt mới.
+tool,svNext,Generate my QR code,Tạo mã QR của tôi
+tool,svPrint,Print,In
+tool,svText,Copy as text,Sao chép dạng văn bản
+tool,svFile,Export as a keys file (for the offline tool),Xuất thành tệp khóa (cho công cụ ngoại tuyến)
+tool,svInfo,"This QR code holds your locked lists ({0}). Point a phone camera at it, or choose the exported file under “Open my QR code”.","Mã QR này chứa các danh sách đã khóa của bạn ({0}). Hướng camera điện thoại vào nó, hoặc chọn tệp đã xuất trong “Mở mã QR của tôi”."
+tool,svBig,The QR code exceeds the supported limit.,Mã QR vượt quá giới hạn được hỗ trợ.
+tool,m_svImg,Exported as {0} in your downloads.,Đã xuất thành {0} trong thư mục tải xuống.
+tool,m_svText,"Text code copied. Paste it somewhere you keep, such as a note or an email to yourself.","Đã sao chép mã văn bản. Dán nó vào nơi bạn lưu giữ, như một ghi chú hoặc email gửi cho chính mình."
+tool,m_svNoCopy,This browser did not allow copying. Use Export as file instead.,Trình duyệt này không cho phép sao chép. Hãy dùng Xuất thành tệp.
+tool,svPaper,a printed page,một trang in
+tool,svTextName,a text code,một mã văn bản
+tool,svAlt,Your code as a QR code,Mã của bạn dưới dạng mã QR
+tool,pgTitle,My 1keygen code,Mã 1keygen của tôi
+tool,pg1,"Point a phone camera at this QR code, or open this file at 1keygen.com.","Hướng camera điện thoại vào mã QR này, hoặc mở tệp này tại 1keygen.com."
+tool,pg2,Then type your sentence. Without your sentence this page is useless to anyone.,"Rồi gõ câu của bạn. Không có câu của bạn, trang này vô dụng với bất kỳ ai."
+tool,pgDate,Exported {0},Xuất ngày {0}
+tool,pgLists,Lists: {0},Danh sách: {0}
+tool,pgFoot,A public tool from AMADSYS,Một công cụ công khai của AMADSYS
+tool,svExport,Export as file,Xuất thành tệp
+tool,svMore,Other ways to keep it,Cách khác để lưu giữ
+tool,svWhy,Why?,Vì sao?
+tool,svTip,"One QR code holds about 2,100 characters of locked data, and recovery keys take most of it. This list is larger. Export it as a file instead: a file has no size limit and opens the same way, under “Open my QR code”.","Một mã QR chứa khoảng 2.100 ký tự dữ liệu đã khóa, và khóa khôi phục chiếm phần lớn. Danh sách này lớn hơn mức đó. Hãy xuất thành tệp: tệp không giới hạn kích thước và mở theo cùng cách, trong “Mở mã QR của tôi”."
+tool,svOnly,This QR code holds this list only ({0}). Your lists together exceed one QR code: open each list and export its own.,Mã QR này chỉ chứa danh sách này ({0}). Các danh sách của bạn gộp lại vượt quá một mã QR: hãy mở từng danh sách và xuất mã riêng của nó.
+tool,savedOn,exported {0},xuất ngày {0}
+tool,regen,Regenerate,Tạo lại
+tool,picsAdd,Three pictures · optional,Ba hình · tùy chọn
+tool,picsChange,Change,Đổi
+tool,picsOff,Remove,Bỏ
+tool,picsEye,Show or hide my pictures,Hiện hoặc ẩn các hình của tôi
+tool,pics_who,Who,Ai
+tool,pics_what,What,Cái gì
+tool,pics_where,Where,Ở đâu
+tool,picsQ_who,Who?,Ai?
+tool,picsQ_what,What?,Cái gì?
+tool,picsQ_where,Where?,Ở đâu?
+tool,picsSubNew,"An optional extra beside your sentence. Tap the same three pictures, in the same order, every time. They are never stored.","Một phần bổ sung tùy chọn bên cạnh câu của bạn. Mỗi lần, hãy chạm vào đúng ba hình đó, theo đúng thứ tự đó. Chúng không bao giờ được lưu trữ."
+tool,picsSubOpen,This list uses three pictures after your sentence. Tap them in order.,Danh sách này dùng ba hình sau câu của bạn. Hãy chạm vào chúng theo thứ tự.
+tool,picsMove,"The pictures change places every time, so look for the picture, not where it sits.","Các hình đổi chỗ mỗi lần, nên hãy tìm hình, đừng tìm vị trí."
+tool,picsWarn,"Make a little story of them, such as “the falcon flies a kite on the mountain”. If you forget them, the keys made with them cannot be made again. Nobody can recover them, including us.","Hãy ghép chúng thành một câu chuyện nhỏ, như “chim ưng thả diều trên núi”. Nếu bạn quên chúng, các khóa tạo cùng chúng không thể tạo lại. Không ai khôi phục được, kể cả chúng tôi."
+tool,m_picsSet,"Three pictures chosen. Press the eye to see them, then Next.","Đã chọn ba hình. Nhấn biểu tượng mắt để xem, rồi nhấn Tiếp."
+tool,m_nomatchPics,"This sentence with these pictures does not open any list here. Check the sentence and the pictures, or start a new list.","Câu này cùng các hình này không mở được danh sách nào ở đây. Hãy kiểm tra câu và các hình, hoặc bắt đầu danh sách mới."
+tool,hintPics,three pictures,ba hình
+tool,picsEnter,Tap my three pictures,Chạm vào ba hình của tôi
+tool,hintPh,"e.g. Work, Family","vd: Công việc, Gia đình"
+tool,svNote,Locked with your sentence. A forgotten sentence cannot be recovered by anyone.,Được khóa bằng câu của bạn. Câu đã quên thì không ai khôi phục được.
+tool,rowUndo,Undo,Hoàn tác
+tool,m_undone,Back to the previous key for {0}.,Đã quay về khóa trước của {0}.
+tool,s1w,"If you forget your sentence, nobody can recover it, including us.","Nếu bạn quên câu của mình, không ai khôi phục được, kể cả chúng tôi."
+tool,helpMark,?,?
+tool,part1,Type sentence,Gõ câu
+tool,part2,Add keys,Thêm khóa
+tool,part3,Export list,Xuất danh sách
+tool,inclN,Keys included: {0},Số khóa được đưa vào: {0}
+tool,inclLists,Locked lists included: {0},Số danh sách đã khóa được đưa vào: {0}
+tool,inclMade,Made from your sentence: only the name is included,Tạo từ câu của bạn: chỉ đưa tên vào
+tool,inclKept,"Keys you were given: included, locked","Khóa bạn được cấp: được đưa vào, đã khóa"
+tool,inclOther,Other locked lists exported with it: {0},Danh sách đã khóa khác được xuất cùng: {0}
+tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Bản dịch này do AI thực hiện và có thể cần chỉnh sửa ở một số chỗ. Bạn có thể chuyển sang tiếng Anh từ trình đơn ngôn ngữ.
+landing,cand,Release candidate for review. Not the public release yet.,Bản ứng viên để xem xét. Chưa phải bản phát hành công khai.
+landing,navHow,How it works,Cách hoạt động
+landing,navCheck,Check it yourself,Tự kiểm tra
+landing,themeAria,Switch between light and dark,Chuyển giữa sáng và tối
+landing,langA,Language,Ngôn ngữ
+landing,h1a,One sentence.,Một câu.
+landing,h1b,Every key.,Mọi chiếc khóa.
+landing,lead,"Remember one sentence. Open this site on any device, at any time, and get any password, PIN or recovery key back.","Nhớ một câu. Mở trang này trên bất kỳ thiết bị nào, bất cứ lúc nào, và lấy lại bất kỳ mật khẩu, mã PIN hay khóa khôi phục nào."
+landing,open,Open the tool,Mở công cụ
+landing,facts,Sends nothing. No account. Nothing to install.,Không gửi gì đi. Không cần tài khoản. Không cần cài đặt.
+landing,demoCap,Example,Ví dụ
+landing,demoSen,Your sentence,Câu của bạn
+landing,demoName,PIN for: bank card,Mã PIN cho: thẻ ngân hàng
+landing,demoNote,The same sentence and name always give the same PIN.,Cùng một câu và cùng một tên luôn cho ra cùng một mã PIN.
+landing,howT,How it works,Cách hoạt động
+landing,howS,"Three steps, and no account.","Ba bước, và không cần tài khoản."
+landing,s1T,Type your sentence,Gõ câu của bạn
+landing,s1,"A small private memory, in your own language. It never leaves your device.","Một kỷ niệm riêng nho nhỏ, bằng ngôn ngữ của bạn. Nó không bao giờ rời khỏi thiết bị của bạn."
+landing,s2T,Add the keys you need,Thêm các khóa bạn cần
+landing,s2,"A password, a PIN, a phone pattern, a vault key or a disk key. Name each after the thing itself. The same sentence and name always make the same key.","Mật khẩu, mã PIN, hình mở khóa điện thoại, khóa kho hoặc khóa ổ đĩa. Đặt tên từng khóa theo chính thứ đó. Cùng một câu và cùng một tên luôn tạo ra cùng một khóa."
+landing,s3T,Export one QR code,Xuất một mã QR
+landing,s3,"It holds your list of names and any recovery keys you were given, locked with your sentence. Next time, scan it and type your sentence.","Nó chứa danh sách tên và các khóa khôi phục bạn được cấp, khóa bằng câu của bạn. Lần sau, hãy quét nó và gõ câu của bạn."
+landing,halfT,One half you remember. The other you can leave anywhere.,Một nửa bạn ghi nhớ. Nửa kia bạn có thể để ở bất cứ đâu.
+landing,halfS,Nothing is kept by this site.,Trang này không giữ lại gì.
+landing,half1K,Your half,Nửa của bạn
+landing,half1T,Your sentence,Câu của bạn
+landing,half1,"Only in your head. It is never written down, never stored and never sent. It makes your passwords and PINs again every time, the same on every device.","Chỉ ở trong đầu bạn. Nó không bao giờ được ghi lại, lưu trữ hay gửi đi. Nó tạo lại mật khẩu và mã PIN của bạn mỗi lần, giống nhau trên mọi thiết bị."
+landing,half2K,The other half,Nửa còn lại
+landing,half2T,Your QR code,Mã QR của bạn
+landing,half2,"One image that holds your list of names and any recovery keys you were given, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.","Một hình chứa danh sách tên và các khóa khôi phục bạn được cấp, khóa bằng câu của bạn. Hãy in nó, giữ tệp hoặc gửi email cho chính mình: không có câu của bạn, nó vô dụng với bất kỳ ai. Quét nó bằng camera điện thoại để mở."
+landing,picsT,Optional: three pictures.,Tùy chọn: ba hình.
+landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and never stored.","Chạm vào ai, cái gì và ở đâu, theo thứ tự của riêng bạn, như một phần bổ sung bên cạnh câu. Dễ nhớ, giống nhau ở mọi ngôn ngữ, và không bao giờ được lưu trữ."
+landing,famT,Sound familiar?,Nghe quen không?
+landing,famS,The situations 1keygen is for.,Những tình huống 1keygen sinh ra để giải quyết.
+landing,f1T,“I forgot it again.”,“Tôi lại quên rồi.”
+landing,f1,"No reset emails. Type your sentence and the site’s name, and the same password comes back.","Không cần email đặt lại. Gõ câu của bạn và tên trang web, và đúng mật khẩu đó quay lại."
+landing,f2T,“I use one password everywhere.”,“Tôi dùng một mật khẩu cho mọi nơi.”
+landing,f2,"Every site gets its own strong password, and you still remember only one thing.","Mỗi trang web có mật khẩu mạnh riêng, và bạn vẫn chỉ phải nhớ một thứ."
+landing,f3T,“My phone died.”,“Điện thoại của tôi hỏng rồi.”
+landing,f3,"Recovery codes and other keys you were given are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.","Mã khôi phục và các khóa khác bạn được cấp được giữ, đã khóa, trong một hình bạn có thể in. Quét nó bằng bất kỳ điện thoại nào, gõ câu của bạn, và chúng quay lại."
+landing,f4T,“The site makes me change it.”,“Trang web bắt tôi đổi nó.”
+landing,f4,Press Regenerate and you have a new one. Your list remembers which one is current.,Nhấn Tạo lại và bạn có cái mới. Danh sách của bạn ghi nhớ cái nào đang dùng.
+landing,f5T,“I already have a password manager.”,“Tôi đã có trình quản lý mật khẩu.”
+landing,f5,"Good. Use 1keygen for the keys it cannot keep: your phone’s PIN, your computer’s login, your disk’s recovery key and the manager’s own master password.","Tốt. Hãy dùng 1keygen cho những khóa nó không giữ được: mã PIN điện thoại, đăng nhập máy tính, khóa khôi phục ổ đĩa và chính mật khẩu chính của trình quản lý."
+landing,f6T,"“Work, family and me.”","“Công việc, gia đình và tôi.”"
+landing,f6,Keep separate lists. Each one has its own sentence and its own keys.,Giữ các danh sách riêng. Mỗi danh sách có câu riêng và các khóa riêng.
+landing,knowT,Know this before you start,Hãy biết điều này trước khi bắt đầu
+landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.","Nếu bạn quên câu của mình, mọi khóa tạo từ nó đều mất. Không ai khôi phục được, kể cả chúng tôi."
+landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","Ai biết câu của bạn đều có thể tạo mọi khóa của bạn. Đừng bao giờ gõ nó vào cuộc trò chuyện, email hay ghi chú."
+landing,k3,Use a different sentence for disks than for passwords.,Hãy dùng cho ổ đĩa một câu khác với câu dùng cho mật khẩu.
+landing,chkT,Check it yourself,Tự kiểm tra
+landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","Công cụ là một tệp duy nhất đọc được. Nó hoạt động hoàn toàn không cần internet, và bạn có thể kiểm tra rằng bản sao bạn nhận là bản chúng tôi đã công bố."
+landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 của tệp công cụ (1keygen.html)
+landing,c1,Download the tool file (1keygen.html).,Tải tệp công cụ (1keygen.html).
+landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,Tính SHA-256 của tệp đã tải và so với dấu vân tay ở trên.
+landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.","Trong mục Công cụ bên trong công cụ, chọn “Kiểm tra bản sao này”: nó tạo 12 khóa kiểm thử công khai và so sánh chúng."
+landing,later,The offline version and the written method will be published on GitHub with the public release.,Bản ngoại tuyến và tài liệu phương pháp sẽ được đăng trên GitHub cùng bản phát hành công khai.
+landing,by,A public tool from,Một công cụ công khai của
+landing,method,"Method 1.0. The same inputs always give the same key, on any device.","Phương pháp 1.0. Cùng dữ liệu vào luôn cho cùng một khóa, trên mọi thiết bị."
+landing,vid1T,"Why 1keygen, in 30 seconds","Vì sao dùng 1keygen, trong 30 giây"
+landing,vid2T,"Watch it used, step by step · 90 seconds","Xem cách dùng, từng bước một · 90 giây"
+landing,vidPlay,Play the video,Phát video
+landing,vidOpen,Watch on YouTube,Xem trên YouTube
+landing,priv,No cookies and no tracking script in the tool.,Công cụ không có cookie và không có mã theo dõi.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Bản dịch này do AI thực hiện và có thể cần chỉnh sửa ở một số chỗ. Bạn có thể chuyển sang tiếng Anh từ trình đơn ngôn ngữ.

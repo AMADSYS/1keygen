@@ -1,0 +1,395 @@
+﻿where,key,English,ur
+tool,tag,Strong keys from one sentence only you know. Works offline. Sends nothing.,ایک جملے سے مضبوط کلیدیں، جسے صرف آپ جانتے ہیں۔ آف لائن کام کرتا ہے۔ کچھ نہیں بھیجتا۔
+tool,show,Show what I type,جو میں لکھوں وہ دکھائیں
+tool,again,Type it again (when you create a new key),دوبارہ لکھیں (نئی کلید بناتے وقت)
+tool,s1n,"Write it in your own language. Only letters and numbers count: capitals, spaces and punctuation make no difference.",اسے اپنی زبان میں لکھیں۔ صرف حروف اور ہندسے شمار ہوتے ہیں: بڑے چھوٹے حروف، خالی جگہ اور رموزِ اوقاف سے کوئی فرق نہیں پڑتا۔
+tool,s1b,"First time: generate one key here and on a second device, and check that they match. Keyboards can differ.",پہلی بار: ایک کلید یہاں اور ایک دوسرے آلے پر بنائیں، اور دیکھیں کہ دونوں ایک جیسی ہیں۔ کی بورڈ مختلف ہو سکتے ہیں۔
+tool,s2,What do you need?,آپ کو کیا چاہیے؟
+tool,c_password,Password,پاس ورڈ
+tool,c_password_d,"Email, websites and apps",ای میل، ویب سائٹس اور ایپس
+tool,c_pin,PIN,پن
+tool,c_pin_d,"Bank, card or phone code",بینک، کارڈ یا فون کا کوڈ
+tool,c_pattern,Pattern,پیٹرن
+tool,c_pattern_d,Swipe lock for a phone,فون کا سوائپ لاک
+tool,c_vault,Vault,تجوری
+tool,c_vault_d,Password manager master key,پاس ورڈ منیجر کی مرکزی کلید
+tool,c_disk,Disk,ڈسک
+tool,c_disk_d,BitLocker recovery key,BitLocker بحالی کلید
+tool,c_dev,Developer,ڈویلپر
+tool,c_dev_d,Hex or Base64 secret,Hex یا Base64 خفیہ قدر
+tool,n_password,Website or app name,ویب سائٹ یا ایپ کا نام
+tool,n_vault,Password manager name,پاس ورڈ منیجر کا نام
+tool,n_pin,What the PIN is for,پن کس کام کے لیے ہے
+tool,n_pattern,Which phone,کون سا فون
+tool,n_dev,System or service name,سسٹم یا سروس کا نام
+tool,p_password,e.g. gmail,مثلاً gmail
+tool,p_vault,e.g. keepass,مثلاً keepass
+tool,p_pin,e.g. bank card,مثلاً بینک کارڈ
+tool,p_pattern,e.g. my phone,مثلاً میرا فون
+tool,p_dev,e.g. api server,مثلاً api سرور
+tool,len,Number of characters (8 to 256),حروف کی تعداد (8 سے 256)
+tool,sym,Add symbols (for sites that demand them),علامات شامل کریں (ان سائٹس کے لیے جو ان کا تقاضا کرتی ہیں)
+tool,digitsL,Number of digits,ہندسوں کی تعداد
+tool,dotsL,Number of dots,نقطوں کی تعداد
+tool,fmt,Format,فارمیٹ
+tool,bytes,Key size in bytes (16 to 256),کلید کا سائز بائٹس میں (16 سے 256)
+tool,diskWarn,"Use a different sentence for disks than for passwords. If an app ever leaks a password, an attacker can use it to guess that sentence offline.",ڈسکوں کے لیے پاس ورڈ والے جملے سے مختلف جملہ رکھیں۔ اگر کبھی کسی ایپ سے پاس ورڈ افشا ہو جائے تو حملہ آور اس کی مدد سے اس جملے کا آف لائن اندازہ لگا سکتا ہے۔
+tool,devType,Drive type,ڈرائیو کی قسم
+tool,internal,Internal,اندرونی
+tool,external,External,بیرونی
+tool,machine,Computer name,کمپیوٹر کا نام
+tool,letter,Drive letter,ڈرائیو کا حرف
+tool,label,Drive label,ڈرائیو کا لیبل
+tool,hintInt,"Use the letter the drive has now. If Windows changes the letter later, keep typing the original one here.",وہی حرف لکھیں جو ڈرائیو کا اس وقت ہے۔ اگر بعد میں Windows حرف بدل دے تو بھی یہاں اصل حرف ہی لکھتے رہیں۔
+tool,hintExt,"Drive label is the name shown for the drive in File Explorer. Type it the same way every time, even if you rename the drive later.",ڈرائیو کا لیبل وہ نام ہے جو File Explorer میں ڈرائیو کے لیے دکھائی دیتا ہے۔ اسے ہر بار ایک ہی طرح لکھیں، چاہے بعد میں آپ ڈرائیو کا نام بدل دیں۔
+tool,go,Generate,بنائیں
+tool,r_password,Your password,آپ کا پاس ورڈ
+tool,r_vault,Your vault key,آپ کی تجوری کی کلید
+tool,r_pin,Your PIN,آپ کا پن
+tool,r_pattern,Your pattern,آپ کا پیٹرن
+tool,r_dev,Your key,آپ کی کلید
+tool,r_disk,Your BitLocker recovery key,آپ کی BitLocker بحالی کلید
+tool,patNote,"Start at the dot with the dark ring and follow the numbers. Dots are numbered 1 to 9, left to right, top to bottom.",گہرے حلقے والے نقطے سے شروع کریں اور نمبروں کی ترتیب سے چلیں۔ نقطوں پر 1 سے 9 تک نمبر ہیں، بائیں سے دائیں، اوپر سے نیچے۔
+tool,ariaPat,Phone pattern,فون کا پیٹرن
+tool,replay,Show the pattern again,پیٹرن دوبارہ دکھائیں
+tool,copy,Copy,کاپی کریں
+tool,copied,Copied,کاپی ہو گیا
+tool,copyNA,Copy not available here,یہاں کاپی ممکن نہیں
+tool,copyBlocked,Copy blocked by browser,براؤزر نے کاپی روک دی
+tool,cmdTitle,Commands to run in PowerShell (as Administrator),PowerShell میں چلانے کے کمانڈ (بطور ایڈمنسٹریٹر)
+tool,cLetter,Drive letter in Windows now,Windows میں اس وقت ڈرائیو کا حرف
+tool,cState,Drive is now,ڈرائیو اس وقت
+tool,notEnc,Not encrypted,انکرپٹ نہیں ہے
+tool,enc,Already encrypted,پہلے سے انکرپٹ ہے
+tool,cSpace,Encrypt,انکرپٹ کریں
+tool,whole,Whole drive (slower),پوری ڈرائیو (سست)
+tool,used,Used space only (faster),صرف استعمال شدہ جگہ (تیز)
+tool,cOs,This is the drive Windows runs from,یہ وہ ڈرائیو ہے جس سے Windows چلتا ہے
+tool,cWarn,"The drive must be unlocked before you run these commands: you can open it in File Explorer, or it is the Windows drive you are signed in to. A locked drive rejects them. Step 0 checks this. If the drive is locked and you have no key or password for it, nothing can open it.",یہ کمانڈ چلانے سے پہلے ڈرائیو کا ان لاک ہونا ضروری ہے: آپ اسے File Explorer میں کھول سکتے ہوں، یا یہ وہ Windows ڈرائیو ہو جس میں آپ سائن اِن ہیں۔ لاک ڈرائیو انہیں مسترد کر دیتی ہے۔ مرحلہ 0 اس کی جانچ کرتا ہے۔ اگر ڈرائیو لاک ہے اور آپ کے پاس اس کی کلید یا پاس ورڈ نہیں تو اسے کوئی چیز نہیں کھول سکتی۔
+tool,cCopy,Copy commands,کمانڈ کاپی کریں
+tool,cNote,"The commands contain no secret. PowerShell asks for the key when they run, so it stays out of the command history. Before your first drive, generate the same key on a second device and compare by eye.",کمانڈ میں کوئی راز نہیں ہوتا۔ PowerShell چلتے وقت کلید پوچھتا ہے، اس لیے وہ کمانڈ کی تاریخ میں نہیں رہتی۔ اپنی پہلی ڈرائیو سے پہلے وہی کلید دوسرے آلے پر بنائیں اور آنکھ سے ملا کر دیکھیں۔
+tool,cNoLetter,Enter the drive letter to see the commands.,کمانڈ دیکھنے کے لیے ڈرائیو کا حرف درج کریں۔
+tool,foot3,A public tool from,ایک عوامی ٹول، منجانب
+tool,m_noSentence,Enter your secret sentence in step 1.,مرحلہ 1 میں اپنا خفیہ جملہ درج کریں۔
+tool,m_differ,The two sentence entries differ.,دونوں بار لکھا گیا جملہ مختلف ہے۔
+tool,m_machine,Enter the computer name (run: hostname).,کمپیوٹر کا نام درج کریں (چلائیں: hostname)۔
+tool,m_letter,Enter the drive letter (one letter).,ڈرائیو کا حرف درج کریں (ایک حرف)۔
+tool,m_label,Enter the drive label.,ڈرائیو کا لیبل درج کریں۔
+tool,m_ver,The key number must be 1 or higher.,کلید نمبر 1 یا اس سے زیادہ ہونا چاہیے۔
+tool,m_name,"Enter a name, so each key is different.",ایک نام درج کریں تاکہ ہر کلید مختلف ہو۔
+tool,m_range,Enter a number from {0} to {1}.,{0} سے {1} تک کا کوئی عدد درج کریں۔
+tool,m_weak,"Your sentence is short: {0} words, {1} letters. Make it at least 5 words or 20 letters. Press Next again to use it as it is.",آپ کا جملہ چھوٹا ہے: {0} الفاظ، {1} حروف۔ اسے کم از کم 5 الفاظ یا 20 حروف کا بنائیں۔ جوں کا توں استعمال کرنے کے لیے دوبارہ آگے دبائیں۔
+tool,m_error,Error: {0},خرابی: {0}
+tool,i_res,Result: {0} characters. ,نتیجہ: {0} حروف۔ 
+tool,i_resHy,Result: {0} characters with hyphens. ,نتیجہ: ہائفن سمیت {0} حروف۔ 
+tool,i_bits,Strength about {0} bits.,مضبوطی تقریباً {0} بٹس۔
+tool,i_max,Strength about {0} bits (the most this method gives).,مضبوطی تقریباً {0} بٹس (اس طریقے کی زیادہ سے زیادہ حد)۔
+tool,i_pat, Patterns are the weakest lock. Prefer a 6-digit PIN if the phone allows it., پیٹرن سب سے کمزور لاک ہے۔ اگر فون اجازت دے تو 6 ہندسوں کا پن بہتر ہے۔
+tool,i_pin," Fine where wrong guesses are limited, such as a card or phone.", وہاں ٹھیک ہے جہاں غلط کوششیں محدود ہوں، جیسے کارڈ یا فون۔
+tool,i_short, Short: use 16 or more where the system allows., چھوٹا ہے: جہاں سسٹم اجازت دے، 16 یا زیادہ رکھیں۔
+tool,i_disk,"48 digits, the format Windows expects for a BitLocker recovery key.",48 ہندسے، وہی فارمیٹ جو Windows کو BitLocker بحالی کلید کے لیے چاہیے۔
+tool,h1,One sentence. Every key.,ایک جملہ۔ ہر کلید۔
+tool,sub,"Remember one sentence. Get any password or PIN back, on any device, whenever you need it.",ایک جملہ یاد رکھیں۔ کوئی بھی پاس ورڈ یا پن، کسی بھی آلے پر، جب ضرورت ہو واپس پائیں۔
+tool,back,Back,واپس
+tool,next,Next,آگے
+tool,sentenceL,Your secret sentence,آپ کا خفیہ جملہ
+tool,confirmLink,Type it again to be sure,تسلی کے لیے دوبارہ لکھیں
+tool,offline,Works offline. Sends nothing.,آف لائن کام کرتا ہے۔ کچھ نہیں بھیجتا۔
+tool,ask2,What do you need a key for?,آپ کو کس چیز کے لیے کلید چاہیے؟
+tool,q3_password,What is this password for?,یہ پاس ورڈ کس کے لیے ہے؟
+tool,q3_pin,What is this PIN for?,یہ پن کس کے لیے ہے؟
+tool,q3_pattern,Which phone is this pattern for?,یہ پیٹرن کس فون کے لیے ہے؟
+tool,q3_vault,Which password manager is it for?,یہ کس پاس ورڈ منیجر کے لیے ہے؟
+tool,q3_dev,Which system is this key for?,یہ کلید کس سسٹم کے لیے ہے؟
+tool,q3_disk,Which drive do you want to protect?,آپ کس ڈرائیو کو محفوظ کرنا چاہتے ہیں؟
+tool,mk_password,Generate my key,میری کلید بنائیں
+tool,mk_pin,Generate my key,میری کلید بنائیں
+tool,mk_pattern,Generate my key,میری کلید بنائیں
+tool,mk_vault,Generate my key,میری کلید بنائیں
+tool,mk_dev,Generate my key,میری کلید بنائیں
+tool,mk_disk,Generate my key,میری کلید بنائیں
+tool,more,More options,مزید اختیارات
+tool,verTag,Older key,پرانی کلید
+tool,another,Make another key,ایک اور کلید بنائیں
+tool,expired,"For your safety, the key and the sentence were cleared after 10 minutes.",آپ کی حفاظت کے لیے کلید اور جملہ 10 منٹ بعد مٹا دیے گئے۔
+tool,themeAria,Switch between light and dark,ہلکے اور گہرے انداز کے درمیان بدلیں
+tool,showAria,Show or hide what I type,جو میں لکھوں اسے دکھائیں یا چھپائیں
+tool,loading,Making your key,آپ کی کلید بن رہی ہے
+tool,nameHint,"Use the name written on the thing itself: the site’s address, the app’s name, the phone’s model.",وہی نام لکھیں جو اس چیز پر لکھا ہے: سائٹ کا پتا، ایپ کا نام، فون کا ماڈل۔
+tool,copyShort,Copy,کاپی کریں
+tool,p_machine,e.g. vivobook,مثلاً vivobook
+tool,p_label,e.g. backup1,مثلاً backup1
+tool,cSpaceNote,"Used space only suits a new or empty drive. If the drive held private files before, choose Whole drive, so files you deleted earlier are protected too.",صرف استعمال شدہ جگہ نئی یا خالی ڈرائیو کے لیے موزوں ہے۔ اگر ڈرائیو میں پہلے ذاتی فائلیں تھیں تو پوری ڈرائیو منتخب کریں تاکہ پہلے مٹائی گئی فائلیں بھی محفوظ رہیں۔
+tool,howT,How to make a sentence you will not forget,ایسا جملہ کیسے بنائیں جو آپ نہ بھولیں
+tool,how1,Think of a small private memory that nobody else knows.,کوئی چھوٹی سی ذاتی یاد سوچیں جسے کوئی اور نہیں جانتا۔
+tool,how2,"Write it as one sentence of five words or more (or at least 20 letters), with details: a colour, a place, a number.",اسے پانچ یا زیادہ الفاظ (یا کم از کم 20 حروف) کے ایک جملے میں لکھیں، تفصیل کے ساتھ: کوئی رنگ، کوئی جگہ، کوئی عدد۔
+tool,how3,"Do not use a saying, a verse, a song line, or anything you have posted online.",کوئی کہاوت، آیت، گانے کا مصرع یا ایسی کوئی چیز نہ لیں جو آپ نے آن لائن ڈالی ہو۔
+tool,exL,Example only. Make your own:,صرف مثال۔ اپنا جملہ خود بنائیں:
+tool,ex,my red bike fell near grandma's gate in summer,گرمیوں میں میری سرخ سائیکل نانی کے پھاٹک کے پاس گر گئی
+tool,m_example,"That is the example sentence, and everyone can see it. Make your own.",یہ مثال والا جملہ ہے اور اسے ہر کوئی دیکھ سکتا ہے۔ اپنا جملہ خود بنائیں۔
+tool,toolsT,Tools,ٹولز
+tool,opening,Opening your list,آپ کی فہرست کھل رہی ہے
+tool,hintsT,{0} lists in your QR code,آپ کے QR کوڈ میں {0} فہرستیں
+tool,hintsT1,1 list in your QR code,آپ کے QR کوڈ میں 1 فہرست
+tool,listStarted,List started {0},فہرست شروع ہوئی {0}
+tool,m_nomatch,This sentence does not open any list in your QR code. Check your typing first: one different word makes a different sentence.,یہ جملہ آپ کے QR کوڈ کی کوئی فہرست نہیں کھولتا۔ پہلے اپنا لکھا ہوا دیکھیں: ایک مختلف لفظ سے جملہ مختلف ہو جاتا ہے۔
+tool,startNew,Start a new list with this sentence,اس جملے سے نئی فہرست شروع کریں
+tool,startNote,"Starting a new list removes nothing. Older lists stay in your QR code, still locked, and open again with their own sentence.",نئی فہرست شروع کرنے سے کچھ نہیں ہٹتا۔ پرانی فہرستیں آپ کے QR کوڈ میں مقفل رہتی ہیں اور اپنے اپنے جملے سے کھلتی ہیں۔
+tool,m_twice,"Type the new sentence again in the second box, then press the button once more.",نیا جملہ دوسرے خانے میں دوبارہ لکھیں، پھر بٹن ایک بار اور دبائیں۔
+tool,m_again,Enter your sentence and press Next.,اپنا جملہ درج کریں اور آگے دبائیں۔
+tool,myKeys,My keys ({0}),میری کلیدیں ({0})
+tool,newKey,New key,نئی کلید
+tool,madeOn,made {0},بنائی گئی {0}
+tool,stillOld,still on the old sentence,ابھی تک پرانے جملے پر
+tool,changedOn,changed {0},بدلی گئی {0}
+tool,toChange,To change,بدلنی ہے
+tool,changed,Changed,بدل دی گئی
+tool,keysNote,Keys in the first group are made again from your sentence each time and are never stored. Your list keeps only their names and settings.,پہلے گروپ کی کلیدیں ہر بار آپ کے جملے سے دوبارہ بنتی ہیں اور کبھی ذخیرہ نہیں ہوتیں۔ آپ کی فہرست میں صرف ان کے نام اور ترتیبات ہوتی ہیں۔
+tool,pendB,"{0} of {1} keys still to change. Change each one at its account, then mark it here.",{1} میں سے {0} کلیدیں ابھی بدلنی ہیں۔ ہر ایک کو اس کے اکاؤنٹ میں بدلیں، پھر یہاں نشان لگائیں۔
+tool,pendNote,Keep your old sentence in mind until every key is changed. Your old list is still in your QR code and opens with the old sentence.,جب تک ہر کلید نہ بدل جائے، اپنا پرانا جملہ یاد رکھیں۔ آپ کی پرانی فہرست اب بھی آپ کے QR کوڈ میں ہے اور پرانے جملے سے کھلتی ہے۔
+tool,activeTag,Current key,موجودہ کلید
+tool,histT,History,تاریخ
+tool,active,Current,موجودہ
+tool,del,Delete,حذف کریں
+tool,histNote,Tap a date to show that key again. The current key cannot be deleted.,اس کلید کو دوبارہ دکھانے کے لیے تاریخ پر ٹیپ کریں۔ موجودہ کلید حذف نہیں ہو سکتی۔
+tool,sw1,Sign in with your old key,اپنی پرانی کلید سے سائن اِن کریں
+tool,sw2,Set your new key there,وہاں اپنی نئی کلید لگائیں
+tool,sw3,Tell your list it is done,اپنی فہرست کو بتائیں کہ کام ہو گیا
+tool,swOldL,Your old sentence,آپ کا پرانا جملہ
+tool,swShow,Show my old key,میری پرانی کلید دکھائیں
+tool,swOldNote,Made from your old sentence.,آپ کے پرانے جملے سے بنی ہے۔
+tool,swNote,The tool cannot see your account. The mark is removed only when you confirm.,ٹول آپ کا اکاؤنٹ نہیں دیکھ سکتا۔ نشان صرف آپ کی تصدیق پر ہٹتا ہے۔
+tool,swDone,I changed it,میں نے بدل دی
+tool,m_oldNo,That sentence does not open an older list in your QR code.,یہ جملہ آپ کے QR کوڈ کی کوئی پرانی فہرست نہیں کھولتا۔
+tool,m_marked,Marked as changed.,بدلی ہوئی کے طور پر نشان زد۔
+tool,swDisk,"For a drive, add the new key while the drive is unlocked, then remove the old one. Choose Already encrypted below to get both commands.",ڈرائیو کے لیے، ڈرائیو ان لاک ہونے کے دوران نئی کلید شامل کریں، پھر پرانی ہٹا دیں۔ دونوں کمانڈ پانے کے لیے نیچے پہلے سے انکرپٹ ہے منتخب کریں۔
+tool,tCheckT,Check this copy,اس نقل کی جانچ کریں
+tool,tCheckD,Runs the method's 12 published test values inside this copy.,طریقے کی 12 شائع شدہ آزمائشی قدریں اسی نقل کے اندر چلاتا ہے۔
+tool,tCheckB,Run the check,جانچ چلائیں
+tool,m_checking,Checking {0} of 12,جانچ جاری: 12 میں سے {0}
+tool,m_checkOk,12 of 12 test values passed.,12 میں سے 12 آزمائشی قدریں درست نکلیں۔
+tool,m_checkBad,Only {0} of 12 test values passed. Do not use this copy.,12 میں سے صرف {0} آزمائشی قدریں درست نکلیں۔ یہ نقل استعمال نہ کریں۔
+tool,saveT,Export my list,میری فہرست برآمد کریں
+tool,tNewT,New sentence,نیا جملہ
+tool,tNewD,"Change your sentence, or start again if you forgot it. Nothing is removed: older lists stay in your QR code, still locked.",اپنا جملہ بدلیں، یا بھول گئے ہوں تو نئے سرے سے شروع کریں۔ کچھ نہیں ہٹتا: پرانی فہرستیں آپ کے QR کوڈ میں مقفل رہتی ہیں۔
+tool,tNewB,Use a new sentence,نیا جملہ استعمال کریں
+tool,tFoot,None of these send anything. Your sentence and your keys never leave this device.,ان میں سے کوئی چیز کچھ نہیں بھیجتی۔ آپ کا جملہ اور آپ کی کلیدیں کبھی اس آلے سے باہر نہیں جاتیں۔
+tool,saveD,"One QR code holds your locked list. Next time, scan it and type your sentence.",ایک QR کوڈ میں آپ کی مقفل فہرست ہوتی ہے۔ اگلی بار اسے اسکین کریں اور اپنا جملہ لکھیں۔
+tool,hintL,List label or hint,فہرست کا لیبل یا اشارہ
+tool,hintWarn,Anyone who has the QR code can read this label. Do not use words from your sentence.,جس کے پاس بھی QR کوڈ ہو وہ یہ لیبل پڑھ سکتا ہے۔ اپنے جملے کے الفاظ استعمال نہ کریں۔
+tool,m_saveNone,There is no list to export yet. Make a key first.,برآمد کرنے کے لیے ابھی کوئی فہرست نہیں۔ پہلے ایک کلید بنائیں۔
+tool,m_five,"Your sentence is too short to protect an exported list. Make it at least 5 words or 20 letters, then export.",آپ کا جملہ برآمد شدہ فہرست کی حفاظت کے لیے بہت چھوٹا ہے۔ اسے کم از کم 5 الفاظ یا 20 حروف کا بنائیں، پھر برآمد کریں۔
+tool,m_hintWord,The label repeats a word from your sentence. Choose different words.,لیبل میں آپ کے جملے کا ایک لفظ دہرایا گیا ہے۔ دوسرے الفاظ چنیں۔
+tool,m_loaded,Locked lists found: {0}. Type a list’s sentence to open it.,مقفل فہرستیں ملیں: {0}۔ کسی فہرست کو کھولنے کے لیے اس کا جملہ لکھیں۔
+tool,m_loadNone,No new list was found in it.,اس میں کوئی نئی فہرست نہیں ملی۔
+tool,m_loadBad,That is not a 1keygen code or keys file.,یہ 1keygen کوڈ یا کلیدوں کی فائل نہیں ہے۔
+tool,nsD,"Use this if someone may know your sentence, or you want a better one. Nothing is removed.",اسے تب استعمال کریں جب شاید کسی کو آپ کا جملہ معلوم ہو، یا آپ بہتر جملہ چاہتے ہوں۔ کچھ نہیں ہٹتا۔
+tool,ns0L,Your current sentence,آپ کا موجودہ جملہ
+tool,ns1L,Your new sentence,آپ کا نیا جملہ
+tool,ns2L,Your new sentence again,آپ کا نیا جملہ دوبارہ
+tool,nsNextT,What happens next,آگے کیا ہوگا
+tool,nsN1,"Your key names are copied into a new list, locked with the new sentence.",آپ کی کلیدوں کے نام ایک نئی فہرست میں نقل ہوتے ہیں جو نئے جملے سے مقفل ہوتی ہے۔
+tool,nsN2,Each key is marked until you change it at its account.,ہر کلید پر نشان رہتا ہے جب تک آپ اسے اس کے اکاؤنٹ میں بدل نہ دیں۔
+tool,nsN3,Your old list stays in your QR code. It opens with your old sentence.,آپ کی پرانی فہرست آپ کے QR کوڈ میں رہتی ہے۔ وہ آپ کے پرانے جملے سے کھلتی ہے۔
+tool,nsForgotT,Forgot your current sentence?,موجودہ جملہ بھول گئے؟
+tool,nsForgotD,"Close this, type a new sentence on the first screen and choose Start a new list. Your old list stays, still locked, in case you remember.",اسے بند کریں، پہلی اسکرین پر نیا جملہ لکھیں اور نئی فہرست شروع کریں منتخب کریں۔ آپ کی پرانی فہرست مقفل حالت میں رہتی ہے، شاید آپ کو یاد آ جائے۔
+tool,nsDo,Make my new list,میری نئی فہرست بنائیں
+tool,m_nsNoList,Open your list first: type your current sentence on the first screen and make at least one key.,پہلے اپنی فہرست کھولیں: پہلی اسکرین پر اپنا موجودہ جملہ لکھیں اور کم از کم ایک کلید بنائیں۔
+tool,m_nsCur,That is not the sentence you opened this list with.,یہ وہ جملہ نہیں جس سے آپ نے یہ فہرست کھولی تھی۔
+tool,m_nsSame,The new sentence is the same as the current one.,نیا جملہ موجودہ جملے جیسا ہی ہے۔
+tool,m_nsFive,Make the new sentence at least 5 words or 20 letters.,نیا جملہ کم از کم 5 الفاظ یا 20 حروف کا بنائیں۔
+tool,m_nsDone,Your new list is ready. Change each marked key at its account.,آپ کی نئی فہرست تیار ہے۔ ہر نشان زد کلید کو اس کے اکاؤنٹ میں بدلیں۔
+tool,m_nsExists,That sentence already opens a list in your QR code.,یہ جملہ پہلے ہی آپ کے QR کوڈ کی ایک فہرست کھولتا ہے۔
+tool,c_stored,A key I was given,مجھے دی گئی کلید
+tool,c_stored_d,"Recovery codes, a bank PIN, a Wi-Fi password",بحالی کوڈ، بینک کا پن، وائی فائی پاس ورڈ
+tool,q3_stored,Add a recovery key or a key you were given,بحالی کلید یا آپ کو دی گئی کوئی کلید شامل کریں
+tool,mk_stored,Add to my list,میری فہرست میں شامل کریں
+tool,r_stored,Your stored key,آپ کی رکھی ہوئی کلید
+tool,stTitleL,Title,عنوان
+tool,stTitleP,e.g. home wifi,مثلاً گھر کا wifi
+tool,stKeyL,The key,کلید
+tool,stKeyN,Typed or pasted by you. The tool does not make or change it.,آپ نے لکھی یا پیسٹ کی ہے۔ ٹول اسے نہ بناتا ہے نہ بدلتا ہے۔
+tool,stWarn,"This key is stored, not made. It is kept inside your list, locked with your sentence. It exists only in the QR code you export: if you lose that, this key is gone. Export your list after adding it.",یہ کلید بنائی نہیں جاتی، رکھی جاتی ہے۔ یہ آپ کی فہرست کے اندر آپ کے جملے سے مقفل رہتی ہے۔ یہ صرف اس QR کوڈ میں موجود ہے جو آپ برآمد کرتے ہیں: وہ کھو گیا تو یہ کلید بھی گئی۔ اسے شامل کرنے کے بعد اپنی فہرست برآمد کریں۔
+tool,m_stTitle,Give the key a title.,کلید کو ایک عنوان دیں۔
+tool,m_stKey,Type or paste the key.,کلید لکھیں یا پیسٹ کریں۔
+tool,m_stVer,"The key number must be a whole number, 1 or more.",کلید نمبر مکمل عدد ہونا چاہیے، 1 یا زیادہ۔
+tool,i_stored,Stored in your list exactly as you typed it. It does not depend on your sentence.,آپ کی فہرست میں بالکل ویسے ہی رکھی ہے جیسے آپ نے لکھی۔ یہ آپ کے جملے پر منحصر نہیں۔
+tool,addedOn,added {0},شامل کی گئی {0}
+tool,grpMade,"Keys we regenerate, never stored",کلیدیں جو ہم دوبارہ بناتے ہیں، کبھی ذخیرہ نہیں ہوتیں
+tool,grpStored,Recovery keys and keys you were given,بحالی کلیدیں اور آپ کو دی گئی کلیدیں
+tool,unsavedStored,"Keys you added are not exported yet. Export your list, or they are lost when you close this page.",آپ کی شامل کردہ کلیدیں ابھی برآمد نہیں ہوئیں۔ اپنی فہرست برآمد کریں، ورنہ یہ صفحہ بند کرتے ہی وہ ضائع ہو جائیں گی۔
+tool,symNote,Tap a symbol to add or remove it.,شامل کرنے یا ہٹانے کے لیے علامت پر ٹیپ کریں۔
+tool,m_symNone,"Choose at least one symbol, or turn symbols off.",کم از کم ایک علامت چنیں، یا علامات بند کر دیں۔
+tool,grpNote,Shown in groups of four for easy reading. The gaps are not part of the key.,آسانی سے پڑھنے کے لیے چار چار کے گروپ میں دکھائی گئی ہے۔ درمیانی جگہ کلید کا حصہ نہیں۔
+tool,replB,Regenerate,دوبارہ بنائیں
+tool,replQ,"Make a new key? Use this when the key leaked, expired or must be changed. You will then change it at the account.",نئی کلید بنائیں؟ اسے تب استعمال کریں جب کلید افشا ہو گئی ہو، اس کی مدت ختم ہو گئی ہو یا اسے بدلنا ضروری ہو۔ اس کے بعد آپ اسے اکاؤنٹ میں بدلیں گے۔
+tool,replDo,Make a new key,نئی کلید بنائیں
+tool,cancel,Cancel,منسوخ کریں
+tool,archT,Archived keys ({0}),محفوظ شدہ پرانی کلیدیں ({0})
+tool,archDel,Delete all archived,تمام محفوظ شدہ حذف کریں
+tool,archDelSure,Press again to delete all archived keys,تمام محفوظ شدہ کلیدیں حذف کرنے کے لیے دوبارہ دبائیں
+tool,selGo,Select,منتخب کریں
+tool,selCount,{0} of {1} chosen,{1} میں سے {0} منتخب
+tool,selAll,Choose all,سب منتخب کریں
+tool,selNote,Deleting removes a name and its history from your list.,حذف کرنے سے نام اور اس کی تاریخ آپ کی فہرست سے نکل جاتی ہے۔
+tool,selDo,Delete,حذف کریں
+tool,selSure,Sure? Delete {0},یقین ہے؟ {0} حذف کریں
+tool,m_selDone,Deleted from your list: {0}.,آپ کی فہرست سے حذف ہوئیں: {0}۔
+tool,m_hintNeed,Give this list a label or a hint before you export.,برآمد کرنے سے پہلے اس فہرست کو کوئی لیبل یا اشارہ دیں۔
+tool,modIf,Modify key settings if refused,مسترد ہو تو کلید کی ترتیبات بدلیں
+tool,saveLong,Export my list,میری فہرست برآمد کریں
+tool,myKeysB,My keys,میری کلیدیں
+tool,stUnsaved,Not exported yet,ابھی برآمد نہیں ہوئی
+tool,stSaved,Exported. Keep it somewhere safe.,برآمد ہو گئی۔ اسے محفوظ جگہ رکھیں۔
+tool,stCopy,Your exported list is up to date.,آپ کی برآمد شدہ فہرست تازہ ہے۔
+tool,haveCopy,Open my QR code,میرا QR کوڈ کھولیں
+tool,saveKey,Add to keys list,کلیدوں کی فہرست میں شامل کریں
+tool,m_kept,Added to your list: {0}.,آپ کی فہرست میں شامل ہوئی: {0}۔
+tool,stChanged,Changes not exported yet,تبدیلیاں ابھی برآمد نہیں ہوئیں
+tool,langA,Language,زبان
+tool,pmodeL,Pattern style,پیٹرن کا انداز
+tool,pEasy,Easy,آسان
+tool,pComplex,Complex,پیچیدہ
+tool,pmodeN,"Easy: neighbouring dots only, and lines never cross. Complex: any move the phone allows.",آسان: صرف ساتھ والے نقطے، اور لکیریں کبھی ایک دوسرے کو نہیں کاٹتیں۔ پیچیدہ: ہر وہ حرکت جس کی فون اجازت دے۔
+tool,fileSaved,exported {0},برآمد {0}
+tool,m_savedSame,Exported to {0}.,{0} میں برآمد ہوئی۔
+tool,m_savedDl,"Exported as {0} in your downloads. If an older file with this name is there, keep this new one.",آپ کے ڈاؤن لوڈز میں {0} کے نام سے برآمد ہوئی۔ اگر وہاں اسی نام کی پرانی فائل ہو تو یہ نئی والی رکھیں۔
+tool,selShow,Show,دکھائیں
+tool,m_showSkip,{0} of the chosen keys are still to be changed. Open them one at a time.,منتخب کلیدوں میں سے {0} ابھی بدلنی ہیں۔ انہیں ایک ایک کر کے کھولیں۔
+tool,rowSet,Settings,ترتیبات
+tool,rowNew,Regenerate,دوبارہ بنائیں
+tool,rowDel,Delete,حذف کریں
+tool,rowDelSure,Delete it?,حذف کریں؟
+tool,rowMore,History and details,تاریخ اور تفصیل
+tool,rowShow,Show or hide this key,یہ کلید دکھائیں یا چھپائیں
+tool,rowMaking,Making your key…,آپ کی کلید بن رہی ہے…
+tool,m_newV,A new key was made for {0}. Now change it at the account. The old key is in its history.,{0} کے لیے نئی کلید بن گئی۔ اب اسے اکاؤنٹ میں بدلیں۔ پرانی کلید اس کی تاریخ میں ہے۔
+tool,pasteLink,I have it as text,میرے پاس یہ متن کی شکل میں ہے
+tool,pasteL,Paste your text code or link,اپنا متنی کوڈ یا لنک پیسٹ کریں
+tool,pasteDo,Open,کھولیں
+tool,m_codeLine,Line {0} of the text code has a mistake. Check that line and try again.,متنی کوڈ کی سطر {0} میں غلطی ہے۔ وہ سطر دیکھیں اور دوبارہ کوشش کریں۔
+tool,m_codeCut,This code is incomplete or was changed. Scan it or copy it again.,یہ کوڈ نامکمل ہے یا بدلا گیا ہے۔ اسے دوبارہ اسکین یا کاپی کریں۔
+tool,m_oldBrowser,This browser is too old to open this list. Use a current browser.,یہ براؤزر اس فہرست کو کھولنے کے لیے بہت پرانا ہے۔ نیا براؤزر استعمال کریں۔
+tool,svNext,Generate my QR code,میرا QR کوڈ بنائیں
+tool,svPrint,Print,پرنٹ کریں
+tool,svText,Copy as text,متن کے طور پر کاپی کریں
+tool,svFile,Export as a keys file (for the offline tool),کلیدوں کی فائل کے طور پر برآمد کریں (آف لائن ٹول کے لیے)
+tool,svInfo,"This QR code holds your locked lists ({0}). Point a phone camera at it, or choose the exported file under “Open my QR code”.",اس QR کوڈ میں آپ کی مقفل فہرستیں ہیں ({0})۔ فون کا کیمرا اس پر لائیں، یا برآمد شدہ فائل «میرا QR کوڈ کھولیں» میں منتخب کریں۔
+tool,svBig,The QR code exceeds the supported limit.,QR کوڈ معاونت یافتہ حد سے بڑا ہے۔
+tool,m_svImg,Exported as {0} in your downloads.,آپ کے ڈاؤن لوڈز میں {0} کے نام سے برآمد ہوئی۔
+tool,m_svText,"Text code copied. Paste it somewhere you keep, such as a note or an email to yourself.",متنی کوڈ کاپی ہو گیا۔ اسے ایسی جگہ پیسٹ کریں جو آپ سنبھال کر رکھتے ہیں، جیسے کوئی نوٹ یا خود کو بھیجی گئی ای میل۔
+tool,m_svNoCopy,This browser did not allow copying. Use Export as file instead.,اس براؤزر نے کاپی کی اجازت نہیں دی۔ اس کی جگہ فائل کے طور پر برآمد کریں استعمال کریں۔
+tool,svPaper,a printed page,چھپا ہوا صفحہ
+tool,svTextName,a text code,متنی کوڈ
+tool,svAlt,Your code as a QR code,QR کوڈ کی شکل میں آپ کا کوڈ
+tool,pgTitle,My 1keygen code,میرا 1keygen کوڈ
+tool,pg1,"Point a phone camera at this QR code, or open this file at 1keygen.com.",فون کا کیمرا اس QR کوڈ پر لائیں، یا یہ فائل 1keygen.com پر کھولیں۔
+tool,pg2,Then type your sentence. Without your sentence this page is useless to anyone.,پھر اپنا جملہ لکھیں۔ آپ کے جملے کے بغیر یہ صفحہ کسی کے کام کا نہیں۔
+tool,pgDate,Exported {0},برآمد {0}
+tool,pgLists,Lists: {0},فہرستیں: {0}
+tool,pgFoot,A public tool from AMADSYS,AMADSYS کا ایک عوامی ٹول
+tool,svExport,Export as file,فائل کے طور پر برآمد کریں
+tool,svMore,Other ways to keep it,اسے رکھنے کے دوسرے طریقے
+tool,svWhy,Why?,کیوں؟
+tool,svTip,"One QR code holds about 2,100 characters of locked data, and recovery keys take most of it. This list is larger. Export it as a file instead: a file has no size limit and opens the same way, under “Open my QR code”.","ایک QR کوڈ میں تقریباً 2,100 حروف کا مقفل ڈیٹا آتا ہے، اور اس کا زیادہ تر حصہ بحالی کلیدیں لیتی ہیں۔ یہ فہرست اس سے بڑی ہے۔ اس کی جگہ اسے فائل کے طور پر برآمد کریں: فائل کے سائز کی کوئی حد نہیں اور وہ اسی طرح «میرا QR کوڈ کھولیں» میں کھلتی ہے۔"
+tool,svOnly,This QR code holds this list only ({0}). Your lists together exceed one QR code: open each list and export its own.,اس QR کوڈ میں صرف یہی فہرست ہے ({0})۔ آپ کی تمام فہرستیں مل کر ایک QR کوڈ سے زیادہ ہیں: ہر فہرست کھولیں اور اس کا اپنا کوڈ برآمد کریں۔
+tool,savedOn,exported {0},برآمد {0}
+tool,regen,Regenerate,دوبارہ بنائیں
+tool,picsAdd,Three pictures · optional,تین تصویریں · اختیاری
+tool,picsChange,Change,بدلیں
+tool,picsOff,Remove,ہٹائیں
+tool,picsEye,Show or hide my pictures,میری تصویریں دکھائیں یا چھپائیں
+tool,pics_who,Who,کون
+tool,pics_what,What,کیا
+tool,pics_where,Where,کہاں
+tool,picsQ_who,Who?,کون؟
+tool,picsQ_what,What?,کیا؟
+tool,picsQ_where,Where?,کہاں؟
+tool,picsSubNew,"An optional extra beside your sentence. Tap the same three pictures, in the same order, every time. They are never stored.",آپ کے جملے کے ساتھ ایک اختیاری اضافہ۔ ہر بار وہی تین تصویریں اسی ترتیب سے ٹیپ کریں۔ یہ کبھی ذخیرہ نہیں ہوتیں۔
+tool,picsSubOpen,This list uses three pictures after your sentence. Tap them in order.,یہ فہرست آپ کے جملے کے بعد تین تصویریں استعمال کرتی ہے۔ انہیں ترتیب سے ٹیپ کریں۔
+tool,picsMove,"The pictures change places every time, so look for the picture, not where it sits.",تصویریں ہر بار جگہ بدلتی ہیں، اس لیے تصویر ڈھونڈیں، اس کی جگہ نہیں۔
+tool,picsWarn,"Make a little story of them, such as “the falcon flies a kite on the mountain”. If you forget them, the keys made with them cannot be made again. Nobody can recover them, including us.",ان سے ایک چھوٹی سی کہانی بنا لیں، جیسے «باز پہاڑ پر پتنگ اڑاتا ہے»۔ اگر آپ انہیں بھول گئے تو ان سے بنی کلیدیں دوبارہ نہیں بن سکتیں۔ کوئی انہیں واپس نہیں لا سکتا، ہم بھی نہیں۔
+tool,m_picsSet,"Three pictures chosen. Press the eye to see them, then Next.",تین تصویریں چن لی گئیں۔ دیکھنے کے لیے آنکھ والا بٹن دبائیں، پھر آگے۔
+tool,m_nomatchPics,"This sentence with these pictures does not open any list here. Check the sentence and the pictures, or start a new list.",یہ جملہ ان تصویروں کے ساتھ یہاں کوئی فہرست نہیں کھولتا۔ جملہ اور تصویریں دیکھیں، یا نئی فہرست شروع کریں۔
+tool,hintPics,three pictures,تین تصویریں
+tool,picsEnter,Tap my three pictures,میری تین تصویریں ٹیپ کریں
+tool,hintPh,"e.g. Work, Family",مثلاً کام، خاندان
+tool,svNote,Locked with your sentence. A forgotten sentence cannot be recovered by anyone.,آپ کے جملے سے مقفل ہے۔ بھولا ہوا جملہ کوئی واپس نہیں لا سکتا۔
+tool,rowUndo,Undo,واپس لیں
+tool,m_undone,Back to the previous key for {0}.,{0} کے لیے پچھلی کلید واپس آ گئی۔
+tool,s1w,"If you forget your sentence, nobody can recover it, including us.",اگر آپ اپنا جملہ بھول گئے تو کوئی اسے واپس نہیں لا سکتا، ہم بھی نہیں۔
+tool,helpMark,?,؟
+tool,part1,Type sentence,جملہ لکھیں
+tool,part2,Add keys,کلیدیں شامل کریں
+tool,part3,Export list,فہرست برآمد کریں
+tool,inclN,Keys included: {0},شامل کلیدیں: {0}
+tool,inclLists,Locked lists included: {0},شامل مقفل فہرستیں: {0}
+tool,inclMade,Made from your sentence: only the name is included,آپ کے جملے سے بنی: صرف نام شامل ہے
+tool,inclKept,"Keys you were given: included, locked",آپ کو دی گئی کلیدیں: شامل، مقفل
+tool,inclOther,Other locked lists exported with it: {0},ساتھ برآمد ہونے والی دوسری مقفل فہرستیں: {0}
+tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,یہ ترجمہ AI نے کیا ہے اور کچھ جگہوں پر اس میں درستی کی ضرورت ہو سکتی ہے۔ آپ زبانوں کے مینو سے انگریزی منتخب کر سکتے ہیں۔
+landing,cand,Release candidate for review. Not the public release yet.,جائزے کے لیے امیدوار ورژن۔ یہ ابھی عوامی اجرا نہیں ہے۔
+landing,navHow,How it works,یہ کیسے کام کرتا ہے
+landing,navCheck,Check it yourself,خود جانچیں
+landing,themeAria,Switch between light and dark,ہلکے اور گہرے انداز کے درمیان بدلیں
+landing,langA,Language,زبان
+landing,h1a,One sentence.,ایک جملہ۔
+landing,h1b,Every key.,ہر کلید۔
+landing,lead,"Remember one sentence. Open this site on any device, at any time, and get any password, PIN or recovery key back.",ایک جملہ یاد رکھیں۔ یہ سائٹ کسی بھی آلے پر، کسی بھی وقت کھولیں، اور کوئی بھی پاس ورڈ، پن یا بحالی کلید واپس پائیں۔
+landing,open,Open the tool,ٹول کھولیں
+landing,facts,Sends nothing. No account. Nothing to install.,کچھ نہیں بھیجتا۔ کوئی اکاؤنٹ نہیں۔ کچھ انسٹال نہیں کرنا۔
+landing,demoCap,Example,مثال
+landing,demoSen,Your sentence,آپ کا جملہ
+landing,demoName,PIN for: bank card,پن برائے: بینک کارڈ
+landing,demoNote,The same sentence and name always give the same PIN.,وہی جملہ اور وہی نام ہمیشہ وہی پن دیتے ہیں۔
+landing,howT,How it works,یہ کیسے کام کرتا ہے
+landing,howS,"Three steps, and no account.",تین مرحلے، اور کوئی اکاؤنٹ نہیں۔
+landing,s1T,Type your sentence,اپنا جملہ لکھیں
+landing,s1,"A small private memory, in your own language. It never leaves your device.",ایک چھوٹی سی ذاتی یاد، آپ کی اپنی زبان میں۔ یہ کبھی آپ کے آلے سے باہر نہیں جاتی۔
+landing,s2T,Add the keys you need,جو کلیدیں چاہییں وہ شامل کریں
+landing,s2,"A password, a PIN, a phone pattern, a vault key or a disk key. Name each after the thing itself. The same sentence and name always make the same key.",پاس ورڈ، پن، فون کا پیٹرن، تجوری کی کلید یا ڈسک کی کلید۔ ہر ایک کا نام اسی چیز کے نام پر رکھیں۔ وہی جملہ اور وہی نام ہمیشہ وہی کلید بناتے ہیں۔
+landing,s3T,Export one QR code,ایک QR کوڈ برآمد کریں
+landing,s3,"It holds your list of names and any recovery keys you were given, locked with your sentence. Next time, scan it and type your sentence.",اس میں آپ کے ناموں کی فہرست اور آپ کو دی گئی بحالی کلیدیں ہوتی ہیں، آپ کے جملے سے مقفل۔ اگلی بار اسے اسکین کریں اور اپنا جملہ لکھیں۔
+landing,halfT,One half you remember. The other you can leave anywhere.,آدھا حصہ آپ یاد رکھتے ہیں۔ باقی آدھا آپ کہیں بھی چھوڑ سکتے ہیں۔
+landing,halfS,Nothing is kept by this site.,یہ سائٹ کچھ نہیں رکھتی۔
+landing,half1K,Your half,آپ کا حصہ
+landing,half1T,Your sentence,آپ کا جملہ
+landing,half1,"Only in your head. It is never written down, never stored and never sent. It makes your passwords and PINs again every time, the same on every device.",صرف آپ کے ذہن میں۔ اسے کبھی لکھا، ذخیرہ یا بھیجا نہیں جاتا۔ یہ ہر بار آپ کے پاس ورڈ اور پن دوبارہ بناتا ہے، ہر آلے پر ایک جیسے۔
+landing,half2K,The other half,دوسرا حصہ
+landing,half2T,Your QR code,آپ کا QR کوڈ
+landing,half2,"One image that holds your list of names and any recovery keys you were given, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.",ایک تصویر جس میں آپ کے ناموں کی فہرست اور آپ کو دی گئی بحالی کلیدیں ہوتی ہیں، آپ کے جملے سے مقفل۔ اسے چھاپیں، فائل رکھیں یا خود کو ای میل کریں: آپ کے جملے کے بغیر یہ کسی کے کام کی نہیں۔ کھولنے کے لیے اسے فون کے کیمرے سے اسکین کریں۔
+landing,picsT,Optional: three pictures.,اختیاری: تین تصویریں۔
+landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and never stored.",جملے کے ساتھ ایک اضافے کے طور پر، اپنی ترتیب سے کون، کیا اور کہاں ٹیپ کریں۔ یاد رکھنا آسان، ہر زبان میں ایک جیسی، اور کبھی ذخیرہ نہیں ہوتیں۔
+landing,famT,Sound familiar?,جانا پہچانا لگتا ہے؟
+landing,famS,The situations 1keygen is for.,وہ حالات جن کے لیے 1keygen بنا ہے۔
+landing,f1T,“I forgot it again.”,«میں پھر بھول گیا۔»
+landing,f1,"No reset emails. Type your sentence and the site’s name, and the same password comes back.",کوئی ری سیٹ ای میل نہیں۔ اپنا جملہ اور سائٹ کا نام لکھیں، اور وہی پاس ورڈ واپس آ جاتا ہے۔
+landing,f2T,“I use one password everywhere.”,«میں ہر جگہ ایک ہی پاس ورڈ رکھتا ہوں۔»
+landing,f2,"Every site gets its own strong password, and you still remember only one thing.",ہر سائٹ کو اس کا اپنا مضبوط پاس ورڈ ملتا ہے، اور آپ کو پھر بھی صرف ایک چیز یاد رکھنی ہوتی ہے۔
+landing,f3T,“My phone died.”,«میرا فون خراب ہو گیا۔»
+landing,f3,"Recovery codes and other keys you were given are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.",بحالی کوڈ اور آپ کو دی گئی دوسری کلیدیں ایک ایسی تصویر میں مقفل رہتی ہیں جسے آپ چھاپ سکتے ہیں۔ اسے کسی بھی فون سے اسکین کریں، اپنا جملہ لکھیں، اور وہ واپس آ جاتی ہیں۔
+landing,f4T,“The site makes me change it.”,«سائٹ مجھے اسے بدلنے پر مجبور کرتی ہے۔»
+landing,f4,Press Regenerate and you have a new one. Your list remembers which one is current.,دوبارہ بنائیں دبائیں اور نیا تیار ہے۔ آپ کی فہرست یاد رکھتی ہے کہ موجودہ کون سا ہے۔
+landing,f5T,“I already have a password manager.”,«میرے پاس پہلے سے پاس ورڈ منیجر ہے۔»
+landing,f5,"Good. Use 1keygen for the keys it cannot keep: your phone’s PIN, your computer’s login, your disk’s recovery key and the manager’s own master password.",اچھی بات ہے۔ 1keygen ان کلیدوں کے لیے رکھیں جنہیں وہ نہیں رکھ سکتا: آپ کے فون کا پن، کمپیوٹر کا لاگ اِن، ڈسک کی بحالی کلید اور خود منیجر کا مرکزی پاس ورڈ۔
+landing,f6T,"“Work, family and me.”",«کام، خاندان اور میں۔»
+landing,f6,Keep separate lists. Each one has its own sentence and its own keys.,الگ الگ فہرستیں رکھیں۔ ہر ایک کا اپنا جملہ اور اپنی کلیدیں ہوتی ہیں۔
+landing,knowT,Know this before you start,شروع کرنے سے پہلے یہ جان لیں
+landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",اگر آپ اپنا جملہ بھول گئے تو اس سے بنی ہر کلید ضائع ہو جائے گی۔ کوئی اسے واپس نہیں لا سکتا، ہم بھی نہیں۔
+landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.",جو بھی آپ کا جملہ جان لے وہ آپ کی تمام کلیدیں بنا سکتا ہے۔ اسے کبھی کسی چیٹ، ای میل یا نوٹ میں نہ لکھیں۔
+landing,k3,Use a different sentence for disks than for passwords.,ڈسکوں کے لیے پاس ورڈ والے جملے سے مختلف جملہ رکھیں۔
+landing,chkT,Check it yourself,خود جانچیں
+landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.",یہ ٹول ایک پڑھی جا سکنے والی فائل ہے۔ یہ بغیر انٹرنیٹ کے کام کرتا ہے، اور آپ جانچ سکتے ہیں کہ آپ کو ملی ہوئی نقل وہی ہے جو ہم نے شائع کی۔
+landing,fpL,SHA-256 of the tool file (1keygen.html),ٹول کی فائل (1keygen.html) کا SHA-256
+landing,c1,Download the tool file (1keygen.html).,ٹول کی فائل ڈاؤن لوڈ کریں (1keygen.html)۔
+landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,ڈاؤن لوڈ کی گئی فائل کا SHA-256 نکالیں اور اوپر دیے گئے نشان سے ملائیں۔
+landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",ٹول کے اندر ٹولز میں «اس نقل کی جانچ کریں» منتخب کریں: یہ 12 عوامی آزمائشی کلیدیں بنا کر انہیں ملاتا ہے۔
+landing,later,The offline version and the written method will be published on GitHub with the public release.,آف لائن ورژن اور تحریری طریقہ عوامی اجرا کے ساتھ GitHub پر شائع ہوں گے۔
+landing,by,A public tool from,ایک عوامی ٹول، منجانب
+landing,method,"Method 1.0. The same inputs always give the same key, on any device.",طریقہ 1.0۔ وہی اِن پٹ ہر آلے پر ہمیشہ وہی کلید دیتے ہیں۔
+landing,vid1T,"Why 1keygen, in 30 seconds",1keygen کیوں، 30 سیکنڈ میں
+landing,vid2T,"Watch it used, step by step · 90 seconds",استعمال ہوتے دیکھیں، قدم بہ قدم · 90 سیکنڈ
+landing,vidPlay,Play the video,ویڈیو چلائیں
+landing,vidOpen,Watch on YouTube,یوٹیوب پر دیکھیں
+landing,priv,No cookies and no tracking script in the tool.,ٹول میں نہ کوئی کوکی ہے نہ کوئی ٹریکنگ اسکرپٹ۔
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,یہ ترجمہ AI نے کیا ہے اور کچھ جگہوں پر اس میں درستی کی ضرورت ہو سکتی ہے۔ آپ زبانوں کے مینو سے انگریزی منتخب کر سکتے ہیں۔

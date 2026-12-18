@@ -1,0 +1,395 @@
+﻿where,key,English,zh
+tool,tag,Strong keys from one sentence only you know. Works offline. Sends nothing.,用一句只有你知道的话生成强密钥。可离线使用。不发送任何内容。
+tool,show,Show what I type,显示我输入的内容
+tool,again,Type it again (when you create a new key),再输入一次（创建新密钥时）
+tool,s1n,"Write it in your own language. Only letters and numbers count: capitals, spaces and punctuation make no difference.",用你自己的语言来写。只有字母和数字算数：大小写、空格和标点都不影响结果。
+tool,s1b,"First time: generate one key here and on a second device, and check that they match. Keyboards can differ.",第一次使用：在这里和另一台设备上各生成一个密钥，确认两者一致。不同键盘可能有差异。
+tool,s2,What do you need?,你需要什么？
+tool,c_password,Password,密码
+tool,c_password_d,"Email, websites and apps",邮箱、网站和应用
+tool,c_pin,PIN,PIN 码
+tool,c_pin_d,"Bank, card or phone code",银行、银行卡或手机的数字码
+tool,c_pattern,Pattern,图案
+tool,c_pattern_d,Swipe lock for a phone,手机的滑动解锁
+tool,c_vault,Vault,保险库
+tool,c_vault_d,Password manager master key,密码管理器的主密钥
+tool,c_disk,Disk,磁盘
+tool,c_disk_d,BitLocker recovery key,BitLocker 恢复密钥
+tool,c_dev,Developer,开发者
+tool,c_dev_d,Hex or Base64 secret,Hex 或 Base64 密钥
+tool,n_password,Website or app name,网站或应用名称
+tool,n_vault,Password manager name,密码管理器名称
+tool,n_pin,What the PIN is for,这个 PIN 码的用途
+tool,n_pattern,Which phone,哪部手机
+tool,n_dev,System or service name,系统或服务名称
+tool,p_password,e.g. gmail,例如 gmail
+tool,p_vault,e.g. keepass,例如 keepass
+tool,p_pin,e.g. bank card,例如 银行卡
+tool,p_pattern,e.g. my phone,例如 我的手机
+tool,p_dev,e.g. api server,例如 api 服务器
+tool,len,Number of characters (8 to 256),字符数（8 到 256）
+tool,sym,Add symbols (for sites that demand them),添加符号（用于强制要求符号的网站）
+tool,digitsL,Number of digits,位数
+tool,dotsL,Number of dots,点数
+tool,fmt,Format,格式
+tool,bytes,Key size in bytes (16 to 256),密钥大小，单位字节（16 到 256）
+tool,diskWarn,"Use a different sentence for disks than for passwords. If an app ever leaks a password, an attacker can use it to guess that sentence offline.",磁盘请使用与密码不同的句子。如果某个应用泄露了密码，攻击者可以用它离线猜出那句话。
+tool,devType,Drive type,驱动器类型
+tool,internal,Internal,内置
+tool,external,External,外置
+tool,machine,Computer name,计算机名
+tool,letter,Drive letter,驱动器盘符
+tool,label,Drive label,驱动器卷标
+tool,hintInt,"Use the letter the drive has now. If Windows changes the letter later, keep typing the original one here.",使用驱动器现在的盘符。如果 Windows 以后更改了盘符，这里仍然输入原来的盘符。
+tool,hintExt,"Drive label is the name shown for the drive in File Explorer. Type it the same way every time, even if you rename the drive later.",卷标是文件资源管理器中显示的驱动器名称。每次都要输入完全相同的内容，即使你以后给驱动器改了名。
+tool,go,Generate,生成
+tool,r_password,Your password,你的密码
+tool,r_vault,Your vault key,你的保险库密钥
+tool,r_pin,Your PIN,你的 PIN 码
+tool,r_pattern,Your pattern,你的图案
+tool,r_dev,Your key,你的密钥
+tool,r_disk,Your BitLocker recovery key,你的 BitLocker 恢复密钥
+tool,patNote,"Start at the dot with the dark ring and follow the numbers. Dots are numbered 1 to 9, left to right, top to bottom.",从带深色圆环的点开始，按数字顺序连接。点的编号为 1 到 9，从左到右、从上到下。
+tool,ariaPat,Phone pattern,手机解锁图案
+tool,replay,Show the pattern again,再次显示图案
+tool,copy,Copy,复制
+tool,copied,Copied,已复制
+tool,copyNA,Copy not available here,此处无法复制
+tool,copyBlocked,Copy blocked by browser,浏览器阻止了复制
+tool,cmdTitle,Commands to run in PowerShell (as Administrator),在 PowerShell 中运行的命令（以管理员身份）
+tool,cLetter,Drive letter in Windows now,当前在 Windows 中的盘符
+tool,cState,Drive is now,驱动器当前状态
+tool,notEnc,Not encrypted,未加密
+tool,enc,Already encrypted,已加密
+tool,cSpace,Encrypt,加密范围
+tool,whole,Whole drive (slower),整个驱动器（较慢）
+tool,used,Used space only (faster),仅已用空间（较快）
+tool,cOs,This is the drive Windows runs from,这是 Windows 所在的驱动器
+tool,cWarn,"The drive must be unlocked before you run these commands: you can open it in File Explorer, or it is the Windows drive you are signed in to. A locked drive rejects them. Step 0 checks this. If the drive is locked and you have no key or password for it, nothing can open it.",运行这些命令之前，驱动器必须处于解锁状态：你能在文件资源管理器中打开它，或者它就是你当前登录的 Windows 驱动器。锁定的驱动器会拒绝这些命令。第 0 步会检查这一点。如果驱动器已锁定，而你既没有密钥也没有密码，就没有任何办法打开它。
+tool,cCopy,Copy commands,复制命令
+tool,cNote,"The commands contain no secret. PowerShell asks for the key when they run, so it stays out of the command history. Before your first drive, generate the same key on a second device and compare by eye.",这些命令不包含任何秘密。PowerShell 在运行时才询问密钥，所以密钥不会留在命令历史记录中。处理第一个驱动器之前，请在另一台设备上生成同一个密钥，并用眼睛核对。
+tool,cNoLetter,Enter the drive letter to see the commands.,输入盘符以查看命令。
+tool,foot3,A public tool from,公开工具，出自
+tool,m_noSentence,Enter your secret sentence in step 1.,请在第 1 步输入你的秘密句子。
+tool,m_differ,The two sentence entries differ.,两次输入的句子不一致。
+tool,m_machine,Enter the computer name (run: hostname).,请输入计算机名（运行：hostname）。
+tool,m_letter,Enter the drive letter (one letter).,请输入盘符（一个字母）。
+tool,m_label,Enter the drive label.,请输入驱动器卷标。
+tool,m_ver,The key number must be 1 or higher.,密钥编号必须为 1 或更大。
+tool,m_name,"Enter a name, so each key is different.",请输入名称，让每个密钥各不相同。
+tool,m_range,Enter a number from {0} to {1}.,请输入 {0} 到 {1} 之间的数字。
+tool,m_weak,"Your sentence is short: {0} words, {1} letters. Make it at least 5 words or 20 letters. Press Next again to use it as it is.",你的句子偏短：{0} 个词，{1} 个字符。请至少写 5 个词或 20 个字符。再按一次“下一步”可照原样使用。
+tool,m_error,Error: {0},错误：{0}
+tool,i_res,Result: {0} characters. ,结果：{0} 个字符。 
+tool,i_resHy,Result: {0} characters with hyphens. ,结果：{0} 个字符（含连字符）。 
+tool,i_bits,Strength about {0} bits.,强度约 {0} 位。
+tool,i_max,Strength about {0} bits (the most this method gives).,强度约 {0} 位（此方法的上限）。
+tool,i_pat, Patterns are the weakest lock. Prefer a 6-digit PIN if the phone allows it., 图案是最弱的锁。如果手机支持，建议改用 6 位 PIN 码。
+tool,i_pin," Fine where wrong guesses are limited, such as a card or phone.", 适合限制错误尝试次数的场合，例如银行卡或手机。
+tool,i_short, Short: use 16 or more where the system allows., 偏短：在系统允许的情况下请使用 16 或更长。
+tool,i_disk,"48 digits, the format Windows expects for a BitLocker recovery key.",48 位数字，即 Windows 要求的 BitLocker 恢复密钥格式。
+tool,h1,One sentence. Every key.,一句话。所有密钥。
+tool,sub,"Remember one sentence. Get any password or PIN back, on any device, whenever you need it.",只需记住一句话。任何密码或 PIN 码，在任何设备上，需要时都能找回。
+tool,back,Back,返回
+tool,next,Next,下一步
+tool,sentenceL,Your secret sentence,你的秘密句子
+tool,confirmLink,Type it again to be sure,再输入一次以确保无误
+tool,offline,Works offline. Sends nothing.,可离线使用。不发送任何内容。
+tool,ask2,What do you need a key for?,你需要哪种用途的密钥？
+tool,q3_password,What is this password for?,这个密码用在哪里？
+tool,q3_pin,What is this PIN for?,这个 PIN 码用在哪里？
+tool,q3_pattern,Which phone is this pattern for?,这个图案用于哪部手机？
+tool,q3_vault,Which password manager is it for?,用于哪个密码管理器？
+tool,q3_dev,Which system is this key for?,这个密钥用于哪个系统？
+tool,q3_disk,Which drive do you want to protect?,你想保护哪个驱动器？
+tool,mk_password,Generate my key,生成我的密钥
+tool,mk_pin,Generate my key,生成我的密钥
+tool,mk_pattern,Generate my key,生成我的密钥
+tool,mk_vault,Generate my key,生成我的密钥
+tool,mk_dev,Generate my key,生成我的密钥
+tool,mk_disk,Generate my key,生成我的密钥
+tool,more,More options,更多选项
+tool,verTag,Older key,旧密钥
+tool,another,Make another key,再创建一个密钥
+tool,expired,"For your safety, the key and the sentence were cleared after 10 minutes.",为了你的安全，密钥和句子已在 10 分钟后清除。
+tool,themeAria,Switch between light and dark,切换浅色和深色
+tool,showAria,Show or hide what I type,显示或隐藏我输入的内容
+tool,loading,Making your key,正在生成你的密钥
+tool,nameHint,"Use the name written on the thing itself: the site’s address, the app’s name, the phone’s model.",使用那样东西本身的名称：网站地址、应用名称、手机型号。
+tool,copyShort,Copy,复制
+tool,p_machine,e.g. vivobook,例如 vivobook
+tool,p_label,e.g. backup1,例如 backup1
+tool,cSpaceNote,"Used space only suits a new or empty drive. If the drive held private files before, choose Whole drive, so files you deleted earlier are protected too.",“仅已用空间”适合全新或空白的驱动器。如果驱动器以前存过私人文件，请选择“整个驱动器”，这样以前删除的文件也会受到保护。
+tool,howT,How to make a sentence you will not forget,如何写出一句不会忘的话
+tool,how1,Think of a small private memory that nobody else knows.,想一段只有你自己知道的小小私人回忆。
+tool,how2,"Write it as one sentence of five words or more (or at least 20 letters), with details: a colour, a place, a number.",把它写成一句五个词以上（或至少 20 个字符）的话，并加上细节：一种颜色、一个地点、一个数字。
+tool,how3,"Do not use a saying, a verse, a song line, or anything you have posted online.",不要用谚语、经文、歌词，或任何你在网上发过的内容。
+tool,exL,Example only. Make your own:,仅为示例，请写你自己的：
+tool,ex,my red bike fell near grandma's gate in summer,夏天我的红色自行车倒在了外婆家的大门旁边
+tool,m_example,"That is the example sentence, and everyone can see it. Make your own.",这是示例句子，所有人都能看到。请写你自己的。
+tool,toolsT,Tools,工具
+tool,opening,Opening your list,正在打开你的列表
+tool,hintsT,{0} lists in your QR code,你的二维码中有 {0} 个列表
+tool,hintsT1,1 list in your QR code,你的二维码中有 1 个列表
+tool,listStarted,List started {0},列表创建于 {0}
+tool,m_nomatch,This sentence does not open any list in your QR code. Check your typing first: one different word makes a different sentence.,这句话打不开你二维码中的任何列表。请先检查输入：差一个词就是另一句话。
+tool,startNew,Start a new list with this sentence,用这句话开始一个新列表
+tool,startNote,"Starting a new list removes nothing. Older lists stay in your QR code, still locked, and open again with their own sentence.",开始新列表不会删除任何内容。旧列表仍留在你的二维码中，保持锁定，并用它们各自的句子打开。
+tool,m_twice,"Type the new sentence again in the second box, then press the button once more.",在第二个框中再输入一次新句子，然后再按一次按钮。
+tool,m_again,Enter your sentence and press Next.,请输入你的句子并按“下一步”。
+tool,myKeys,My keys ({0}),我的密钥（{0}）
+tool,newKey,New key,新密钥
+tool,madeOn,made {0},生成于 {0}
+tool,stillOld,still on the old sentence,仍在使用旧句子
+tool,changedOn,changed {0},更换于 {0}
+tool,toChange,To change,待更换
+tool,changed,Changed,已更换
+tool,keysNote,Keys in the first group are made again from your sentence each time and are never stored. Your list keeps only their names and settings.,第一组中的密钥每次都由你的句子重新生成，从不存储。你的列表只包含它们的名称和设置。
+tool,pendB,"{0} of {1} keys still to change. Change each one at its account, then mark it here.",{1} 个密钥中还有 {0} 个待更换。请到各自的账户中更换，然后在这里标记。
+tool,pendNote,Keep your old sentence in mind until every key is changed. Your old list is still in your QR code and opens with the old sentence.,在所有密钥更换完之前，请记住你的旧句子。旧列表仍在你的二维码中，用旧句子打开。
+tool,activeTag,Current key,当前密钥
+tool,histT,History,历史
+tool,active,Current,当前
+tool,del,Delete,删除
+tool,histNote,Tap a date to show that key again. The current key cannot be deleted.,点按日期可再次显示那个密钥。当前密钥无法删除。
+tool,sw1,Sign in with your old key,用旧密钥登录
+tool,sw2,Set your new key there,在那里设置你的新密钥
+tool,sw3,Tell your list it is done,告诉列表已经完成
+tool,swOldL,Your old sentence,你的旧句子
+tool,swShow,Show my old key,显示我的旧密钥
+tool,swOldNote,Made from your old sentence.,由你的旧句子生成。
+tool,swNote,The tool cannot see your account. The mark is removed only when you confirm.,本工具看不到你的账户。只有在你确认后才会取消标记。
+tool,swDone,I changed it,我已更换
+tool,m_oldNo,That sentence does not open an older list in your QR code.,这句话打不开你二维码中的旧列表。
+tool,m_marked,Marked as changed.,已标记为已更换。
+tool,swDisk,"For a drive, add the new key while the drive is unlocked, then remove the old one. Choose Already encrypted below to get both commands.",对于驱动器，请在解锁状态下添加新密钥，然后移除旧密钥。在下方选择“已加密”可获得这两条命令。
+tool,tCheckT,Check this copy,检查这份副本
+tool,tCheckD,Runs the method's 12 published test values inside this copy.,在这份副本内运行该方法公布的 12 个测试值。
+tool,tCheckB,Run the check,运行检查
+tool,m_checking,Checking {0} of 12,正在检查 {0} / 12
+tool,m_checkOk,12 of 12 test values passed.,12 个测试值全部通过。
+tool,m_checkBad,Only {0} of 12 test values passed. Do not use this copy.,12 个测试值中只有 {0} 个通过。请不要使用这份副本。
+tool,saveT,Export my list,导出我的列表
+tool,tNewT,New sentence,新句子
+tool,tNewD,"Change your sentence, or start again if you forgot it. Nothing is removed: older lists stay in your QR code, still locked.",更换你的句子，或者在忘记时重新开始。不会删除任何内容：旧列表仍留在你的二维码中，保持锁定。
+tool,tNewB,Use a new sentence,使用新句子
+tool,tFoot,None of these send anything. Your sentence and your keys never leave this device.,这些功能都不会发送任何内容。你的句子和密钥永远不会离开这台设备。
+tool,saveD,"One QR code holds your locked list. Next time, scan it and type your sentence.",一个二维码就装下你已锁定的列表。下次扫描它并输入你的句子即可。
+tool,hintL,List label or hint,列表名称或提示
+tool,hintWarn,Anyone who has the QR code can read this label. Do not use words from your sentence.,任何拿到二维码的人都能看到这个名称。请不要使用句子中的词。
+tool,m_saveNone,There is no list to export yet. Make a key first.,还没有可导出的列表。请先创建一个密钥。
+tool,m_five,"Your sentence is too short to protect an exported list. Make it at least 5 words or 20 letters, then export.",你的句子太短，不足以保护导出的列表。请至少写 5 个词或 20 个字符，然后再导出。
+tool,m_hintWord,The label repeats a word from your sentence. Choose different words.,名称重复了你句子中的词。请换用其他词。
+tool,m_loaded,Locked lists found: {0}. Type a list’s sentence to open it.,找到已锁定的列表：{0} 个。输入某个列表的句子即可打开它。
+tool,m_loadNone,No new list was found in it.,其中没有发现新列表。
+tool,m_loadBad,That is not a 1keygen code or keys file.,这不是 1keygen 代码或密钥文件。
+tool,nsD,"Use this if someone may know your sentence, or you want a better one. Nothing is removed.",如果可能有人知道了你的句子，或者你想换一句更好的，就用这个功能。不会删除任何内容。
+tool,ns0L,Your current sentence,你当前的句子
+tool,ns1L,Your new sentence,你的新句子
+tool,ns2L,Your new sentence again,再输入一次新句子
+tool,nsNextT,What happens next,接下来会发生什么
+tool,nsN1,"Your key names are copied into a new list, locked with the new sentence.",你的密钥名称会被复制到一个新列表中，并用新句子锁定。
+tool,nsN2,Each key is marked until you change it at its account.,每个密钥都会保留标记，直到你在对应账户中更换它。
+tool,nsN3,Your old list stays in your QR code. It opens with your old sentence.,旧列表仍留在你的二维码中，用旧句子打开。
+tool,nsForgotT,Forgot your current sentence?,忘记了当前的句子？
+tool,nsForgotD,"Close this, type a new sentence on the first screen and choose Start a new list. Your old list stays, still locked, in case you remember.",关闭此页，在第一个界面输入一句新话，然后选择“开始一个新列表”。旧列表会保留并保持锁定，以防你日后想起来。
+tool,nsDo,Make my new list,创建我的新列表
+tool,m_nsNoList,Open your list first: type your current sentence on the first screen and make at least one key.,请先打开你的列表：在第一个界面输入当前的句子，并至少创建一个密钥。
+tool,m_nsCur,That is not the sentence you opened this list with.,这不是你打开这个列表时用的句子。
+tool,m_nsSame,The new sentence is the same as the current one.,新句子与当前句子相同。
+tool,m_nsFive,Make the new sentence at least 5 words or 20 letters.,新句子请至少写 5 个词或 20 个字符。
+tool,m_nsDone,Your new list is ready. Change each marked key at its account.,你的新列表已就绪。请到各自的账户中更换每个带标记的密钥。
+tool,m_nsExists,That sentence already opens a list in your QR code.,这句话已经能打开你二维码中的一个列表。
+tool,c_stored,A key I was given,别人给我的密钥
+tool,c_stored_d,"Recovery codes, a bank PIN, a Wi-Fi password",恢复码、银行 PIN 码、Wi-Fi 密码
+tool,q3_stored,Add a recovery key or a key you were given,添加恢复密钥或别人给你的密钥
+tool,mk_stored,Add to my list,添加到我的列表
+tool,r_stored,Your stored key,你存放的密钥
+tool,stTitleL,Title,标题
+tool,stTitleP,e.g. home wifi,例如 家里的 wifi
+tool,stKeyL,The key,密钥
+tool,stKeyN,Typed or pasted by you. The tool does not make or change it.,由你输入或粘贴。本工具不会生成或更改它。
+tool,stWarn,"This key is stored, not made. It is kept inside your list, locked with your sentence. It exists only in the QR code you export: if you lose that, this key is gone. Export your list after adding it.",这个密钥是存放的，不是生成的。它保存在你的列表中，用你的句子锁定。它只存在于你导出的二维码中：二维码丢了，这个密钥也就没了。添加后请导出你的列表。
+tool,m_stTitle,Give the key a title.,请给密钥起一个标题。
+tool,m_stKey,Type or paste the key.,请输入或粘贴密钥。
+tool,m_stVer,"The key number must be a whole number, 1 or more.",密钥编号必须是整数，且不小于 1。
+tool,i_stored,Stored in your list exactly as you typed it. It does not depend on your sentence.,按你输入的原样存放在列表中。它不依赖于你的句子。
+tool,addedOn,added {0},添加于 {0}
+tool,grpMade,"Keys we regenerate, never stored",每次重新生成的密钥，从不存储
+tool,grpStored,Recovery keys and keys you were given,恢复密钥和别人给你的密钥
+tool,unsavedStored,"Keys you added are not exported yet. Export your list, or they are lost when you close this page.",你添加的密钥尚未导出。请导出你的列表，否则关闭本页后它们就会丢失。
+tool,symNote,Tap a symbol to add or remove it.,点按符号即可添加或移除。
+tool,m_symNone,"Choose at least one symbol, or turn symbols off.",请至少选择一个符号，或关闭符号。
+tool,grpNote,Shown in groups of four for easy reading. The gaps are not part of the key.,为便于阅读，每四个字符一组显示。空格不是密钥的一部分。
+tool,replB,Regenerate,重新生成
+tool,replQ,"Make a new key? Use this when the key leaked, expired or must be changed. You will then change it at the account.",要生成新密钥吗？在密钥泄露、过期或必须更换时使用。之后你需要到账户中更换它。
+tool,replDo,Make a new key,生成新密钥
+tool,cancel,Cancel,取消
+tool,archT,Archived keys ({0}),已归档的密钥（{0}）
+tool,archDel,Delete all archived,删除所有已归档密钥
+tool,archDelSure,Press again to delete all archived keys,再按一次即可删除所有已归档密钥
+tool,selGo,Select,选择
+tool,selCount,{0} of {1} chosen,已选 {0} / {1}
+tool,selAll,Choose all,全选
+tool,selNote,Deleting removes a name and its history from your list.,删除会把名称及其历史从你的列表中移除。
+tool,selDo,Delete,删除
+tool,selSure,Sure? Delete {0},确定吗？删除 {0} 个
+tool,m_selDone,Deleted from your list: {0}.,已从你的列表中删除：{0}。
+tool,m_hintNeed,Give this list a label or a hint before you export.,导出前请给这个列表起一个名称或提示。
+tool,modIf,Modify key settings if refused,如果被拒绝，修改密钥设置
+tool,saveLong,Export my list,导出我的列表
+tool,myKeysB,My keys,我的密钥
+tool,stUnsaved,Not exported yet,尚未导出
+tool,stSaved,Exported. Keep it somewhere safe.,已导出。请妥善保管。
+tool,stCopy,Your exported list is up to date.,你导出的列表已是最新。
+tool,haveCopy,Open my QR code,打开我的二维码
+tool,saveKey,Add to keys list,添加到密钥列表
+tool,m_kept,Added to your list: {0}.,已添加到你的列表：{0}。
+tool,stChanged,Changes not exported yet,更改尚未导出
+tool,langA,Language,语言
+tool,pmodeL,Pattern style,图案样式
+tool,pEasy,Easy,简单
+tool,pComplex,Complex,复杂
+tool,pmodeN,"Easy: neighbouring dots only, and lines never cross. Complex: any move the phone allows.",简单：只连接相邻的点，线条不交叉。复杂：手机允许的任何走法。
+tool,fileSaved,exported {0},导出于 {0}
+tool,m_savedSame,Exported to {0}.,已导出到 {0}。
+tool,m_savedDl,"Exported as {0} in your downloads. If an older file with this name is there, keep this new one.",已导出为 {0}，位于你的下载文件夹。如果那里有同名的旧文件，请保留这个新文件。
+tool,selShow,Show,显示
+tool,m_showSkip,{0} of the chosen keys are still to be changed. Open them one at a time.,所选密钥中有 {0} 个仍待更换。请逐个打开。
+tool,rowSet,Settings,设置
+tool,rowNew,Regenerate,重新生成
+tool,rowDel,Delete,删除
+tool,rowDelSure,Delete it?,删除它？
+tool,rowMore,History and details,历史与详情
+tool,rowShow,Show or hide this key,显示或隐藏这个密钥
+tool,rowMaking,Making your key…,正在生成你的密钥…
+tool,m_newV,A new key was made for {0}. Now change it at the account. The old key is in its history.,已为 {0} 生成新密钥。现在请到账户中更换。旧密钥保留在它的历史中。
+tool,pasteLink,I have it as text,我有文本形式的
+tool,pasteL,Paste your text code or link,粘贴你的文本代码或链接
+tool,pasteDo,Open,打开
+tool,m_codeLine,Line {0} of the text code has a mistake. Check that line and try again.,文本代码的第 {0} 行有误。请检查那一行后重试。
+tool,m_codeCut,This code is incomplete or was changed. Scan it or copy it again.,这个代码不完整或已被更改。请重新扫描或复制。
+tool,m_oldBrowser,This browser is too old to open this list. Use a current browser.,这个浏览器太旧，无法打开此列表。请使用新版浏览器。
+tool,svNext,Generate my QR code,生成我的二维码
+tool,svPrint,Print,打印
+tool,svText,Copy as text,复制为文本
+tool,svFile,Export as a keys file (for the offline tool),导出为密钥文件（供离线工具使用）
+tool,svInfo,"This QR code holds your locked lists ({0}). Point a phone camera at it, or choose the exported file under “Open my QR code”.",这个二维码中有你已锁定的列表（{0}）。用手机摄像头对准它，或在“打开我的二维码”中选择导出的文件。
+tool,svBig,The QR code exceeds the supported limit.,二维码超出了支持的上限。
+tool,m_svImg,Exported as {0} in your downloads.,已导出为 {0}，位于你的下载文件夹。
+tool,m_svText,"Text code copied. Paste it somewhere you keep, such as a note or an email to yourself.",文本代码已复制。请粘贴到你会保留的地方，例如备忘录或发给自己的邮件。
+tool,m_svNoCopy,This browser did not allow copying. Use Export as file instead.,这个浏览器不允许复制。请改用“导出为文件”。
+tool,svPaper,a printed page,打印的纸页
+tool,svTextName,a text code,文本代码
+tool,svAlt,Your code as a QR code,二维码形式的你的代码
+tool,pgTitle,My 1keygen code,我的 1keygen 代码
+tool,pg1,"Point a phone camera at this QR code, or open this file at 1keygen.com.",用手机摄像头对准这个二维码，或在 1keygen.com 打开此文件。
+tool,pg2,Then type your sentence. Without your sentence this page is useless to anyone.,然后输入你的句子。没有你的句子，这一页对任何人都毫无用处。
+tool,pgDate,Exported {0},导出于 {0}
+tool,pgLists,Lists: {0},列表：{0}
+tool,pgFoot,A public tool from AMADSYS,AMADSYS 的公开工具
+tool,svExport,Export as file,导出为文件
+tool,svMore,Other ways to keep it,其他保管方式
+tool,svWhy,Why?,为什么？
+tool,svTip,"One QR code holds about 2,100 characters of locked data, and recovery keys take most of it. This list is larger. Export it as a file instead: a file has no size limit and opens the same way, under “Open my QR code”.","一个二维码能容纳约 2,100 个字符的锁定数据，其中大部分被恢复密钥占用。这个列表超过了这个大小。请改为导出文件：文件没有大小限制，打开方式相同，在“打开我的二维码”中选择即可。"
+tool,svOnly,This QR code holds this list only ({0}). Your lists together exceed one QR code: open each list and export its own.,这个二维码只包含这个列表（{0}）。你的所有列表加起来超过了一个二维码的容量：请逐个打开列表并分别导出。
+tool,savedOn,exported {0},导出于 {0}
+tool,regen,Regenerate,重新生成
+tool,picsAdd,Three pictures · optional,三张图 · 可选
+tool,picsChange,Change,更换
+tool,picsOff,Remove,移除
+tool,picsEye,Show or hide my pictures,显示或隐藏我的图片
+tool,pics_who,Who,谁
+tool,pics_what,What,什么
+tool,pics_where,Where,哪里
+tool,picsQ_who,Who?,谁？
+tool,picsQ_what,What?,什么？
+tool,picsQ_where,Where?,哪里？
+tool,picsSubNew,"An optional extra beside your sentence. Tap the same three pictures, in the same order, every time. They are never stored.",句子之外的可选附加项。每次都按相同的顺序点按相同的三张图。它们从不存储。
+tool,picsSubOpen,This list uses three pictures after your sentence. Tap them in order.,这个列表在句子之后还使用三张图。请按顺序点按。
+tool,picsMove,"The pictures change places every time, so look for the picture, not where it sits.",图片每次都会换位置，所以请认图，不要认位置。
+tool,picsWarn,"Make a little story of them, such as “the falcon flies a kite on the mountain”. If you forget them, the keys made with them cannot be made again. Nobody can recover them, including us.",把它们编成一个小故事，比如“猎鹰在山上放风筝”。如果你忘了它们，用它们生成的密钥就无法再次生成。包括我们在内，没有人能找回。
+tool,m_picsSet,"Three pictures chosen. Press the eye to see them, then Next.",已选好三张图。按眼睛按钮查看，然后按“下一步”。
+tool,m_nomatchPics,"This sentence with these pictures does not open any list here. Check the sentence and the pictures, or start a new list.",这句话配上这些图，打不开这里的任何列表。请检查句子和图片，或开始一个新列表。
+tool,hintPics,three pictures,三张图
+tool,picsEnter,Tap my three pictures,点按我的三张图
+tool,hintPh,"e.g. Work, Family",例如 工作、家庭
+tool,svNote,Locked with your sentence. A forgotten sentence cannot be recovered by anyone.,已用你的句子锁定。忘记的句子任何人都无法找回。
+tool,rowUndo,Undo,撤销
+tool,m_undone,Back to the previous key for {0}.,已恢复为 {0} 的上一个密钥。
+tool,s1w,"If you forget your sentence, nobody can recover it, including us.",如果你忘了自己的句子，包括我们在内，没有人能找回。
+tool,helpMark,?,?
+tool,part1,Type sentence,输入句子
+tool,part2,Add keys,添加密钥
+tool,part3,Export list,导出列表
+tool,inclN,Keys included: {0},包含的密钥：{0}
+tool,inclLists,Locked lists included: {0},包含的已锁定列表：{0}
+tool,inclMade,Made from your sentence: only the name is included,由你的句子生成：只包含名称
+tool,inclKept,"Keys you were given: included, locked",别人给你的密钥：已包含并锁定
+tool,inclOther,Other locked lists exported with it: {0},一同导出的其他已锁定列表：{0}
+tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,此译文由 AI 生成，个别地方可能需要修正。你可以在语言菜单中切换到英语。
+landing,cand,Release candidate for review. Not the public release yet.,供审阅的候选版本，尚非正式公开版本。
+landing,navHow,How it works,工作原理
+landing,navCheck,Check it yourself,自己验证
+landing,themeAria,Switch between light and dark,切换浅色和深色
+landing,langA,Language,语言
+landing,h1a,One sentence.,一句话。
+landing,h1b,Every key.,所有密钥。
+landing,lead,"Remember one sentence. Open this site on any device, at any time, and get any password, PIN or recovery key back.",只需记住一句话。随时在任何设备上打开本站，任何密码、PIN 码或恢复密钥都能找回。
+landing,open,Open the tool,打开工具
+landing,facts,Sends nothing. No account. Nothing to install.,不发送任何内容。无需账户。无需安装。
+landing,demoCap,Example,示例
+landing,demoSen,Your sentence,你的句子
+landing,demoName,PIN for: bank card,PIN 码用途：银行卡
+landing,demoNote,The same sentence and name always give the same PIN.,相同的句子和名称，总是得到相同的 PIN 码。
+landing,howT,How it works,工作原理
+landing,howS,"Three steps, and no account.",三个步骤，无需账户。
+landing,s1T,Type your sentence,输入你的句子
+landing,s1,"A small private memory, in your own language. It never leaves your device.",一段小小的私人回忆，用你自己的语言来写。它永远不会离开你的设备。
+landing,s2T,Add the keys you need,添加你需要的密钥
+landing,s2,"A password, a PIN, a phone pattern, a vault key or a disk key. Name each after the thing itself. The same sentence and name always make the same key.",密码、PIN 码、手机图案、保险库密钥或磁盘密钥。每个都用那样东西本身的名称来命名。相同的句子和名称，总是生成相同的密钥。
+landing,s3T,Export one QR code,导出一个二维码
+landing,s3,"It holds your list of names and any recovery keys you were given, locked with your sentence. Next time, scan it and type your sentence.",它装着你的名称列表和别人给你的恢复密钥，并用你的句子锁定。下次扫描它并输入你的句子即可。
+landing,halfT,One half you remember. The other you can leave anywhere.,一半由你记住，另一半放在哪里都行。
+landing,halfS,Nothing is kept by this site.,本站不保留任何内容。
+landing,half1K,Your half,你的那一半
+landing,half1T,Your sentence,你的句子
+landing,half1,"Only in your head. It is never written down, never stored and never sent. It makes your passwords and PINs again every time, the same on every device.",只在你的脑子里。它从不被写下、存储或发送。它每次都重新生成你的密码和 PIN 码，在每台设备上都一样。
+landing,half2K,The other half,另一半
+landing,half2T,Your QR code,你的二维码
+landing,half2,"One image that holds your list of names and any recovery keys you were given, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.",一张图片，装着你的名称列表和别人给你的恢复密钥，并用你的句子锁定。可以打印、保存文件，或用邮件发给自己：没有你的句子，它对任何人都毫无用处。用手机摄像头扫描即可打开。
+landing,picsT,Optional: three pictures.,可选：三张图。
+landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and never stored.",按你自己的顺序点按“谁”“什么”“哪里”，作为句子之外的附加项。容易记住，在每种语言中都一样，并且从不存储。
+landing,famT,Sound familiar?,是不是很熟悉？
+landing,famS,The situations 1keygen is for.,1keygen 要解决的那些情况。
+landing,f1T,“I forgot it again.”,“我又忘了。”
+landing,f1,"No reset emails. Type your sentence and the site’s name, and the same password comes back.",不需要重置邮件。输入你的句子和网站名称，同一个密码就回来了。
+landing,f2T,“I use one password everywhere.”,“我到处都用同一个密码。”
+landing,f2,"Every site gets its own strong password, and you still remember only one thing.",每个网站都有自己的强密码，而你仍然只需记住一样东西。
+landing,f3T,“My phone died.”,“我的手机坏了。”
+landing,f3,"Recovery codes and other keys you were given are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.",恢复码和别人给你的其他密钥都锁在一张可以打印的图片里。用任何手机扫描，输入你的句子，它们就回来了。
+landing,f4T,“The site makes me change it.”,“网站强制我更换。”
+landing,f4,Press Regenerate and you have a new one. Your list remembers which one is current.,按“重新生成”就有了新的。你的列表会记住哪个是当前的。
+landing,f5T,“I already have a password manager.”,“我已经有密码管理器了。”
+landing,f5,"Good. Use 1keygen for the keys it cannot keep: your phone’s PIN, your computer’s login, your disk’s recovery key and the manager’s own master password.",很好。把 1keygen 用在它存不了的密钥上：手机的 PIN 码、电脑的登录密码、磁盘的恢复密钥，以及管理器自身的主密码。
+landing,f6T,"“Work, family and me.”",“工作、家庭和我自己。”
+landing,f6,Keep separate lists. Each one has its own sentence and its own keys.,分开建立列表。每个列表都有自己的句子和自己的密钥。
+landing,knowT,Know this before you start,开始之前请了解
+landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",如果你忘了自己的句子，由它生成的所有密钥都会丢失。包括我们在内，没有人能找回。
+landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.",任何知道你句子的人都能生成你的全部密钥。绝不要把它输入聊天、邮件或备忘录。
+landing,k3,Use a different sentence for disks than for passwords.,磁盘请使用与密码不同的句子。
+landing,chkT,Check it yourself,自己验证
+landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.",这个工具是一个可以直接阅读的文件。它完全不需要联网，你还可以验证收到的副本就是我们发布的那一份。
+landing,fpL,SHA-256 of the tool file (1keygen.html),工具文件（1keygen.html）的 SHA-256
+landing,c1,Download the tool file (1keygen.html).,下载工具文件（1keygen.html）。
+landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,计算所下载文件的 SHA-256，并与上面的指纹比对。
+landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",在工具内的“工具”中选择“检查这份副本”：它会生成 12 个公开的测试密钥并进行比对。
+landing,later,The offline version and the written method will be published on GitHub with the public release.,离线版本和书面的方法说明将随正式公开版本一同发布在 GitHub 上。
+landing,by,A public tool from,公开工具，出自
+landing,method,"Method 1.0. The same inputs always give the same key, on any device.",方法 1.0。相同的输入在任何设备上总是得到相同的密钥。
+landing,vid1T,"Why 1keygen, in 30 seconds",为什么用 1keygen，30 秒看懂
+landing,vid2T,"Watch it used, step by step · 90 seconds",一步一步看怎么用 · 90 秒
+landing,vidPlay,Play the video,播放视频
+landing,vidOpen,Watch on YouTube,在 YouTube 上观看
+landing,priv,No cookies and no tracking script in the tool.,工具中没有 Cookie，也没有跟踪脚本。
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,此译文由 AI 生成，个别地方可能需要修正。你可以在语言菜单中切换到英语。

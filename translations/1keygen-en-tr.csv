@@ -1,0 +1,395 @@
+﻿where,key,English,tr
+tool,tag,Strong keys from one sentence only you know. Works offline. Sends nothing.,Yalnızca sizin bildiğiniz tek bir cümleden güçlü anahtarlar. Çevrimdışı çalışır. Hiçbir şey göndermez.
+tool,show,Show what I type,Yazdığımı göster
+tool,again,Type it again (when you create a new key),Tekrar yazın (yeni bir anahtar oluştururken)
+tool,s1n,"Write it in your own language. Only letters and numbers count: capitals, spaces and punctuation make no difference.","Kendi dilinizde yazın. Yalnızca harfler ve rakamlar sayılır: büyük harf, boşluk ve noktalama fark yaratmaz."
+tool,s1b,"First time: generate one key here and on a second device, and check that they match. Keyboards can differ.",İlk seferde: burada ve ikinci bir cihazda birer anahtar üretin ve aynı olduklarını kontrol edin. Klavyeler farklı olabilir.
+tool,s2,What do you need?,Neye ihtiyacınız var?
+tool,c_password,Password,Parola
+tool,c_password_d,"Email, websites and apps","E-posta, web siteleri ve uygulamalar"
+tool,c_pin,PIN,PIN
+tool,c_pin_d,"Bank, card or phone code","Banka, kart veya telefon kodu"
+tool,c_pattern,Pattern,Desen
+tool,c_pattern_d,Swipe lock for a phone,Telefon için kaydırmalı kilit
+tool,c_vault,Vault,Kasa
+tool,c_vault_d,Password manager master key,Parola yöneticisinin ana anahtarı
+tool,c_disk,Disk,Disk
+tool,c_disk_d,BitLocker recovery key,BitLocker kurtarma anahtarı
+tool,c_dev,Developer,Geliştirici
+tool,c_dev_d,Hex or Base64 secret,Hex veya Base64 gizli değer
+tool,n_password,Website or app name,Web sitesi veya uygulama adı
+tool,n_vault,Password manager name,Parola yöneticisinin adı
+tool,n_pin,What the PIN is for,PIN ne için
+tool,n_pattern,Which phone,Hangi telefon
+tool,n_dev,System or service name,Sistem veya hizmet adı
+tool,p_password,e.g. gmail,örn. gmail
+tool,p_vault,e.g. keepass,örn. keepass
+tool,p_pin,e.g. bank card,örn. banka kartı
+tool,p_pattern,e.g. my phone,örn. telefonum
+tool,p_dev,e.g. api server,örn. api sunucusu
+tool,len,Number of characters (8 to 256),Karakter sayısı (8 ile 256 arası)
+tool,sym,Add symbols (for sites that demand them),Sembol ekle (zorunlu tutan siteler için)
+tool,digitsL,Number of digits,Hane sayısı
+tool,dotsL,Number of dots,Nokta sayısı
+tool,fmt,Format,Biçim
+tool,bytes,Key size in bytes (16 to 256),Bayt cinsinden anahtar boyutu (16 ile 256 arası)
+tool,diskWarn,"Use a different sentence for disks than for passwords. If an app ever leaks a password, an attacker can use it to guess that sentence offline.",Diskler için parolalardan farklı bir cümle kullanın. Bir uygulama parola sızdırırsa saldırgan onu kullanarak o cümleyi çevrimdışı tahmin edebilir.
+tool,devType,Drive type,Sürücü türü
+tool,internal,Internal,Dahili
+tool,external,External,Harici
+tool,machine,Computer name,Bilgisayar adı
+tool,letter,Drive letter,Sürücü harfi
+tool,label,Drive label,Sürücü etiketi
+tool,hintInt,"Use the letter the drive has now. If Windows changes the letter later, keep typing the original one here.",Sürücünün şu anki harfini kullanın. Windows harfi sonradan değiştirirse buraya ilk harfi yazmaya devam edin.
+tool,hintExt,"Drive label is the name shown for the drive in File Explorer. Type it the same way every time, even if you rename the drive later.","Sürücü etiketi, Dosya Gezgini'nde sürücü için gösterilen addır. Sürücüyü sonradan yeniden adlandırsanız bile her seferinde aynı şekilde yazın."
+tool,go,Generate,Üret
+tool,r_password,Your password,Parolanız
+tool,r_vault,Your vault key,Kasa anahtarınız
+tool,r_pin,Your PIN,PIN'iniz
+tool,r_pattern,Your pattern,Deseniniz
+tool,r_dev,Your key,Anahtarınız
+tool,r_disk,Your BitLocker recovery key,BitLocker kurtarma anahtarınız
+tool,patNote,"Start at the dot with the dark ring and follow the numbers. Dots are numbered 1 to 9, left to right, top to bottom.","Koyu halkalı noktadan başlayın ve sayıları izleyin. Noktalar soldan sağa, yukarıdan aşağıya 1'den 9'a kadar numaralanmıştır."
+tool,ariaPat,Phone pattern,Telefon deseni
+tool,replay,Show the pattern again,Deseni tekrar göster
+tool,copy,Copy,Kopyala
+tool,copied,Copied,Kopyalandı
+tool,copyNA,Copy not available here,Burada kopyalanamıyor
+tool,copyBlocked,Copy blocked by browser,Tarayıcı kopyalamayı engelledi
+tool,cmdTitle,Commands to run in PowerShell (as Administrator),PowerShell'de çalıştırılacak komutlar (Yönetici olarak)
+tool,cLetter,Drive letter in Windows now,Windows'taki şu anki sürücü harfi
+tool,cState,Drive is now,Sürücü şu anda
+tool,notEnc,Not encrypted,Şifrelenmemiş
+tool,enc,Already encrypted,Zaten şifrelenmiş
+tool,cSpace,Encrypt,Şifrele
+tool,whole,Whole drive (slower),Tüm sürücü (daha yavaş)
+tool,used,Used space only (faster),Yalnızca kullanılan alan (daha hızlı)
+tool,cOs,This is the drive Windows runs from,"Bu, Windows'un çalıştığı sürücü"
+tool,cWarn,"The drive must be unlocked before you run these commands: you can open it in File Explorer, or it is the Windows drive you are signed in to. A locked drive rejects them. Step 0 checks this. If the drive is locked and you have no key or password for it, nothing can open it.",Bu komutları çalıştırmadan önce sürücünün kilidi açık olmalıdır: Dosya Gezgini'nde açabiliyorsunuz ya da oturum açtığınız Windows sürücüsü. Kilitli bir sürücü komutları reddeder. 0. adım bunu denetler. Sürücü kilitliyse ve anahtarı ya da parolası sizde yoksa onu hiçbir şey açamaz.
+tool,cCopy,Copy commands,Komutları kopyala
+tool,cNote,"The commands contain no secret. PowerShell asks for the key when they run, so it stays out of the command history. Before your first drive, generate the same key on a second device and compare by eye.","Komutlar hiçbir gizli bilgi içermez. PowerShell anahtarı çalışma sırasında sorar, böylece komut geçmişinde kalmaz. İlk sürücünüzden önce aynı anahtarı ikinci bir cihazda üretin ve gözle karşılaştırın."
+tool,cNoLetter,Enter the drive letter to see the commands.,Komutları görmek için sürücü harfini girin.
+tool,foot3,A public tool from,Herkese açık bir araç:
+tool,m_noSentence,Enter your secret sentence in step 1.,1. adımda gizli cümlenizi girin.
+tool,m_differ,The two sentence entries differ.,Girilen iki cümle birbirinden farklı.
+tool,m_machine,Enter the computer name (run: hostname).,Bilgisayar adını girin (çalıştırın: hostname).
+tool,m_letter,Enter the drive letter (one letter).,Sürücü harfini girin (tek harf).
+tool,m_label,Enter the drive label.,Sürücü etiketini girin.
+tool,m_ver,The key number must be 1 or higher.,Anahtar numarası 1 veya daha büyük olmalı.
+tool,m_name,"Enter a name, so each key is different.",Her anahtar farklı olsun diye bir ad girin.
+tool,m_range,Enter a number from {0} to {1}.,{0} ile {1} arasında bir sayı girin.
+tool,m_weak,"Your sentence is short: {0} words, {1} letters. Make it at least 5 words or 20 letters. Press Next again to use it as it is.","Cümleniz kısa: {0} kelime, {1} harf. En az 5 kelime veya 20 harf yapın. Olduğu gibi kullanmak için İleri'ye tekrar basın."
+tool,m_error,Error: {0},Hata: {0}
+tool,i_res,Result: {0} characters. ,Sonuç: {0} karakter. 
+tool,i_resHy,Result: {0} characters with hyphens. ,Sonuç: tirelerle {0} karakter. 
+tool,i_bits,Strength about {0} bits.,Güç yaklaşık {0} bit.
+tool,i_max,Strength about {0} bits (the most this method gives).,Güç yaklaşık {0} bit (bu yöntemin verdiği en yüksek değer).
+tool,i_pat, Patterns are the weakest lock. Prefer a 6-digit PIN if the phone allows it., Desenler en zayıf kilittir. Telefon izin veriyorsa 6 haneli bir PIN tercih edin.
+tool,i_pin," Fine where wrong guesses are limited, such as a card or phone."," Kart veya telefon gibi, yanlış denemelerin sınırlandığı yerlerde yeterlidir."
+tool,i_short, Short: use 16 or more where the system allows., Kısa: sistemin izin verdiği yerlerde 16 veya daha fazlasını kullanın.
+tool,i_disk,"48 digits, the format Windows expects for a BitLocker recovery key.",48 hane; Windows'un BitLocker kurtarma anahtarı için beklediği biçim.
+tool,h1,One sentence. Every key.,Tek cümle. Her anahtar.
+tool,sub,"Remember one sentence. Get any password or PIN back, on any device, whenever you need it.","Tek bir cümleyi hatırlayın. Herhangi bir parolayı veya PIN'i, her cihazda, ihtiyaç duyduğunuz anda geri alın."
+tool,back,Back,Geri
+tool,next,Next,İleri
+tool,sentenceL,Your secret sentence,Gizli cümleniz
+tool,confirmLink,Type it again to be sure,Emin olmak için tekrar yazın
+tool,offline,Works offline. Sends nothing.,Çevrimdışı çalışır. Hiçbir şey göndermez.
+tool,ask2,What do you need a key for?,Ne için anahtara ihtiyacınız var?
+tool,q3_password,What is this password for?,Bu parola ne için?
+tool,q3_pin,What is this PIN for?,Bu PIN ne için?
+tool,q3_pattern,Which phone is this pattern for?,Bu desen hangi telefon için?
+tool,q3_vault,Which password manager is it for?,Hangi parola yöneticisi için?
+tool,q3_dev,Which system is this key for?,Bu anahtar hangi sistem için?
+tool,q3_disk,Which drive do you want to protect?,Hangi sürücüyü korumak istiyorsunuz?
+tool,mk_password,Generate my key,Anahtarımı üret
+tool,mk_pin,Generate my key,Anahtarımı üret
+tool,mk_pattern,Generate my key,Anahtarımı üret
+tool,mk_vault,Generate my key,Anahtarımı üret
+tool,mk_dev,Generate my key,Anahtarımı üret
+tool,mk_disk,Generate my key,Anahtarımı üret
+tool,more,More options,Diğer seçenekler
+tool,verTag,Older key,Eski anahtar
+tool,another,Make another key,Başka bir anahtar oluştur
+tool,expired,"For your safety, the key and the sentence were cleared after 10 minutes.",Güvenliğiniz için anahtar ve cümle 10 dakika sonra silindi.
+tool,themeAria,Switch between light and dark,Açık ve koyu arasında geçiş yap
+tool,showAria,Show or hide what I type,Yazdığımı göster veya gizle
+tool,loading,Making your key,Anahtarınız oluşturuluyor
+tool,nameHint,"Use the name written on the thing itself: the site’s address, the app’s name, the phone’s model.","Şeyin kendi üzerinde yazan adı kullanın: sitenin adresi, uygulamanın adı, telefonun modeli."
+tool,copyShort,Copy,Kopyala
+tool,p_machine,e.g. vivobook,örn. vivobook
+tool,p_label,e.g. backup1,örn. backup1
+tool,cSpaceNote,"Used space only suits a new or empty drive. If the drive held private files before, choose Whole drive, so files you deleted earlier are protected too.","Yalnızca kullanılan alan, yeni veya boş bir sürücüye uygundur. Sürücüde daha önce özel dosyalar bulunduysa, önceden sildiğiniz dosyalar da korunsun diye Tüm sürücü'yü seçin."
+tool,howT,How to make a sentence you will not forget,Unutmayacağınız bir cümle nasıl oluşturulur
+tool,how1,Think of a small private memory that nobody else knows.,"Başka kimsenin bilmediği küçük, özel bir anınızı düşünün."
+tool,how2,"Write it as one sentence of five words or more (or at least 20 letters), with details: a colour, a place, a number.","Bunu beş veya daha fazla kelimelik (ya da en az 20 harflik) tek bir cümle olarak yazın; ayrıntı ekleyin: bir renk, bir yer, bir sayı."
+tool,how3,"Do not use a saying, a verse, a song line, or anything you have posted online.","Atasözü, ayet, şarkı sözü ya da internette paylaştığınız herhangi bir şeyi kullanmayın."
+tool,exL,Example only. Make your own:,Yalnızca örnek. Kendinizinkini oluşturun:
+tool,ex,my red bike fell near grandma's gate in summer,kırmızı bisikletim yazın babaannemin bahçe kapısının yanında devrildi
+tool,m_example,"That is the example sentence, and everyone can see it. Make your own.",Bu örnek cümledir ve herkes görebilir. Kendinizinkini oluşturun.
+tool,toolsT,Tools,Araçlar
+tool,opening,Opening your list,Listeniz açılıyor
+tool,hintsT,{0} lists in your QR code,QR kodunuzda {0} liste
+tool,hintsT1,1 list in your QR code,QR kodunuzda 1 liste
+tool,listStarted,List started {0},Liste başlangıcı {0}
+tool,m_nomatch,This sentence does not open any list in your QR code. Check your typing first: one different word makes a different sentence.,Bu cümle QR kodunuzdaki hiçbir listeyi açmıyor. Önce yazdığınızı kontrol edin: tek bir farklı kelime farklı bir cümle demektir.
+tool,startNew,Start a new list with this sentence,Bu cümleyle yeni bir liste başlat
+tool,startNote,"Starting a new list removes nothing. Older lists stay in your QR code, still locked, and open again with their own sentence.",Yeni bir liste başlatmak hiçbir şeyi silmez. Eski listeler QR kodunuzda kilitli olarak kalır ve kendi cümleleriyle açılır.
+tool,m_twice,"Type the new sentence again in the second box, then press the button once more.","Yeni cümleyi ikinci kutuya tekrar yazın, ardından düğmeye bir kez daha basın."
+tool,m_again,Enter your sentence and press Next.,Cümlenizi girin ve İleri'ye basın.
+tool,myKeys,My keys ({0}),Anahtarlarım ({0})
+tool,newKey,New key,Yeni anahtar
+tool,madeOn,made {0},oluşturuldu: {0}
+tool,stillOld,still on the old sentence,hâlâ eski cümleyle
+tool,changedOn,changed {0},değiştirildi: {0}
+tool,toChange,To change,Değiştirilecek
+tool,changed,Changed,Değiştirildi
+tool,keysNote,Keys in the first group are made again from your sentence each time and are never stored. Your list keeps only their names and settings.,İlk gruptaki anahtarlar her seferinde cümlenizden yeniden üretilir ve asla saklanmaz. Listeniz yalnızca adlarını ve ayarlarını taşır.
+tool,pendB,"{0} of {1} keys still to change. Change each one at its account, then mark it here.","{1} anahtardan {0} tanesi hâlâ değiştirilecek. Her birini kendi hesabında değiştirin, sonra burada işaretleyin."
+tool,pendNote,Keep your old sentence in mind until every key is changed. Your old list is still in your QR code and opens with the old sentence.,Tüm anahtarlar değişene kadar eski cümlenizi aklınızda tutun. Eski listeniz hâlâ QR kodunuzda ve eski cümleyle açılıyor.
+tool,activeTag,Current key,Geçerli anahtar
+tool,histT,History,Geçmiş
+tool,active,Current,Geçerli
+tool,del,Delete,Sil
+tool,histNote,Tap a date to show that key again. The current key cannot be deleted.,O anahtarı tekrar göstermek için bir tarihe dokunun. Geçerli anahtar silinemez.
+tool,sw1,Sign in with your old key,Eski anahtarınızla oturum açın
+tool,sw2,Set your new key there,Orada yeni anahtarınızı ayarlayın
+tool,sw3,Tell your list it is done,Listenize işin bittiğini bildirin
+tool,swOldL,Your old sentence,Eski cümleniz
+tool,swShow,Show my old key,Eski anahtarımı göster
+tool,swOldNote,Made from your old sentence.,Eski cümlenizden üretildi.
+tool,swNote,The tool cannot see your account. The mark is removed only when you confirm.,Araç hesabınızı göremez. İşaret yalnızca siz onayladığınızda kaldırılır.
+tool,swDone,I changed it,Değiştirdim
+tool,m_oldNo,That sentence does not open an older list in your QR code.,Bu cümle QR kodunuzdaki eski bir listeyi açmıyor.
+tool,m_marked,Marked as changed.,Değiştirildi olarak işaretlendi.
+tool,swDisk,"For a drive, add the new key while the drive is unlocked, then remove the old one. Choose Already encrypted below to get both commands.","Bir sürücü için, sürücünün kilidi açıkken yeni anahtarı ekleyin, sonra eskisini kaldırın. İki komutu da almak için aşağıda Zaten şifrelenmiş'i seçin."
+tool,tCheckT,Check this copy,Bu kopyayı denetle
+tool,tCheckD,Runs the method's 12 published test values inside this copy.,Yöntemin yayımlanmış 12 test değerini bu kopyanın içinde çalıştırır.
+tool,tCheckB,Run the check,Denetimi çalıştır
+tool,m_checking,Checking {0} of 12,Denetleniyor: {0} / 12
+tool,m_checkOk,12 of 12 test values passed.,12 test değerinin 12'si geçti.
+tool,m_checkBad,Only {0} of 12 test values passed. Do not use this copy.,12 test değerinden yalnızca {0} tanesi geçti. Bu kopyayı kullanmayın.
+tool,saveT,Export my list,Listemi dışa aktar
+tool,tNewT,New sentence,Yeni cümle
+tool,tNewD,"Change your sentence, or start again if you forgot it. Nothing is removed: older lists stay in your QR code, still locked.",Cümlenizi değiştirin ya da unuttuysanız baştan başlayın. Hiçbir şey silinmez: eski listeler QR kodunuzda kilitli olarak kalır.
+tool,tNewB,Use a new sentence,Yeni bir cümle kullan
+tool,tFoot,None of these send anything. Your sentence and your keys never leave this device.,Bunların hiçbiri bir şey göndermez. Cümleniz ve anahtarlarınız bu cihazdan asla çıkmaz.
+tool,saveD,"One QR code holds your locked list. Next time, scan it and type your sentence.",Tek bir QR kodu kilitli listenizi taşır. Bir dahaki sefere onu tarayın ve cümlenizi yazın.
+tool,hintL,List label or hint,Liste etiketi veya ipucu
+tool,hintWarn,Anyone who has the QR code can read this label. Do not use words from your sentence.,QR koduna sahip olan herkes bu etiketi okuyabilir. Cümlenizdeki kelimeleri kullanmayın.
+tool,m_saveNone,There is no list to export yet. Make a key first.,Henüz dışa aktarılacak bir liste yok. Önce bir anahtar oluşturun.
+tool,m_five,"Your sentence is too short to protect an exported list. Make it at least 5 words or 20 letters, then export.","Cümleniz, dışa aktarılan bir listeyi korumak için fazla kısa. En az 5 kelime veya 20 harf yapın, sonra dışa aktarın."
+tool,m_hintWord,The label repeats a word from your sentence. Choose different words.,"Etiket, cümlenizdeki bir kelimeyi tekrarlıyor. Başka kelimeler seçin."
+tool,m_loaded,Locked lists found: {0}. Type a list’s sentence to open it.,Bulunan kilitli liste sayısı: {0}. Açmak için bir listenin cümlesini yazın.
+tool,m_loadNone,No new list was found in it.,İçinde yeni bir liste bulunamadı.
+tool,m_loadBad,That is not a 1keygen code or keys file.,Bu bir 1keygen kodu ya da anahtar dosyası değil.
+tool,nsD,"Use this if someone may know your sentence, or you want a better one. Nothing is removed.",Birisi cümlenizi biliyor olabilirse ya da daha iyisini istiyorsanız bunu kullanın. Hiçbir şey silinmez.
+tool,ns0L,Your current sentence,Şu anki cümleniz
+tool,ns1L,Your new sentence,Yeni cümleniz
+tool,ns2L,Your new sentence again,"Yeni cümleniz, tekrar"
+tool,nsNextT,What happens next,Bundan sonra ne olur
+tool,nsN1,"Your key names are copied into a new list, locked with the new sentence.","Anahtar adlarınız, yeni cümleyle kilitlenen yeni bir listeye kopyalanır."
+tool,nsN2,Each key is marked until you change it at its account.,"Her anahtar, onu hesabında değiştirene kadar işaretli kalır."
+tool,nsN3,Your old list stays in your QR code. It opens with your old sentence.,Eski listeniz QR kodunuzda kalır. Eski cümlenizle açılır.
+tool,nsForgotT,Forgot your current sentence?,Şu anki cümlenizi mi unuttunuz?
+tool,nsForgotD,"Close this, type a new sentence on the first screen and choose Start a new list. Your old list stays, still locked, in case you remember.","Bunu kapatın, ilk ekranda yeni bir cümle yazın ve Yeni bir liste başlat'ı seçin. Eski listeniz, hatırlarsanız diye kilitli olarak kalır."
+tool,nsDo,Make my new list,Yeni listemi oluştur
+tool,m_nsNoList,Open your list first: type your current sentence on the first screen and make at least one key.,Önce listenizi açın: ilk ekranda şu anki cümlenizi yazın ve en az bir anahtar oluşturun.
+tool,m_nsCur,That is not the sentence you opened this list with.,"Bu, listeyi açtığınız cümle değil."
+tool,m_nsSame,The new sentence is the same as the current one.,Yeni cümle şu ankiyle aynı.
+tool,m_nsFive,Make the new sentence at least 5 words or 20 letters.,Yeni cümleyi en az 5 kelime veya 20 harf yapın.
+tool,m_nsDone,Your new list is ready. Change each marked key at its account.,Yeni listeniz hazır. İşaretli her anahtarı kendi hesabında değiştirin.
+tool,m_nsExists,That sentence already opens a list in your QR code.,Bu cümle zaten QR kodunuzdaki bir listeyi açıyor.
+tool,c_stored,A key I was given,Bana verilen bir anahtar
+tool,c_stored_d,"Recovery codes, a bank PIN, a Wi-Fi password","Kurtarma kodları, banka PIN'i, Wi-Fi parolası"
+tool,q3_stored,Add a recovery key or a key you were given,Bir kurtarma anahtarı ya da size verilen bir anahtar ekleyin
+tool,mk_stored,Add to my list,Listeme ekle
+tool,r_stored,Your stored key,Sakladığınız anahtar
+tool,stTitleL,Title,Başlık
+tool,stTitleP,e.g. home wifi,örn. ev wifi
+tool,stKeyL,The key,Anahtar
+tool,stKeyN,Typed or pasted by you. The tool does not make or change it.,Sizin yazdığınız veya yapıştırdığınız değer. Araç onu üretmez ve değiştirmez.
+tool,stWarn,"This key is stored, not made. It is kept inside your list, locked with your sentence. It exists only in the QR code you export: if you lose that, this key is gone. Export your list after adding it.","Bu anahtar üretilmez, saklanır. Cümlenizle kilitli olarak listenizin içinde durur. Yalnızca dışa aktardığınız QR kodunda bulunur: onu kaybederseniz bu anahtar da gider. Ekledikten sonra listenizi dışa aktarın."
+tool,m_stTitle,Give the key a title.,Anahtara bir başlık verin.
+tool,m_stKey,Type or paste the key.,Anahtarı yazın veya yapıştırın.
+tool,m_stVer,"The key number must be a whole number, 1 or more.",Anahtar numarası 1 veya daha büyük bir tam sayı olmalı.
+tool,i_stored,Stored in your list exactly as you typed it. It does not depend on your sentence.,Listenizde tam yazdığınız gibi saklanır. Cümlenize bağlı değildir.
+tool,addedOn,added {0},eklendi: {0}
+tool,grpMade,"Keys we regenerate, never stored","Yeniden ürettiğimiz, asla saklanmayan anahtarlar"
+tool,grpStored,Recovery keys and keys you were given,Kurtarma anahtarları ve size verilen anahtarlar
+tool,unsavedStored,"Keys you added are not exported yet. Export your list, or they are lost when you close this page.",Eklediğiniz anahtarlar henüz dışa aktarılmadı. Listenizi dışa aktarın; yoksa bu sayfayı kapattığınızda kaybolurlar.
+tool,symNote,Tap a symbol to add or remove it.,Eklemek veya kaldırmak için bir sembole dokunun.
+tool,m_symNone,"Choose at least one symbol, or turn symbols off.",En az bir sembol seçin ya da sembolleri kapatın.
+tool,grpNote,Shown in groups of four for easy reading. The gaps are not part of the key.,Kolay okunması için dörderli gruplar hâlinde gösterilir. Boşluklar anahtarın parçası değildir.
+tool,replB,Regenerate,Yeniden üret
+tool,replQ,"Make a new key? Use this when the key leaked, expired or must be changed. You will then change it at the account.","Yeni bir anahtar oluşturulsun mu? Anahtar sızdığında, süresi dolduğunda ya da değiştirilmesi gerektiğinde kullanın. Ardından onu hesapta değiştirirsiniz."
+tool,replDo,Make a new key,Yeni bir anahtar oluştur
+tool,cancel,Cancel,İptal
+tool,archT,Archived keys ({0}),Arşivlenmiş anahtarlar ({0})
+tool,archDel,Delete all archived,Arşivlenenlerin tümünü sil
+tool,archDelSure,Press again to delete all archived keys,Arşivlenmiş tüm anahtarları silmek için tekrar basın
+tool,selGo,Select,Seç
+tool,selCount,{0} of {1} chosen,{1} içinden {0} seçildi
+tool,selAll,Choose all,Tümünü seç
+tool,selNote,Deleting removes a name and its history from your list.,"Silme, bir adı ve geçmişini listenizden kaldırır."
+tool,selDo,Delete,Sil
+tool,selSure,Sure? Delete {0},Emin misiniz? {0} sil
+tool,m_selDone,Deleted from your list: {0}.,Listenizden silindi: {0}.
+tool,m_hintNeed,Give this list a label or a hint before you export.,Dışa aktarmadan önce bu listeye bir etiket veya ipucu verin.
+tool,modIf,Modify key settings if refused,Reddedilirse anahtar ayarlarını değiştir
+tool,saveLong,Export my list,Listemi dışa aktar
+tool,myKeysB,My keys,Anahtarlarım
+tool,stUnsaved,Not exported yet,Henüz dışa aktarılmadı
+tool,stSaved,Exported. Keep it somewhere safe.,Dışa aktarıldı. Güvenli bir yerde saklayın.
+tool,stCopy,Your exported list is up to date.,Dışa aktardığınız liste güncel.
+tool,haveCopy,Open my QR code,QR kodumu aç
+tool,saveKey,Add to keys list,Anahtar listesine ekle
+tool,m_kept,Added to your list: {0}.,Listenize eklendi: {0}.
+tool,stChanged,Changes not exported yet,Değişiklikler henüz dışa aktarılmadı
+tool,langA,Language,Dil
+tool,pmodeL,Pattern style,Desen stili
+tool,pEasy,Easy,Kolay
+tool,pComplex,Complex,Karmaşık
+tool,pmodeN,"Easy: neighbouring dots only, and lines never cross. Complex: any move the phone allows.",Kolay: yalnızca komşu noktalar; çizgiler asla kesişmez. Karmaşık: telefonun izin verdiği her hareket.
+tool,fileSaved,exported {0},dışa aktarıldı: {0}
+tool,m_savedSame,Exported to {0}.,{0} konumuna dışa aktarıldı.
+tool,m_savedDl,"Exported as {0} in your downloads. If an older file with this name is there, keep this new one.",İndirilenler klasörünüze {0} olarak dışa aktarıldı. Orada aynı adlı eski bir dosya varsa bu yenisini saklayın.
+tool,selShow,Show,Göster
+tool,m_showSkip,{0} of the chosen keys are still to be changed. Open them one at a time.,Seçilen anahtarlardan {0} tanesi hâlâ değiştirilecek. Onları tek tek açın.
+tool,rowSet,Settings,Ayarlar
+tool,rowNew,Regenerate,Yeniden üret
+tool,rowDel,Delete,Sil
+tool,rowDelSure,Delete it?,Silinsin mi?
+tool,rowMore,History and details,Geçmiş ve ayrıntılar
+tool,rowShow,Show or hide this key,Bu anahtarı göster veya gizle
+tool,rowMaking,Making your key…,Anahtarınız oluşturuluyor…
+tool,m_newV,A new key was made for {0}. Now change it at the account. The old key is in its history.,{0} için yeni bir anahtar oluşturuldu. Şimdi onu hesapta değiştirin. Eski anahtar geçmişinde duruyor.
+tool,pasteLink,I have it as text,Bende metin olarak var
+tool,pasteL,Paste your text code or link,Metin kodunuzu veya bağlantınızı yapıştırın
+tool,pasteDo,Open,Aç
+tool,m_codeLine,Line {0} of the text code has a mistake. Check that line and try again.,Metin kodunun {0}. satırında bir hata var. O satırı kontrol edip tekrar deneyin.
+tool,m_codeCut,This code is incomplete or was changed. Scan it or copy it again.,Bu kod eksik ya da değiştirilmiş. Yeniden tarayın veya kopyalayın.
+tool,m_oldBrowser,This browser is too old to open this list. Use a current browser.,Bu tarayıcı bu listeyi açmak için fazla eski. Güncel bir tarayıcı kullanın.
+tool,svNext,Generate my QR code,QR kodumu üret
+tool,svPrint,Print,Yazdır
+tool,svText,Copy as text,Metin olarak kopyala
+tool,svFile,Export as a keys file (for the offline tool),Anahtar dosyası olarak dışa aktar (çevrimdışı araç için)
+tool,svInfo,"This QR code holds your locked lists ({0}). Point a phone camera at it, or choose the exported file under “Open my QR code”.",Bu QR kodu kilitli listelerinizi taşır ({0}). Bir telefonun kamerasını ona doğrultun ya da dışa aktarılan dosyayı “QR kodumu aç” altında seçin.
+tool,svBig,The QR code exceeds the supported limit.,QR kodu desteklenen sınırı aşıyor.
+tool,m_svImg,Exported as {0} in your downloads.,İndirilenler klasörünüze {0} olarak dışa aktarıldı.
+tool,m_svText,"Text code copied. Paste it somewhere you keep, such as a note or an email to yourself.",Metin kodu kopyalandı. Not ya da kendinize gönderdiğiniz bir e-posta gibi sakladığınız bir yere yapıştırın.
+tool,m_svNoCopy,This browser did not allow copying. Use Export as file instead.,Bu tarayıcı kopyalamaya izin vermedi. Bunun yerine Dosya olarak dışa aktar'ı kullanın.
+tool,svPaper,a printed page,yazdırılmış bir sayfa
+tool,svTextName,a text code,bir metin kodu
+tool,svAlt,Your code as a QR code,QR kodu olarak kodunuz
+tool,pgTitle,My 1keygen code,1keygen kodum
+tool,pg1,"Point a phone camera at this QR code, or open this file at 1keygen.com.",Bir telefonun kamerasını bu QR koduna doğrultun ya da bu dosyayı 1keygen.com adresinde açın.
+tool,pg2,Then type your sentence. Without your sentence this page is useless to anyone.,Sonra cümlenizi yazın. Cümleniz olmadan bu sayfa kimsenin işine yaramaz.
+tool,pgDate,Exported {0},Dışa aktarıldı: {0}
+tool,pgLists,Lists: {0},Listeler: {0}
+tool,pgFoot,A public tool from AMADSYS,AMADSYS'ten herkese açık bir araç
+tool,svExport,Export as file,Dosya olarak dışa aktar
+tool,svMore,Other ways to keep it,Saklamanın diğer yolları
+tool,svWhy,Why?,Neden?
+tool,svTip,"One QR code holds about 2,100 characters of locked data, and recovery keys take most of it. This list is larger. Export it as a file instead: a file has no size limit and opens the same way, under “Open my QR code”.","Tek bir QR kodu yaklaşık 2.100 karakterlik kilitli veri taşır ve bunun çoğunu kurtarma anahtarları kaplar. Bu liste daha büyük. Bunun yerine dosya olarak dışa aktarın: dosyada boyut sınırı yoktur ve aynı şekilde, “QR kodumu aç” altında açılır."
+tool,svOnly,This QR code holds this list only ({0}). Your lists together exceed one QR code: open each list and export its own.,Bu QR kodu yalnızca bu listeyi taşır ({0}). Listeleriniz birlikte tek bir QR kodunu aşıyor: her listeyi açıp kendi kodunu dışa aktarın.
+tool,savedOn,exported {0},dışa aktarıldı: {0}
+tool,regen,Regenerate,Yeniden üret
+tool,picsAdd,Three pictures · optional,Üç resim · isteğe bağlı
+tool,picsChange,Change,Değiştir
+tool,picsOff,Remove,Kaldır
+tool,picsEye,Show or hide my pictures,Resimlerimi göster veya gizle
+tool,pics_who,Who,Kim
+tool,pics_what,What,Ne
+tool,pics_where,Where,Nerede
+tool,picsQ_who,Who?,Kim?
+tool,picsQ_what,What?,Ne?
+tool,picsQ_where,Where?,Nerede?
+tool,picsSubNew,"An optional extra beside your sentence. Tap the same three pictures, in the same order, every time. They are never stored.","Cümlenizin yanında isteğe bağlı bir ek. Her seferinde aynı üç resme, aynı sırayla dokunun. Resimler asla saklanmaz."
+tool,picsSubOpen,This list uses three pictures after your sentence. Tap them in order.,"Bu liste, cümlenizden sonra üç resim kullanıyor. Onlara sırayla dokunun."
+tool,picsMove,"The pictures change places every time, so look for the picture, not where it sits.",Resimler her seferinde yer değiştirir; bu yüzden yerine değil resme bakın.
+tool,picsWarn,"Make a little story of them, such as “the falcon flies a kite on the mountain”. If you forget them, the keys made with them cannot be made again. Nobody can recover them, including us.","Onlardan küçük bir hikâye kurun; örneğin “şahin dağda uçurtma uçuruyor”. Onları unutursanız, onlarla üretilen anahtarlar yeniden üretilemez. Biz dâhil hiç kimse onları geri getiremez."
+tool,m_picsSet,"Three pictures chosen. Press the eye to see them, then Next.","Üç resim seçildi. Görmek için göz simgesine, sonra İleri'ye basın."
+tool,m_nomatchPics,"This sentence with these pictures does not open any list here. Check the sentence and the pictures, or start a new list.",Bu cümle bu resimlerle buradaki hiçbir listeyi açmıyor. Cümleyi ve resimleri kontrol edin ya da yeni bir liste başlatın.
+tool,hintPics,three pictures,üç resim
+tool,picsEnter,Tap my three pictures,Üç resmime dokun
+tool,hintPh,"e.g. Work, Family","örn. İş, Aile"
+tool,svNote,Locked with your sentence. A forgotten sentence cannot be recovered by anyone.,Cümlenizle kilitlendi. Unutulan bir cümleyi hiç kimse geri getiremez.
+tool,rowUndo,Undo,Geri al
+tool,m_undone,Back to the previous key for {0}.,{0} için önceki anahtara dönüldü.
+tool,s1w,"If you forget your sentence, nobody can recover it, including us.","Cümlenizi unutursanız, biz dâhil hiç kimse onu geri getiremez."
+tool,helpMark,?,?
+tool,part1,Type sentence,Cümleyi yaz
+tool,part2,Add keys,Anahtar ekle
+tool,part3,Export list,Listeyi dışa aktar
+tool,inclN,Keys included: {0},Dâhil edilen anahtarlar: {0}
+tool,inclLists,Locked lists included: {0},Dâhil edilen kilitli listeler: {0}
+tool,inclMade,Made from your sentence: only the name is included,Cümlenizden üretilenler: yalnızca ad dâhil edilir
+tool,inclKept,"Keys you were given: included, locked",Size verilen anahtarlar: kilitli olarak dâhil
+tool,inclOther,Other locked lists exported with it: {0},Birlikte dışa aktarılan diğer kilitli listeler: {0}
+tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Bu çeviri yapay zekâ tarafından yapılmıştır ve bazı yerlerde düzeltme gerektirebilir. Dil menüsünden İngilizceye geçebilirsiniz.
+landing,cand,Release candidate for review. Not the public release yet.,İnceleme için aday sürüm. Henüz genel sürüm değil.
+landing,navHow,How it works,Nasıl çalışır
+landing,navCheck,Check it yourself,Kendiniz denetleyin
+landing,themeAria,Switch between light and dark,Açık ve koyu arasında geçiş yap
+landing,langA,Language,Dil
+landing,h1a,One sentence.,Tek cümle.
+landing,h1b,Every key.,Her anahtar.
+landing,lead,"Remember one sentence. Open this site on any device, at any time, and get any password, PIN or recovery key back.","Tek bir cümleyi hatırlayın. Bu siteyi istediğiniz cihazda, istediğiniz zaman açın ve herhangi bir parolayı, PIN'i veya kurtarma anahtarını geri alın."
+landing,open,Open the tool,Aracı aç
+landing,facts,Sends nothing. No account. Nothing to install.,Hiçbir şey göndermez. Hesap yok. Kurulum yok.
+landing,demoCap,Example,Örnek
+landing,demoSen,Your sentence,Cümleniz
+landing,demoName,PIN for: bank card,PIN: banka kartı
+landing,demoNote,The same sentence and name always give the same PIN.,Aynı cümle ve aynı ad her zaman aynı PIN'i verir.
+landing,howT,How it works,Nasıl çalışır
+landing,howS,"Three steps, and no account.","Üç adım, hesap yok."
+landing,s1T,Type your sentence,Cümlenizi yazın
+landing,s1,"A small private memory, in your own language. It never leaves your device.","Kendi dilinizde küçük, özel bir anı. Cihazınızdan asla çıkmaz."
+landing,s2T,Add the keys you need,İhtiyacınız olan anahtarları ekleyin
+landing,s2,"A password, a PIN, a phone pattern, a vault key or a disk key. Name each after the thing itself. The same sentence and name always make the same key.","Bir parola, bir PIN, bir telefon deseni, bir kasa anahtarı ya da bir disk anahtarı. Her birine şeyin kendi adını verin. Aynı cümle ve aynı ad her zaman aynı anahtarı üretir."
+landing,s3T,Export one QR code,Tek bir QR kodu dışa aktarın
+landing,s3,"It holds your list of names and any recovery keys you were given, locked with your sentence. Next time, scan it and type your sentence.","Ad listenizi ve size verilen kurtarma anahtarlarını, cümlenizle kilitlenmiş olarak taşır. Bir dahaki sefere onu tarayın ve cümlenizi yazın."
+landing,halfT,One half you remember. The other you can leave anywhere.,Bir yarısını siz hatırlarsınız. Diğerini her yere bırakabilirsiniz.
+landing,halfS,Nothing is kept by this site.,Bu site hiçbir şey saklamaz.
+landing,half1K,Your half,Sizin yarınız
+landing,half1T,Your sentence,Cümleniz
+landing,half1,"Only in your head. It is never written down, never stored and never sent. It makes your passwords and PINs again every time, the same on every device.","Yalnızca aklınızda. Asla yazılmaz, asla saklanmaz ve asla gönderilmez. Parolalarınızı ve PIN'lerinizi her seferinde yeniden üretir; her cihazda aynıdır."
+landing,half2K,The other half,Diğer yarı
+landing,half2T,Your QR code,QR kodunuz
+landing,half2,"One image that holds your list of names and any recovery keys you were given, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.","Ad listenizi ve size verilen kurtarma anahtarlarını cümlenizle kilitlenmiş olarak taşıyan tek bir görsel. Yazdırın, dosyayı saklayın ya da kendinize e-postayla gönderin: cümleniz olmadan kimsenin işine yaramaz. Açmak için bir telefon kamerasıyla tarayın."
+landing,picsT,Optional: three pictures.,İsteğe bağlı: üç resim.
+landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and never stored.","Cümlenin yanında ek olarak, kendi sıranızla kim, ne ve nerede resimlerine dokunun. Hatırlaması kolaydır, her dilde aynıdır ve asla saklanmaz."
+landing,famT,Sound familiar?,Tanıdık geldi mi?
+landing,famS,The situations 1keygen is for.,1keygen'in çözmek için yapıldığı durumlar.
+landing,f1T,“I forgot it again.”,“Yine unuttum.”
+landing,f1,"No reset emails. Type your sentence and the site’s name, and the same password comes back.","Sıfırlama e-postası yok. Cümlenizi ve sitenin adını yazın, aynı parola geri gelir."
+landing,f2T,“I use one password everywhere.”,“Her yerde aynı parolayı kullanıyorum.”
+landing,f2,"Every site gets its own strong password, and you still remember only one thing.",Her site kendi güçlü parolasını alır ve siz yine yalnızca tek bir şeyi hatırlarsınız.
+landing,f3T,“My phone died.”,“Telefonum bozuldu.”
+landing,f3,"Recovery codes and other keys you were given are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.","Kurtarma kodları ve size verilen diğer anahtarlar, yazdırabileceğiniz tek bir görselde kilitli olarak durur. Herhangi bir telefonla tarayın, cümlenizi yazın, geri gelsinler."
+landing,f4T,“The site makes me change it.”,“Site beni değiştirmeye zorluyor.”
+landing,f4,Press Regenerate and you have a new one. Your list remembers which one is current.,"Yeniden üret'e basın, yenisi hazır. Hangisinin geçerli olduğunu listeniz hatırlar."
+landing,f5T,“I already have a password manager.”,“Zaten bir parola yöneticim var.”
+landing,f5,"Good. Use 1keygen for the keys it cannot keep: your phone’s PIN, your computer’s login, your disk’s recovery key and the manager’s own master password.","Güzel. 1keygen'i onun saklayamadığı anahtarlar için kullanın: telefonunuzun PIN'i, bilgisayarınızın oturum açma parolası, diskinizin kurtarma anahtarı ve yöneticinin kendi ana parolası."
+landing,f6T,"“Work, family and me.”","“İş, aile ve ben.”"
+landing,f6,Keep separate lists. Each one has its own sentence and its own keys.,Ayrı listeler tutun. Her birinin kendi cümlesi ve kendi anahtarları vardır.
+landing,knowT,Know this before you start,Başlamadan önce bunu bilin
+landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",Cümlenizi unutursanız ondan üretilen her anahtar kaybolur. Biz dâhil hiç kimse onu geri getiremez.
+landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","Cümlenizi öğrenen herkes tüm anahtarlarınızı üretebilir. Onu asla bir sohbete, e-postaya ya da nota yazmayın."
+landing,k3,Use a different sentence for disks than for passwords.,Diskler için parolalardan farklı bir cümle kullanın.
+landing,chkT,Check it yourself,Kendiniz denetleyin
+landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","Araç, okunabilir tek bir dosyadır. İnternet olmadan da çalışır ve elinize ulaşan kopyanın bizim yayımladığımız kopya olduğunu denetleyebilirsiniz."
+landing,fpL,SHA-256 of the tool file (1keygen.html),Araç dosyasının (1keygen.html) SHA-256 değeri
+landing,c1,Download the tool file (1keygen.html).,Araç dosyasını indirin (1keygen.html).
+landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,İndirilen dosyanın SHA-256 değerini hesaplayın ve yukarıdaki parmak iziyle karşılaştırın.
+landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",Aracın içindeki Araçlar bölümünde “Bu kopyayı denetle”yi seçin: herkese açık 12 test anahtarı üretir ve karşılaştırır.
+landing,later,The offline version and the written method will be published on GitHub with the public release.,"Çevrimdışı sürüm ve yazılı yöntem, genel sürümle birlikte GitHub'da yayımlanacak."
+landing,by,A public tool from,Herkese açık bir araç:
+landing,method,"Method 1.0. The same inputs always give the same key, on any device.",Yöntem 1.0. Aynı girdiler her cihazda her zaman aynı anahtarı verir.
+landing,vid1T,"Why 1keygen, in 30 seconds","Neden 1keygen, 30 saniyede"
+landing,vid2T,"Watch it used, step by step · 90 seconds",Kullanımını adım adım izleyin · 90 saniye
+landing,vidPlay,Play the video,Videoyu oynat
+landing,vidOpen,Watch on YouTube,YouTube’da izle
+landing,priv,No cookies and no tracking script in the tool.,Araçta çerez ve izleme betiği yoktur.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Bu çeviri yapay zekâ tarafından yapılmıştır ve bazı yerlerde düzeltme gerektirebilir. Dil menüsünden İngilizceye geçebilirsiniz.

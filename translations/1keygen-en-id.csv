@@ -1,0 +1,395 @@
+﻿where,key,English,id
+tool,tag,Strong keys from one sentence only you know. Works offline. Sends nothing.,Kunci kuat dari satu kalimat yang hanya Anda ketahui. Bekerja offline. Tidak mengirim apa pun.
+tool,show,Show what I type,Tampilkan yang saya ketik
+tool,again,Type it again (when you create a new key),Ketik lagi (saat membuat kunci baru)
+tool,s1n,"Write it in your own language. Only letters and numbers count: capitals, spaces and punctuation make no difference.","Tulis dalam bahasa Anda sendiri. Hanya huruf dan angka yang dihitung: huruf besar, spasi, dan tanda baca tidak berpengaruh."
+tool,s1b,"First time: generate one key here and on a second device, and check that they match. Keyboards can differ.","Pertama kali: buat satu kunci di sini dan di perangkat kedua, lalu periksa apakah keduanya sama. Papan ketik bisa berbeda."
+tool,s2,What do you need?,Apa yang Anda butuhkan?
+tool,c_password,Password,Kata sandi
+tool,c_password_d,"Email, websites and apps","Email, situs web, dan aplikasi"
+tool,c_pin,PIN,PIN
+tool,c_pin_d,"Bank, card or phone code","Kode bank, kartu, atau ponsel"
+tool,c_pattern,Pattern,Pola
+tool,c_pattern_d,Swipe lock for a phone,Kunci usap untuk ponsel
+tool,c_vault,Vault,Brankas
+tool,c_vault_d,Password manager master key,Kunci utama pengelola kata sandi
+tool,c_disk,Disk,Disk
+tool,c_disk_d,BitLocker recovery key,Kunci pemulihan BitLocker
+tool,c_dev,Developer,Pengembang
+tool,c_dev_d,Hex or Base64 secret,Rahasia Hex atau Base64
+tool,n_password,Website or app name,Nama situs web atau aplikasi
+tool,n_vault,Password manager name,Nama pengelola kata sandi
+tool,n_pin,What the PIN is for,PIN ini untuk apa
+tool,n_pattern,Which phone,Ponsel yang mana
+tool,n_dev,System or service name,Nama sistem atau layanan
+tool,p_password,e.g. gmail,mis. gmail
+tool,p_vault,e.g. keepass,mis. keepass
+tool,p_pin,e.g. bank card,mis. kartu bank
+tool,p_pattern,e.g. my phone,mis. ponsel saya
+tool,p_dev,e.g. api server,mis. server api
+tool,len,Number of characters (8 to 256),Jumlah karakter (8 sampai 256)
+tool,sym,Add symbols (for sites that demand them),Tambahkan simbol (untuk situs yang mewajibkannya)
+tool,digitsL,Number of digits,Jumlah digit
+tool,dotsL,Number of dots,Jumlah titik
+tool,fmt,Format,Format
+tool,bytes,Key size in bytes (16 to 256),Ukuran kunci dalam byte (16 sampai 256)
+tool,diskWarn,"Use a different sentence for disks than for passwords. If an app ever leaks a password, an attacker can use it to guess that sentence offline.","Gunakan kalimat yang berbeda untuk disk dan untuk kata sandi. Jika suatu aplikasi membocorkan kata sandi, penyerang dapat memakainya untuk menebak kalimat itu secara offline."
+tool,devType,Drive type,Jenis drive
+tool,internal,Internal,Internal
+tool,external,External,Eksternal
+tool,machine,Computer name,Nama komputer
+tool,letter,Drive letter,Huruf drive
+tool,label,Drive label,Label drive
+tool,hintInt,"Use the letter the drive has now. If Windows changes the letter later, keep typing the original one here.","Gunakan huruf yang dimiliki drive sekarang. Jika Windows mengubahnya nanti, tetap ketik huruf aslinya di sini."
+tool,hintExt,"Drive label is the name shown for the drive in File Explorer. Type it the same way every time, even if you rename the drive later.","Label drive adalah nama drive yang ditampilkan di File Explorer. Ketik dengan cara yang sama setiap kali, meskipun nanti Anda mengganti nama drive."
+tool,go,Generate,Buat
+tool,r_password,Your password,Kata sandi Anda
+tool,r_vault,Your vault key,Kunci brankas Anda
+tool,r_pin,Your PIN,PIN Anda
+tool,r_pattern,Your pattern,Pola Anda
+tool,r_dev,Your key,Kunci Anda
+tool,r_disk,Your BitLocker recovery key,Kunci pemulihan BitLocker Anda
+tool,patNote,"Start at the dot with the dark ring and follow the numbers. Dots are numbered 1 to 9, left to right, top to bottom.","Mulai dari titik bercincin gelap dan ikuti angkanya. Titik diberi nomor 1 sampai 9, dari kiri ke kanan, dari atas ke bawah."
+tool,ariaPat,Phone pattern,Pola ponsel
+tool,replay,Show the pattern again,Tampilkan pola lagi
+tool,copy,Copy,Salin
+tool,copied,Copied,Tersalin
+tool,copyNA,Copy not available here,Tidak bisa menyalin di sini
+tool,copyBlocked,Copy blocked by browser,Penyalinan diblokir oleh peramban
+tool,cmdTitle,Commands to run in PowerShell (as Administrator),Perintah untuk dijalankan di PowerShell (sebagai Administrator)
+tool,cLetter,Drive letter in Windows now,Huruf drive di Windows sekarang
+tool,cState,Drive is now,Drive sekarang
+tool,notEnc,Not encrypted,Belum dienkripsi
+tool,enc,Already encrypted,Sudah dienkripsi
+tool,cSpace,Encrypt,Enkripsi
+tool,whole,Whole drive (slower),Seluruh drive (lebih lambat)
+tool,used,Used space only (faster),Hanya ruang terpakai (lebih cepat)
+tool,cOs,This is the drive Windows runs from,Ini drive tempat Windows berjalan
+tool,cWarn,"The drive must be unlocked before you run these commands: you can open it in File Explorer, or it is the Windows drive you are signed in to. A locked drive rejects them. Step 0 checks this. If the drive is locked and you have no key or password for it, nothing can open it.","Drive harus terbuka kuncinya sebelum Anda menjalankan perintah ini: Anda bisa membukanya di File Explorer, atau ini drive Windows tempat Anda masuk. Drive yang terkunci akan menolaknya. Langkah 0 memeriksa hal ini. Jika drive terkunci dan Anda tidak punya kunci atau kata sandinya, tidak ada yang bisa membukanya."
+tool,cCopy,Copy commands,Salin perintah
+tool,cNote,"The commands contain no secret. PowerShell asks for the key when they run, so it stays out of the command history. Before your first drive, generate the same key on a second device and compare by eye.","Perintah ini tidak berisi rahasia. PowerShell meminta kunci saat dijalankan, sehingga kunci tidak tersimpan di riwayat perintah. Sebelum drive pertama Anda, buat kunci yang sama di perangkat kedua dan bandingkan dengan mata."
+tool,cNoLetter,Enter the drive letter to see the commands.,Masukkan huruf drive untuk melihat perintah.
+tool,foot3,A public tool from,Alat publik dari
+tool,m_noSentence,Enter your secret sentence in step 1.,Masukkan kalimat rahasia Anda di langkah 1.
+tool,m_differ,The two sentence entries differ.,Dua kalimat yang diketik berbeda.
+tool,m_machine,Enter the computer name (run: hostname).,Masukkan nama komputer (jalankan: hostname).
+tool,m_letter,Enter the drive letter (one letter).,Masukkan huruf drive (satu huruf).
+tool,m_label,Enter the drive label.,Masukkan label drive.
+tool,m_ver,The key number must be 1 or higher.,Nomor kunci harus 1 atau lebih.
+tool,m_name,"Enter a name, so each key is different.","Masukkan nama, agar setiap kunci berbeda."
+tool,m_range,Enter a number from {0} to {1}.,Masukkan angka dari {0} sampai {1}.
+tool,m_weak,"Your sentence is short: {0} words, {1} letters. Make it at least 5 words or 20 letters. Press Next again to use it as it is.","Kalimat Anda pendek: {0} kata, {1} huruf. Buat setidaknya 5 kata atau 20 huruf. Tekan Lanjut lagi untuk memakainya apa adanya."
+tool,m_error,Error: {0},Galat: {0}
+tool,i_res,Result: {0} characters. ,Hasil: {0} karakter. 
+tool,i_resHy,Result: {0} characters with hyphens. ,Hasil: {0} karakter dengan tanda hubung. 
+tool,i_bits,Strength about {0} bits.,Kekuatan sekitar {0} bit.
+tool,i_max,Strength about {0} bits (the most this method gives).,Kekuatan sekitar {0} bit (maksimum dari metode ini).
+tool,i_pat, Patterns are the weakest lock. Prefer a 6-digit PIN if the phone allows it., Pola adalah kunci paling lemah. Pilih PIN 6 digit jika ponsel mengizinkan.
+tool,i_pin," Fine where wrong guesses are limited, such as a card or phone."," Cukup di tempat yang membatasi tebakan salah, seperti kartu atau ponsel."
+tool,i_short, Short: use 16 or more where the system allows., Pendek: gunakan 16 atau lebih jika sistem mengizinkan.
+tool,i_disk,"48 digits, the format Windows expects for a BitLocker recovery key.","48 digit, format yang diharapkan Windows untuk kunci pemulihan BitLocker."
+tool,h1,One sentence. Every key.,Satu kalimat. Semua kunci.
+tool,sub,"Remember one sentence. Get any password or PIN back, on any device, whenever you need it.","Ingat satu kalimat. Dapatkan kembali kata sandi atau PIN apa pun, di perangkat mana pun, kapan pun Anda membutuhkannya."
+tool,back,Back,Kembali
+tool,next,Next,Lanjut
+tool,sentenceL,Your secret sentence,Kalimat rahasia Anda
+tool,confirmLink,Type it again to be sure,Ketik lagi untuk memastikan
+tool,offline,Works offline. Sends nothing.,Bekerja offline. Tidak mengirim apa pun.
+tool,ask2,What do you need a key for?,Anda butuh kunci untuk apa?
+tool,q3_password,What is this password for?,Kata sandi ini untuk apa?
+tool,q3_pin,What is this PIN for?,PIN ini untuk apa?
+tool,q3_pattern,Which phone is this pattern for?,Pola ini untuk ponsel yang mana?
+tool,q3_vault,Which password manager is it for?,Untuk pengelola kata sandi yang mana?
+tool,q3_dev,Which system is this key for?,Kunci ini untuk sistem yang mana?
+tool,q3_disk,Which drive do you want to protect?,Drive mana yang ingin Anda lindungi?
+tool,mk_password,Generate my key,Buat kunci saya
+tool,mk_pin,Generate my key,Buat kunci saya
+tool,mk_pattern,Generate my key,Buat kunci saya
+tool,mk_vault,Generate my key,Buat kunci saya
+tool,mk_dev,Generate my key,Buat kunci saya
+tool,mk_disk,Generate my key,Buat kunci saya
+tool,more,More options,Opsi lainnya
+tool,verTag,Older key,Kunci lama
+tool,another,Make another key,Buat kunci lain
+tool,expired,"For your safety, the key and the sentence were cleared after 10 minutes.","Demi keamanan Anda, kunci dan kalimat dihapus setelah 10 menit."
+tool,themeAria,Switch between light and dark,Ganti antara terang dan gelap
+tool,showAria,Show or hide what I type,Tampilkan atau sembunyikan yang saya ketik
+tool,loading,Making your key,Membuat kunci Anda
+tool,nameHint,"Use the name written on the thing itself: the site’s address, the app’s name, the phone’s model.","Gunakan nama yang tertulis pada bendanya sendiri: alamat situs, nama aplikasi, model ponsel."
+tool,copyShort,Copy,Salin
+tool,p_machine,e.g. vivobook,mis. vivobook
+tool,p_label,e.g. backup1,mis. backup1
+tool,cSpaceNote,"Used space only suits a new or empty drive. If the drive held private files before, choose Whole drive, so files you deleted earlier are protected too.","Hanya ruang terpakai cocok untuk drive baru atau kosong. Jika drive pernah berisi berkas pribadi, pilih Seluruh drive, agar berkas yang dulu dihapus juga terlindungi."
+tool,howT,How to make a sentence you will not forget,Cara membuat kalimat yang tidak akan Anda lupakan
+tool,how1,Think of a small private memory that nobody else knows.,Pikirkan satu kenangan pribadi kecil yang tidak diketahui orang lain.
+tool,how2,"Write it as one sentence of five words or more (or at least 20 letters), with details: a colour, a place, a number.","Tulis sebagai satu kalimat berisi lima kata atau lebih (atau setidaknya 20 huruf), dengan detail: warna, tempat, angka."
+tool,how3,"Do not use a saying, a verse, a song line, or anything you have posted online.","Jangan gunakan peribahasa, ayat, lirik lagu, atau apa pun yang pernah Anda unggah di internet."
+tool,exL,Example only. Make your own:,Hanya contoh. Buat kalimat Anda sendiri:
+tool,ex,my red bike fell near grandma's gate in summer,sepeda merahku jatuh dekat pagar rumah nenek saat kemarau
+tool,m_example,"That is the example sentence, and everyone can see it. Make your own.","Itu kalimat contoh, dan semua orang bisa melihatnya. Buat kalimat Anda sendiri."
+tool,toolsT,Tools,Alat
+tool,opening,Opening your list,Membuka daftar Anda
+tool,hintsT,{0} lists in your QR code,{0} daftar di kode QR Anda
+tool,hintsT1,1 list in your QR code,1 daftar di kode QR Anda
+tool,listStarted,List started {0},Daftar dimulai {0}
+tool,m_nomatch,This sentence does not open any list in your QR code. Check your typing first: one different word makes a different sentence.,Kalimat ini tidak membuka daftar mana pun di kode QR Anda. Periksa dulu ketikan Anda: satu kata berbeda membuat kalimat berbeda.
+tool,startNew,Start a new list with this sentence,Mulai daftar baru dengan kalimat ini
+tool,startNote,"Starting a new list removes nothing. Older lists stay in your QR code, still locked, and open again with their own sentence.","Memulai daftar baru tidak menghapus apa pun. Daftar lama tetap ada di kode QR Anda, masih terkunci, dan terbuka dengan kalimatnya sendiri."
+tool,m_twice,"Type the new sentence again in the second box, then press the button once more.","Ketik lagi kalimat baru di kotak kedua, lalu tekan tombol sekali lagi."
+tool,m_again,Enter your sentence and press Next.,Masukkan kalimat Anda dan tekan Lanjut.
+tool,myKeys,My keys ({0}),Kunci saya ({0})
+tool,newKey,New key,Kunci baru
+tool,madeOn,made {0},dibuat {0}
+tool,stillOld,still on the old sentence,masih memakai kalimat lama
+tool,changedOn,changed {0},diganti {0}
+tool,toChange,To change,Perlu diganti
+tool,changed,Changed,Sudah diganti
+tool,keysNote,Keys in the first group are made again from your sentence each time and are never stored. Your list keeps only their names and settings.,Kunci di kelompok pertama dibuat ulang dari kalimat Anda setiap kali dan tidak pernah disimpan. Daftar Anda hanya memuat nama dan pengaturannya.
+tool,pendB,"{0} of {1} keys still to change. Change each one at its account, then mark it here.","{0} dari {1} kunci masih perlu diganti. Ganti masing-masing di akunnya, lalu tandai di sini."
+tool,pendNote,Keep your old sentence in mind until every key is changed. Your old list is still in your QR code and opens with the old sentence.,Ingat kalimat lama Anda sampai semua kunci diganti. Daftar lama Anda masih ada di kode QR Anda dan terbuka dengan kalimat lama.
+tool,activeTag,Current key,Kunci saat ini
+tool,histT,History,Riwayat
+tool,active,Current,Saat ini
+tool,del,Delete,Hapus
+tool,histNote,Tap a date to show that key again. The current key cannot be deleted.,Ketuk tanggal untuk menampilkan kunci itu lagi. Kunci saat ini tidak dapat dihapus.
+tool,sw1,Sign in with your old key,Masuk dengan kunci lama Anda
+tool,sw2,Set your new key there,Pasang kunci baru Anda di sana
+tool,sw3,Tell your list it is done,Beri tahu daftar Anda bahwa sudah selesai
+tool,swOldL,Your old sentence,Kalimat lama Anda
+tool,swShow,Show my old key,Tampilkan kunci lama saya
+tool,swOldNote,Made from your old sentence.,Dibuat dari kalimat lama Anda.
+tool,swNote,The tool cannot see your account. The mark is removed only when you confirm.,Alat ini tidak dapat melihat akun Anda. Tanda hanya dihapus saat Anda mengonfirmasi.
+tool,swDone,I changed it,Sudah saya ganti
+tool,m_oldNo,That sentence does not open an older list in your QR code.,Kalimat itu tidak membuka daftar lama di kode QR Anda.
+tool,m_marked,Marked as changed.,Ditandai sudah diganti.
+tool,swDisk,"For a drive, add the new key while the drive is unlocked, then remove the old one. Choose Already encrypted below to get both commands.","Untuk drive, tambahkan kunci baru selagi drive terbuka, lalu hapus yang lama. Pilih Sudah dienkripsi di bawah untuk mendapatkan kedua perintah."
+tool,tCheckT,Check this copy,Periksa salinan ini
+tool,tCheckD,Runs the method's 12 published test values inside this copy.,Menjalankan 12 nilai uji metode yang dipublikasikan di dalam salinan ini.
+tool,tCheckB,Run the check,Jalankan pemeriksaan
+tool,m_checking,Checking {0} of 12,Memeriksa {0} dari 12
+tool,m_checkOk,12 of 12 test values passed.,12 dari 12 nilai uji lulus.
+tool,m_checkBad,Only {0} of 12 test values passed. Do not use this copy.,Hanya {0} dari 12 nilai uji lulus. Jangan gunakan salinan ini.
+tool,saveT,Export my list,Ekspor daftar saya
+tool,tNewT,New sentence,Kalimat baru
+tool,tNewD,"Change your sentence, or start again if you forgot it. Nothing is removed: older lists stay in your QR code, still locked.","Ganti kalimat Anda, atau mulai lagi jika lupa. Tidak ada yang dihapus: daftar lama tetap ada di kode QR Anda, masih terkunci."
+tool,tNewB,Use a new sentence,Gunakan kalimat baru
+tool,tFoot,None of these send anything. Your sentence and your keys never leave this device.,Tidak satu pun dari ini mengirim apa pun. Kalimat dan kunci Anda tidak pernah meninggalkan perangkat ini.
+tool,saveD,"One QR code holds your locked list. Next time, scan it and type your sentence.","Satu kode QR memuat daftar Anda yang terkunci. Lain kali, pindai dan ketik kalimat Anda."
+tool,hintL,List label or hint,Label atau petunjuk daftar
+tool,hintWarn,Anyone who has the QR code can read this label. Do not use words from your sentence.,Siapa pun yang memegang kode QR dapat membaca label ini. Jangan gunakan kata dari kalimat Anda.
+tool,m_saveNone,There is no list to export yet. Make a key first.,Belum ada daftar untuk diekspor. Buat kunci dulu.
+tool,m_five,"Your sentence is too short to protect an exported list. Make it at least 5 words or 20 letters, then export.","Kalimat Anda terlalu pendek untuk melindungi daftar yang diekspor. Buat setidaknya 5 kata atau 20 huruf, lalu ekspor."
+tool,m_hintWord,The label repeats a word from your sentence. Choose different words.,Label mengulang kata dari kalimat Anda. Pilih kata lain.
+tool,m_loaded,Locked lists found: {0}. Type a list’s sentence to open it.,Daftar terkunci ditemukan: {0}. Ketik kalimat sebuah daftar untuk membukanya.
+tool,m_loadNone,No new list was found in it.,Tidak ada daftar baru di dalamnya.
+tool,m_loadBad,That is not a 1keygen code or keys file.,Itu bukan kode 1keygen atau berkas kunci.
+tool,nsD,"Use this if someone may know your sentence, or you want a better one. Nothing is removed.","Gunakan ini jika seseorang mungkin tahu kalimat Anda, atau Anda ingin yang lebih baik. Tidak ada yang dihapus."
+tool,ns0L,Your current sentence,Kalimat Anda saat ini
+tool,ns1L,Your new sentence,Kalimat baru Anda
+tool,ns2L,Your new sentence again,Kalimat baru Anda sekali lagi
+tool,nsNextT,What happens next,Yang terjadi selanjutnya
+tool,nsN1,"Your key names are copied into a new list, locked with the new sentence.","Nama kunci Anda disalin ke daftar baru, dikunci dengan kalimat baru."
+tool,nsN2,Each key is marked until you change it at its account.,Setiap kunci ditandai sampai Anda menggantinya di akunnya.
+tool,nsN3,Your old list stays in your QR code. It opens with your old sentence.,Daftar lama Anda tetap ada di kode QR Anda. Daftar itu terbuka dengan kalimat lama Anda.
+tool,nsForgotT,Forgot your current sentence?,Lupa kalimat Anda saat ini?
+tool,nsForgotD,"Close this, type a new sentence on the first screen and choose Start a new list. Your old list stays, still locked, in case you remember.","Tutup ini, ketik kalimat baru di layar pertama dan pilih Mulai daftar baru. Daftar lama Anda tetap ada, masih terkunci, kalau-kalau Anda ingat."
+tool,nsDo,Make my new list,Buat daftar baru saya
+tool,m_nsNoList,Open your list first: type your current sentence on the first screen and make at least one key.,Buka daftar Anda dulu: ketik kalimat Anda saat ini di layar pertama dan buat setidaknya satu kunci.
+tool,m_nsCur,That is not the sentence you opened this list with.,Itu bukan kalimat yang Anda pakai untuk membuka daftar ini.
+tool,m_nsSame,The new sentence is the same as the current one.,Kalimat baru sama dengan yang sekarang.
+tool,m_nsFive,Make the new sentence at least 5 words or 20 letters.,Buat kalimat baru setidaknya 5 kata atau 20 huruf.
+tool,m_nsDone,Your new list is ready. Change each marked key at its account.,Daftar baru Anda siap. Ganti setiap kunci yang ditandai di akunnya.
+tool,m_nsExists,That sentence already opens a list in your QR code.,Kalimat itu sudah membuka sebuah daftar di kode QR Anda.
+tool,c_stored,A key I was given,Kunci yang diberikan kepada saya
+tool,c_stored_d,"Recovery codes, a bank PIN, a Wi-Fi password","Kode pemulihan, PIN bank, kata sandi Wi-Fi"
+tool,q3_stored,Add a recovery key or a key you were given,Tambahkan kunci pemulihan atau kunci yang diberikan kepada Anda
+tool,mk_stored,Add to my list,Tambahkan ke daftar saya
+tool,r_stored,Your stored key,Kunci tersimpan Anda
+tool,stTitleL,Title,Judul
+tool,stTitleP,e.g. home wifi,mis. wifi rumah
+tool,stKeyL,The key,Kuncinya
+tool,stKeyN,Typed or pasted by you. The tool does not make or change it.,Diketik atau ditempel oleh Anda. Alat ini tidak membuat atau mengubahnya.
+tool,stWarn,"This key is stored, not made. It is kept inside your list, locked with your sentence. It exists only in the QR code you export: if you lose that, this key is gone. Export your list after adding it.","Kunci ini disimpan, bukan dibuat. Kunci ini berada di dalam daftar Anda, terkunci dengan kalimat Anda. Kunci ini hanya ada di kode QR yang Anda ekspor: jika kode itu hilang, kunci ini hilang. Ekspor daftar Anda setelah menambahkannya."
+tool,m_stTitle,Give the key a title.,Beri judul untuk kunci ini.
+tool,m_stKey,Type or paste the key.,Ketik atau tempel kuncinya.
+tool,m_stVer,"The key number must be a whole number, 1 or more.","Nomor kunci harus bilangan bulat, 1 atau lebih."
+tool,i_stored,Stored in your list exactly as you typed it. It does not depend on your sentence.,Disimpan di daftar Anda persis seperti yang Anda ketik. Tidak bergantung pada kalimat Anda.
+tool,addedOn,added {0},ditambahkan {0}
+tool,grpMade,"Keys we regenerate, never stored","Kunci yang kami buat ulang, tidak pernah disimpan"
+tool,grpStored,Recovery keys and keys you were given,Kunci pemulihan dan kunci yang diberikan kepada Anda
+tool,unsavedStored,"Keys you added are not exported yet. Export your list, or they are lost when you close this page.","Kunci yang Anda tambahkan belum diekspor. Ekspor daftar Anda, atau kunci itu hilang saat halaman ini ditutup."
+tool,symNote,Tap a symbol to add or remove it.,Ketuk simbol untuk menambah atau menghapusnya.
+tool,m_symNone,"Choose at least one symbol, or turn symbols off.","Pilih setidaknya satu simbol, atau matikan simbol."
+tool,grpNote,Shown in groups of four for easy reading. The gaps are not part of the key.,Ditampilkan dalam kelompok empat agar mudah dibaca. Jeda bukan bagian dari kunci.
+tool,replB,Regenerate,Buat ulang
+tool,replQ,"Make a new key? Use this when the key leaked, expired or must be changed. You will then change it at the account.","Buat kunci baru? Gunakan ini saat kunci bocor, kedaluwarsa, atau harus diganti. Setelah itu Anda menggantinya di akun."
+tool,replDo,Make a new key,Buat kunci baru
+tool,cancel,Cancel,Batal
+tool,archT,Archived keys ({0}),Kunci terarsip ({0})
+tool,archDel,Delete all archived,Hapus semua yang terarsip
+tool,archDelSure,Press again to delete all archived keys,Tekan lagi untuk menghapus semua kunci terarsip
+tool,selGo,Select,Pilih
+tool,selCount,{0} of {1} chosen,{0} dari {1} dipilih
+tool,selAll,Choose all,Pilih semua
+tool,selNote,Deleting removes a name and its history from your list.,Menghapus akan membuang nama dan riwayatnya dari daftar Anda.
+tool,selDo,Delete,Hapus
+tool,selSure,Sure? Delete {0},Yakin? Hapus {0}
+tool,m_selDone,Deleted from your list: {0}.,Dihapus dari daftar Anda: {0}.
+tool,m_hintNeed,Give this list a label or a hint before you export.,Beri daftar ini label atau petunjuk sebelum mengekspor.
+tool,modIf,Modify key settings if refused,Ubah pengaturan kunci jika ditolak
+tool,saveLong,Export my list,Ekspor daftar saya
+tool,myKeysB,My keys,Kunci saya
+tool,stUnsaved,Not exported yet,Belum diekspor
+tool,stSaved,Exported. Keep it somewhere safe.,Sudah diekspor. Simpan di tempat yang aman.
+tool,stCopy,Your exported list is up to date.,Daftar yang Anda ekspor sudah mutakhir.
+tool,haveCopy,Open my QR code,Buka kode QR saya
+tool,saveKey,Add to keys list,Tambahkan ke daftar kunci
+tool,m_kept,Added to your list: {0}.,Ditambahkan ke daftar Anda: {0}.
+tool,stChanged,Changes not exported yet,Perubahan belum diekspor
+tool,langA,Language,Bahasa
+tool,pmodeL,Pattern style,Gaya pola
+tool,pEasy,Easy,Mudah
+tool,pComplex,Complex,Rumit
+tool,pmodeN,"Easy: neighbouring dots only, and lines never cross. Complex: any move the phone allows.","Mudah: hanya titik bersebelahan, dan garis tidak pernah bersilangan. Rumit: gerakan apa pun yang diizinkan ponsel."
+tool,fileSaved,exported {0},diekspor {0}
+tool,m_savedSame,Exported to {0}.,Diekspor ke {0}.
+tool,m_savedDl,"Exported as {0} in your downloads. If an older file with this name is there, keep this new one.","Diekspor sebagai {0} di unduhan Anda. Jika ada berkas lama bernama sama, simpan yang baru ini."
+tool,selShow,Show,Tampilkan
+tool,m_showSkip,{0} of the chosen keys are still to be changed. Open them one at a time.,{0} dari kunci yang dipilih masih perlu diganti. Buka satu per satu.
+tool,rowSet,Settings,Pengaturan
+tool,rowNew,Regenerate,Buat ulang
+tool,rowDel,Delete,Hapus
+tool,rowDelSure,Delete it?,Hapus?
+tool,rowMore,History and details,Riwayat dan detail
+tool,rowShow,Show or hide this key,Tampilkan atau sembunyikan kunci ini
+tool,rowMaking,Making your key…,Membuat kunci Anda…
+tool,m_newV,A new key was made for {0}. Now change it at the account. The old key is in its history.,Kunci baru dibuat untuk {0}. Sekarang ganti di akunnya. Kunci lama ada di riwayatnya.
+tool,pasteLink,I have it as text,Saya punya dalam bentuk teks
+tool,pasteL,Paste your text code or link,Tempel kode teks atau tautan Anda
+tool,pasteDo,Open,Buka
+tool,m_codeLine,Line {0} of the text code has a mistake. Check that line and try again.,Baris {0} pada kode teks mengandung kesalahan. Periksa baris itu dan coba lagi.
+tool,m_codeCut,This code is incomplete or was changed. Scan it or copy it again.,Kode ini tidak lengkap atau telah diubah. Pindai atau salin lagi.
+tool,m_oldBrowser,This browser is too old to open this list. Use a current browser.,Peramban ini terlalu lama untuk membuka daftar ini. Gunakan peramban terbaru.
+tool,svNext,Generate my QR code,Buat kode QR saya
+tool,svPrint,Print,Cetak
+tool,svText,Copy as text,Salin sebagai teks
+tool,svFile,Export as a keys file (for the offline tool),Ekspor sebagai berkas kunci (untuk alat offline)
+tool,svInfo,"This QR code holds your locked lists ({0}). Point a phone camera at it, or choose the exported file under “Open my QR code”.","Kode QR ini memuat daftar terkunci Anda ({0}). Arahkan kamera ponsel ke kode ini, atau pilih berkas yang diekspor di “Buka kode QR saya”."
+tool,svBig,The QR code exceeds the supported limit.,Kode QR melebihi batas yang didukung.
+tool,m_svImg,Exported as {0} in your downloads.,Diekspor sebagai {0} di unduhan Anda.
+tool,m_svText,"Text code copied. Paste it somewhere you keep, such as a note or an email to yourself.","Kode teks tersalin. Tempel di tempat yang Anda simpan, seperti catatan atau email untuk diri sendiri."
+tool,m_svNoCopy,This browser did not allow copying. Use Export as file instead.,Peramban ini tidak mengizinkan penyalinan. Gunakan Ekspor sebagai berkas.
+tool,svPaper,a printed page,halaman cetak
+tool,svTextName,a text code,kode teks
+tool,svAlt,Your code as a QR code,Kode Anda sebagai kode QR
+tool,pgTitle,My 1keygen code,Kode 1keygen saya
+tool,pg1,"Point a phone camera at this QR code, or open this file at 1keygen.com.","Arahkan kamera ponsel ke kode QR ini, atau buka berkas ini di 1keygen.com."
+tool,pg2,Then type your sentence. Without your sentence this page is useless to anyone.,"Lalu ketik kalimat Anda. Tanpa kalimat Anda, halaman ini tidak berguna bagi siapa pun."
+tool,pgDate,Exported {0},Diekspor {0}
+tool,pgLists,Lists: {0},Daftar: {0}
+tool,pgFoot,A public tool from AMADSYS,Alat publik dari AMADSYS
+tool,svExport,Export as file,Ekspor sebagai berkas
+tool,svMore,Other ways to keep it,Cara lain untuk menyimpannya
+tool,svWhy,Why?,Mengapa?
+tool,svTip,"One QR code holds about 2,100 characters of locked data, and recovery keys take most of it. This list is larger. Export it as a file instead: a file has no size limit and opens the same way, under “Open my QR code”.","Satu kode QR memuat sekitar 2.100 karakter data terkunci, dan kunci pemulihan memakan sebagian besarnya. Daftar ini lebih besar. Ekspor sebagai berkas saja: berkas tidak punya batas ukuran dan dibuka dengan cara yang sama, di “Buka kode QR saya”."
+tool,svOnly,This QR code holds this list only ({0}). Your lists together exceed one QR code: open each list and export its own.,Kode QR ini hanya memuat daftar ini ({0}). Gabungan daftar Anda melebihi satu kode QR: buka tiap daftar dan ekspor kodenya sendiri.
+tool,savedOn,exported {0},diekspor {0}
+tool,regen,Regenerate,Buat ulang
+tool,picsAdd,Three pictures · optional,Tiga gambar · opsional
+tool,picsChange,Change,Ganti
+tool,picsOff,Remove,Hapus
+tool,picsEye,Show or hide my pictures,Tampilkan atau sembunyikan gambar saya
+tool,pics_who,Who,Siapa
+tool,pics_what,What,Apa
+tool,pics_where,Where,Di mana
+tool,picsQ_who,Who?,Siapa?
+tool,picsQ_what,What?,Apa?
+tool,picsQ_where,Where?,Di mana?
+tool,picsSubNew,"An optional extra beside your sentence. Tap the same three pictures, in the same order, every time. They are never stored.","Tambahan opsional di samping kalimat Anda. Ketuk tiga gambar yang sama, dengan urutan yang sama, setiap kali. Gambar tidak pernah disimpan."
+tool,picsSubOpen,This list uses three pictures after your sentence. Tap them in order.,Daftar ini memakai tiga gambar setelah kalimat Anda. Ketuk sesuai urutan.
+tool,picsMove,"The pictures change places every time, so look for the picture, not where it sits.","Gambar berpindah tempat setiap kali, jadi cari gambarnya, bukan letaknya."
+tool,picsWarn,"Make a little story of them, such as “the falcon flies a kite on the mountain”. If you forget them, the keys made with them cannot be made again. Nobody can recover them, including us.","Buat cerita kecil darinya, seperti “elang menerbangkan layang-layang di gunung”. Jika Anda lupa, kunci yang dibuat dengannya tidak bisa dibuat lagi. Tidak ada yang bisa memulihkannya, termasuk kami."
+tool,m_picsSet,"Three pictures chosen. Press the eye to see them, then Next.","Tiga gambar dipilih. Tekan ikon mata untuk melihatnya, lalu Lanjut."
+tool,m_nomatchPics,"This sentence with these pictures does not open any list here. Check the sentence and the pictures, or start a new list.","Kalimat ini dengan gambar ini tidak membuka daftar mana pun di sini. Periksa kalimat dan gambarnya, atau mulai daftar baru."
+tool,hintPics,three pictures,tiga gambar
+tool,picsEnter,Tap my three pictures,Ketuk tiga gambar saya
+tool,hintPh,"e.g. Work, Family","mis. Kerja, Keluarga"
+tool,svNote,Locked with your sentence. A forgotten sentence cannot be recovered by anyone.,Dikunci dengan kalimat Anda. Kalimat yang terlupa tidak bisa dipulihkan oleh siapa pun.
+tool,rowUndo,Undo,Urungkan
+tool,m_undone,Back to the previous key for {0}.,Kembali ke kunci sebelumnya untuk {0}.
+tool,s1w,"If you forget your sentence, nobody can recover it, including us.","Jika Anda lupa kalimat Anda, tidak ada yang bisa memulihkannya, termasuk kami."
+tool,helpMark,?,?
+tool,part1,Type sentence,Ketik kalimat
+tool,part2,Add keys,Tambah kunci
+tool,part3,Export list,Ekspor daftar
+tool,inclN,Keys included: {0},Kunci yang disertakan: {0}
+tool,inclLists,Locked lists included: {0},Daftar terkunci yang disertakan: {0}
+tool,inclMade,Made from your sentence: only the name is included,Dibuat dari kalimat Anda: hanya namanya yang disertakan
+tool,inclKept,"Keys you were given: included, locked","Kunci yang diberikan kepada Anda: disertakan, terkunci"
+tool,inclOther,Other locked lists exported with it: {0},Daftar terkunci lain yang ikut diekspor: {0}
+tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Terjemahan ini dibuat oleh AI dan mungkin perlu perbaikan di beberapa bagian. Anda dapat beralih ke bahasa Inggris dari menu bahasa.
+landing,cand,Release candidate for review. Not the public release yet.,Versi kandidat untuk ditinjau. Belum rilis publik.
+landing,navHow,How it works,Cara kerjanya
+landing,navCheck,Check it yourself,Periksa sendiri
+landing,themeAria,Switch between light and dark,Ganti antara terang dan gelap
+landing,langA,Language,Bahasa
+landing,h1a,One sentence.,Satu kalimat.
+landing,h1b,Every key.,Semua kunci.
+landing,lead,"Remember one sentence. Open this site on any device, at any time, and get any password, PIN or recovery key back.","Ingat satu kalimat. Buka situs ini di perangkat mana pun, kapan pun, dan dapatkan kembali kata sandi, PIN, atau kunci pemulihan apa pun."
+landing,open,Open the tool,Buka alat
+landing,facts,Sends nothing. No account. Nothing to install.,Tidak mengirim apa pun. Tanpa akun. Tanpa instalasi.
+landing,demoCap,Example,Contoh
+landing,demoSen,Your sentence,Kalimat Anda
+landing,demoName,PIN for: bank card,PIN untuk: kartu bank
+landing,demoNote,The same sentence and name always give the same PIN.,Kalimat dan nama yang sama selalu menghasilkan PIN yang sama.
+landing,howT,How it works,Cara kerjanya
+landing,howS,"Three steps, and no account.","Tiga langkah, dan tanpa akun."
+landing,s1T,Type your sentence,Ketik kalimat Anda
+landing,s1,"A small private memory, in your own language. It never leaves your device.","Kenangan pribadi kecil, dalam bahasa Anda sendiri. Kalimat itu tidak pernah meninggalkan perangkat Anda."
+landing,s2T,Add the keys you need,Tambahkan kunci yang Anda butuhkan
+landing,s2,"A password, a PIN, a phone pattern, a vault key or a disk key. Name each after the thing itself. The same sentence and name always make the same key.","Kata sandi, PIN, pola ponsel, kunci brankas, atau kunci disk. Beri nama masing-masing sesuai bendanya. Kalimat dan nama yang sama selalu membuat kunci yang sama."
+landing,s3T,Export one QR code,Ekspor satu kode QR
+landing,s3,"It holds your list of names and any recovery keys you were given, locked with your sentence. Next time, scan it and type your sentence.","Kode itu memuat daftar nama Anda dan kunci pemulihan yang diberikan kepada Anda, terkunci dengan kalimat Anda. Lain kali, pindai dan ketik kalimat Anda."
+landing,halfT,One half you remember. The other you can leave anywhere.,Separuh Anda ingat. Separuh lagi bisa Anda tinggalkan di mana saja.
+landing,halfS,Nothing is kept by this site.,Situs ini tidak menyimpan apa pun.
+landing,half1K,Your half,Bagian Anda
+landing,half1T,Your sentence,Kalimat Anda
+landing,half1,"Only in your head. It is never written down, never stored and never sent. It makes your passwords and PINs again every time, the same on every device.","Hanya di kepala Anda. Tidak pernah ditulis, tidak pernah disimpan, dan tidak pernah dikirim. Kalimat itu membuat ulang kata sandi dan PIN Anda setiap kali, sama di setiap perangkat."
+landing,half2K,The other half,Bagian lainnya
+landing,half2T,Your QR code,Kode QR Anda
+landing,half2,"One image that holds your list of names and any recovery keys you were given, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.","Satu gambar yang memuat daftar nama Anda dan kunci pemulihan yang diberikan kepada Anda, terkunci dengan kalimat Anda. Cetak, simpan berkasnya, atau kirim ke email Anda sendiri: tanpa kalimat Anda, gambar itu tidak berguna bagi siapa pun. Pindai dengan kamera ponsel untuk membukanya."
+landing,picsT,Optional: three pictures.,Opsional: tiga gambar.
+landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and never stored.","Ketuk siapa, apa, dan di mana, dengan urutan Anda sendiri, sebagai tambahan di samping kalimat. Mudah diingat, sama di semua bahasa, dan tidak pernah disimpan."
+landing,famT,Sound familiar?,Terdengar akrab?
+landing,famS,The situations 1keygen is for.,Situasi yang menjadi tujuan 1keygen.
+landing,f1T,“I forgot it again.”,“Saya lupa lagi.”
+landing,f1,"No reset emails. Type your sentence and the site’s name, and the same password comes back.","Tanpa email reset. Ketik kalimat Anda dan nama situsnya, dan kata sandi yang sama kembali."
+landing,f2T,“I use one password everywhere.”,“Saya pakai satu kata sandi di mana-mana.”
+landing,f2,"Every site gets its own strong password, and you still remember only one thing.","Setiap situs mendapat kata sandi kuatnya sendiri, dan Anda tetap hanya mengingat satu hal."
+landing,f3T,“My phone died.”,“Ponsel saya mati.”
+landing,f3,"Recovery codes and other keys you were given are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.","Kode pemulihan dan kunci lain yang diberikan kepada Anda tersimpan, terkunci, dalam satu gambar yang bisa dicetak. Pindai dengan ponsel mana pun, ketik kalimat Anda, dan semuanya kembali."
+landing,f4T,“The site makes me change it.”,“Situsnya memaksa saya menggantinya.”
+landing,f4,Press Regenerate and you have a new one. Your list remembers which one is current.,Tekan Buat ulang dan Anda mendapat yang baru. Daftar Anda mengingat mana yang berlaku sekarang.
+landing,f5T,“I already have a password manager.”,“Saya sudah punya pengelola kata sandi.”
+landing,f5,"Good. Use 1keygen for the keys it cannot keep: your phone’s PIN, your computer’s login, your disk’s recovery key and the manager’s own master password.","Bagus. Gunakan 1keygen untuk kunci yang tidak bisa disimpannya: PIN ponsel Anda, login komputer Anda, kunci pemulihan disk Anda, dan kata sandi utama pengelola itu sendiri."
+landing,f6T,"“Work, family and me.”","“Kerja, keluarga, dan saya.”"
+landing,f6,Keep separate lists. Each one has its own sentence and its own keys.,Buat daftar terpisah. Masing-masing punya kalimat dan kuncinya sendiri.
+landing,knowT,Know this before you start,Ketahui ini sebelum mulai
+landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.","Jika Anda lupa kalimat Anda, semua kunci yang dibuat darinya hilang. Tidak ada yang bisa memulihkannya, termasuk kami."
+landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","Siapa pun yang mengetahui kalimat Anda dapat membuat semua kunci Anda. Jangan pernah mengetiknya di obrolan, email, atau catatan."
+landing,k3,Use a different sentence for disks than for passwords.,Gunakan kalimat yang berbeda untuk disk dan untuk kata sandi.
+landing,chkT,Check it yourself,Periksa sendiri
+landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","Alat ini adalah satu berkas yang bisa dibaca. Alat ini bekerja tanpa internet sama sekali, dan Anda bisa memeriksa bahwa salinan yang Anda terima adalah yang kami terbitkan."
+landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 berkas alat (1keygen.html)
+landing,c1,Download the tool file (1keygen.html).,Unduh berkas alat (1keygen.html).
+landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,Hitung SHA-256 berkas yang diunduh dan bandingkan dengan sidik jari di atas.
+landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.","Di bagian Alat dalam alat ini, pilih “Periksa salinan ini”: alat membuat 12 kunci uji publik dan membandingkannya."
+landing,later,The offline version and the written method will be published on GitHub with the public release.,Versi offline dan metode tertulis akan diterbitkan di GitHub bersama rilis publik.
+landing,by,A public tool from,Alat publik dari
+landing,method,"Method 1.0. The same inputs always give the same key, on any device.","Metode 1.0. Masukan yang sama selalu menghasilkan kunci yang sama, di perangkat mana pun."
+landing,vid1T,"Why 1keygen, in 30 seconds","Mengapa 1keygen, dalam 30 detik"
+landing,vid2T,"Watch it used, step by step · 90 seconds","Lihat cara pakainya, langkah demi langkah · 90 detik"
+landing,vidPlay,Play the video,Putar video
+landing,vidOpen,Watch on YouTube,Tonton di YouTube
+landing,priv,No cookies and no tracking script in the tool.,Tanpa cookie dan tanpa skrip pelacak di alat ini.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Terjemahan ini dibuat oleh AI dan mungkin perlu perbaikan di beberapa bagian. Anda dapat beralih ke bahasa Inggris dari menu bahasa.

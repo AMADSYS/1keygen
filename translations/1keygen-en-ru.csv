@@ -1,0 +1,395 @@
+﻿where,key,English,ru
+tool,tag,Strong keys from one sentence only you know. Works offline. Sends nothing.,"Надёжные ключи из одной фразы, которую знаете только вы. Работает без интернета. Ничего не отправляет."
+tool,show,Show what I type,"Показать, что я ввожу"
+tool,again,Type it again (when you create a new key),Введите ещё раз (при создании нового ключа)
+tool,s1n,"Write it in your own language. Only letters and numbers count: capitals, spaces and punctuation make no difference.","Напишите её на своём языке. Учитываются только буквы и цифры: регистр, пробелы и знаки препинания ни на что не влияют."
+tool,s1b,"First time: generate one key here and on a second device, and check that they match. Keyboards can differ.","В первый раз создайте один ключ здесь и на втором устройстве и убедитесь, что они совпадают. Клавиатуры могут отличаться."
+tool,s2,What do you need?,Что вам нужно?
+tool,c_password,Password,Пароль
+tool,c_password_d,"Email, websites and apps","Почта, сайты и приложения"
+tool,c_pin,PIN,ПИН-код
+tool,c_pin_d,"Bank, card or phone code","Код банка, карты или телефона"
+tool,c_pattern,Pattern,Графический ключ
+tool,c_pattern_d,Swipe lock for a phone,Блокировка телефона жестом
+tool,c_vault,Vault,Хранилище
+tool,c_vault_d,Password manager master key,Мастер-ключ менеджера паролей
+tool,c_disk,Disk,Диск
+tool,c_disk_d,BitLocker recovery key,Ключ восстановления BitLocker
+tool,c_dev,Developer,Разработчик
+tool,c_dev_d,Hex or Base64 secret,Секрет в Hex или Base64
+tool,n_password,Website or app name,Название сайта или приложения
+tool,n_vault,Password manager name,Название менеджера паролей
+tool,n_pin,What the PIN is for,Для чего этот ПИН-код
+tool,n_pattern,Which phone,Какой телефон
+tool,n_dev,System or service name,Название системы или сервиса
+tool,p_password,e.g. gmail,напр. gmail
+tool,p_vault,e.g. keepass,напр. keepass
+tool,p_pin,e.g. bank card,напр. банковская карта
+tool,p_pattern,e.g. my phone,напр. мой телефон
+tool,p_dev,e.g. api server,напр. api-сервер
+tool,len,Number of characters (8 to 256),Число символов (от 8 до 256)
+tool,sym,Add symbols (for sites that demand them),"Добавить символы (для сайтов, которые их требуют)"
+tool,digitsL,Number of digits,Число цифр
+tool,dotsL,Number of dots,Число точек
+tool,fmt,Format,Формат
+tool,bytes,Key size in bytes (16 to 256),Размер ключа в байтах (от 16 до 256)
+tool,diskWarn,"Use a different sentence for disks than for passwords. If an app ever leaks a password, an attacker can use it to guess that sentence offline.","Для дисков используйте другую фразу, не ту, что для паролей. Если приложение когда-нибудь допустит утечку пароля, злоумышленник сможет с его помощью подбирать эту фразу офлайн."
+tool,devType,Drive type,Тип диска
+tool,internal,Internal,Внутренний
+tool,external,External,Внешний
+tool,machine,Computer name,Имя компьютера
+tool,letter,Drive letter,Буква диска
+tool,label,Drive label,Метка диска
+tool,hintInt,"Use the letter the drive has now. If Windows changes the letter later, keep typing the original one here.","Используйте букву, которая у диска сейчас. Если Windows позже изменит её, продолжайте вводить здесь исходную."
+tool,hintExt,"Drive label is the name shown for the drive in File Explorer. Type it the same way every time, even if you rename the drive later.","Метка диска — это имя, которое показывает для диска Проводник. Вводите её каждый раз одинаково, даже если позже переименуете диск."
+tool,go,Generate,Создать
+tool,r_password,Your password,Ваш пароль
+tool,r_vault,Your vault key,Ваш ключ хранилища
+tool,r_pin,Your PIN,Ваш ПИН-код
+tool,r_pattern,Your pattern,Ваш графический ключ
+tool,r_dev,Your key,Ваш ключ
+tool,r_disk,Your BitLocker recovery key,Ваш ключ восстановления BitLocker
+tool,patNote,"Start at the dot with the dark ring and follow the numbers. Dots are numbered 1 to 9, left to right, top to bottom.","Начните с точки с тёмным кольцом и идите по номерам. Точки пронумерованы от 1 до 9, слева направо и сверху вниз."
+tool,ariaPat,Phone pattern,Графический ключ телефона
+tool,replay,Show the pattern again,Показать графический ключ ещё раз
+tool,copy,Copy,Копировать
+tool,copied,Copied,Скопировано
+tool,copyNA,Copy not available here,Здесь копирование недоступно
+tool,copyBlocked,Copy blocked by browser,Браузер запретил копирование
+tool,cmdTitle,Commands to run in PowerShell (as Administrator),Команды для PowerShell (от имени администратора)
+tool,cLetter,Drive letter in Windows now,Буква диска в Windows сейчас
+tool,cState,Drive is now,Сейчас диск
+tool,notEnc,Not encrypted,Не зашифрован
+tool,enc,Already encrypted,Уже зашифрован
+tool,cSpace,Encrypt,Шифровать
+tool,whole,Whole drive (slower),Весь диск (медленнее)
+tool,used,Used space only (faster),Только занятое место (быстрее)
+tool,cOs,This is the drive Windows runs from,С этого диска запускается Windows
+tool,cWarn,"The drive must be unlocked before you run these commands: you can open it in File Explorer, or it is the Windows drive you are signed in to. A locked drive rejects them. Step 0 checks this. If the drive is locked and you have no key or password for it, nothing can open it.","Перед выполнением этих команд диск должен быть разблокирован: вы можете открыть его в Проводнике, или это диск Windows, в которой вы вошли в систему. Заблокированный диск их отклонит. Шаг 0 это проверяет. Если диск заблокирован, а ключа или пароля от него у вас нет, открыть его невозможно."
+tool,cCopy,Copy commands,Копировать команды
+tool,cNote,"The commands contain no secret. PowerShell asks for the key when they run, so it stays out of the command history. Before your first drive, generate the same key on a second device and compare by eye.","В командах нет секрета. PowerShell запрашивает ключ при выполнении, поэтому он не остаётся в истории команд. Перед первым диском создайте тот же ключ на втором устройстве и сравните глазами."
+tool,cNoLetter,Enter the drive letter to see the commands.,"Введите букву диска, чтобы увидеть команды."
+tool,foot3,A public tool from,Общедоступный инструмент от
+tool,m_noSentence,Enter your secret sentence in step 1.,Введите секретную фразу на шаге 1.
+tool,m_differ,The two sentence entries differ.,Две введённые фразы различаются.
+tool,m_machine,Enter the computer name (run: hostname).,Введите имя компьютера (выполните: hostname).
+tool,m_letter,Enter the drive letter (one letter).,Введите букву диска (одна буква).
+tool,m_label,Enter the drive label.,Введите метку диска.
+tool,m_ver,The key number must be 1 or higher.,Номер ключа должен быть 1 или больше.
+tool,m_name,"Enter a name, so each key is different.","Введите название, чтобы каждый ключ был своим."
+tool,m_range,Enter a number from {0} to {1}.,Введите число от {0} до {1}.
+tool,m_weak,"Your sentence is short: {0} words, {1} letters. Make it at least 5 words or 20 letters. Press Next again to use it as it is.","Фраза короткая: слов — {0}, букв — {1}. Сделайте её не короче 5 слов или 20 букв. Нажмите «Далее» ещё раз, чтобы использовать как есть."
+tool,m_error,Error: {0},Ошибка: {0}
+tool,i_res,Result: {0} characters. ,Результат: символов — {0}. 
+tool,i_resHy,Result: {0} characters with hyphens. ,Результат: символов с дефисами — {0}. 
+tool,i_bits,Strength about {0} bits.,Стойкость около {0} бит.
+tool,i_max,Strength about {0} bits (the most this method gives).,Стойкость около {0} бит (предел этого метода).
+tool,i_pat, Patterns are the weakest lock. Prefer a 6-digit PIN if the phone allows it.," Графический ключ — самая слабая блокировка. Если телефон позволяет, лучше ПИН-код из 6 цифр."
+tool,i_pin," Fine where wrong guesses are limited, such as a card or phone."," Подходит там, где число неверных попыток ограничено, например для карты или телефона."
+tool,i_short, Short: use 16 or more where the system allows.," Коротко: используйте 16 или больше, если система позволяет."
+tool,i_disk,"48 digits, the format Windows expects for a BitLocker recovery key.","48 цифр — формат, который Windows ожидает для ключа восстановления BitLocker."
+tool,h1,One sentence. Every key.,Одна фраза. Все ключи.
+tool,sub,"Remember one sentence. Get any password or PIN back, on any device, whenever you need it.","Запомните одну фразу. Получайте любой пароль или ПИН-код снова, на любом устройстве, когда понадобится."
+tool,back,Back,Назад
+tool,next,Next,Далее
+tool,sentenceL,Your secret sentence,Ваша секретная фраза
+tool,confirmLink,Type it again to be sure,Введите ещё раз для уверенности
+tool,offline,Works offline. Sends nothing.,Работает без интернета. Ничего не отправляет.
+tool,ask2,What do you need a key for?,Для чего вам нужен ключ?
+tool,q3_password,What is this password for?,Для чего этот пароль?
+tool,q3_pin,What is this PIN for?,Для чего этот ПИН-код?
+tool,q3_pattern,Which phone is this pattern for?,Для какого телефона этот графический ключ?
+tool,q3_vault,Which password manager is it for?,Для какого менеджера паролей?
+tool,q3_dev,Which system is this key for?,Для какой системы этот ключ?
+tool,q3_disk,Which drive do you want to protect?,Какой диск вы хотите защитить?
+tool,mk_password,Generate my key,Создать мой ключ
+tool,mk_pin,Generate my key,Создать мой ключ
+tool,mk_pattern,Generate my key,Создать мой ключ
+tool,mk_vault,Generate my key,Создать мой ключ
+tool,mk_dev,Generate my key,Создать мой ключ
+tool,mk_disk,Generate my key,Создать мой ключ
+tool,more,More options,Дополнительные параметры
+tool,verTag,Older key,Прежний ключ
+tool,another,Make another key,Создать ещё один ключ
+tool,expired,"For your safety, the key and the sentence were cleared after 10 minutes.",Ради вашей безопасности ключ и фраза были стёрты через 10 минут.
+tool,themeAria,Switch between light and dark,Переключить светлую и тёмную тему
+tool,showAria,Show or hide what I type,Показать или скрыть ввод
+tool,loading,Making your key,Создаём ваш ключ
+tool,nameHint,"Use the name written on the thing itself: the site’s address, the app’s name, the phone’s model.","Используйте название, написанное на самой вещи: адрес сайта, имя приложения, модель телефона."
+tool,copyShort,Copy,Копировать
+tool,p_machine,e.g. vivobook,напр. vivobook
+tool,p_label,e.g. backup1,напр. backup1
+tool,cSpaceNote,"Used space only suits a new or empty drive. If the drive held private files before, choose Whole drive, so files you deleted earlier are protected too.","Только занятое место подходит для нового или пустого диска. Если на диске раньше были личные файлы, выберите «Весь диск», чтобы защитить и удалённые ранее файлы."
+tool,howT,How to make a sentence you will not forget,"Как придумать фразу, которую вы не забудете"
+tool,how1,Think of a small private memory that nobody else knows.,"Вспомните небольшое личное воспоминание, о котором больше никто не знает."
+tool,how2,"Write it as one sentence of five words or more (or at least 20 letters), with details: a colour, a place, a number.","Запишите его одной фразой из пяти и более слов (или не менее 20 букв), с деталями: цвет, место, число."
+tool,how3,"Do not use a saying, a verse, a song line, or anything you have posted online.","Не берите пословицу, стих из писания, строчку из песни или что-либо, что вы публиковали в интернете."
+tool,exL,Example only. Make your own:,Это только пример. Придумайте свою:
+tool,ex,my red bike fell near grandma's gate in summer,мой красный велосипед упал летом возле бабушкиной калитки
+tool,m_example,"That is the example sentence, and everyone can see it. Make your own.","Это фраза-пример, её видят все. Придумайте свою."
+tool,toolsT,Tools,Инструменты
+tool,opening,Opening your list,Открываем ваш список
+tool,hintsT,{0} lists in your QR code,Списков в вашем QR-коде: {0}
+tool,hintsT1,1 list in your QR code,В вашем QR-коде 1 список
+tool,listStarted,List started {0},Список начат {0}
+tool,m_nomatch,This sentence does not open any list in your QR code. Check your typing first: one different word makes a different sentence.,Эта фраза не открывает ни один список в вашем QR-коде. Сначала проверьте ввод: одно другое слово — и это уже другая фраза.
+tool,startNew,Start a new list with this sentence,Начать новый список с этой фразой
+tool,startNote,"Starting a new list removes nothing. Older lists stay in your QR code, still locked, and open again with their own sentence.","Новый список ничего не удаляет. Прежние списки остаются в вашем QR-коде, по-прежнему запертые, и открываются своей фразой."
+tool,m_twice,"Type the new sentence again in the second box, then press the button once more.",Введите новую фразу ещё раз во втором поле и снова нажмите кнопку.
+tool,m_again,Enter your sentence and press Next.,Введите фразу и нажмите «Далее».
+tool,myKeys,My keys ({0}),Мои ключи ({0})
+tool,newKey,New key,Новый ключ
+tool,madeOn,made {0},создан {0}
+tool,stillOld,still on the old sentence,всё ещё на старой фразе
+tool,changedOn,changed {0},изменён {0}
+tool,toChange,To change,Нужно сменить
+tool,changed,Changed,Сменён
+tool,keysNote,Keys in the first group are made again from your sentence each time and are never stored. Your list keeps only their names and settings.,Ключи первой группы каждый раз создаются заново из вашей фразы и никогда не хранятся. В списке только их названия и настройки.
+tool,pendB,"{0} of {1} keys still to change. Change each one at its account, then mark it here.",Осталось сменить ключей: {0} из {1}. Смените каждый в его учётной записи и отметьте здесь.
+tool,pendNote,Keep your old sentence in mind until every key is changed. Your old list is still in your QR code and opens with the old sentence.,"Помните старую фразу, пока не смените все ключи. Старый список остаётся в вашем QR-коде и открывается старой фразой."
+tool,activeTag,Current key,Текущий ключ
+tool,histT,History,История
+tool,active,Current,Текущий
+tool,del,Delete,Удалить
+tool,histNote,Tap a date to show that key again. The current key cannot be deleted.,"Нажмите на дату, чтобы снова показать тот ключ. Текущий ключ удалить нельзя."
+tool,sw1,Sign in with your old key,Войдите со старым ключом
+tool,sw2,Set your new key there,Установите там новый ключ
+tool,sw3,Tell your list it is done,"Отметьте в списке, что готово"
+tool,swOldL,Your old sentence,Ваша старая фраза
+tool,swShow,Show my old key,Показать мой старый ключ
+tool,swOldNote,Made from your old sentence.,Создан из вашей старой фразы.
+tool,swNote,The tool cannot see your account. The mark is removed only when you confirm.,Инструмент не видит вашу учётную запись. Отметка снимается только после вашего подтверждения.
+tool,swDone,I changed it,Я сменил его
+tool,m_oldNo,That sentence does not open an older list in your QR code.,Эта фраза не открывает прежний список в вашем QR-коде.
+tool,m_marked,Marked as changed.,Отмечен как сменённый.
+tool,swDisk,"For a drive, add the new key while the drive is unlocked, then remove the old one. Choose Already encrypted below to get both commands.","Для диска добавьте новый ключ, пока диск разблокирован, затем удалите старый. Выберите ниже «Уже зашифрован», чтобы получить обе команды."
+tool,tCheckT,Check this copy,Проверить эту копию
+tool,tCheckD,Runs the method's 12 published test values inside this copy.,Выполняет в этой копии 12 опубликованных тестовых значений метода.
+tool,tCheckB,Run the check,Запустить проверку
+tool,m_checking,Checking {0} of 12,Проверка: {0} из 12
+tool,m_checkOk,12 of 12 test values passed.,Пройдено 12 из 12 тестовых значений.
+tool,m_checkBad,Only {0} of 12 test values passed. Do not use this copy.,Пройдено только {0} из 12 тестовых значений. Не используйте эту копию.
+tool,saveT,Export my list,Экспортировать мой список
+tool,tNewT,New sentence,Новая фраза
+tool,tNewD,"Change your sentence, or start again if you forgot it. Nothing is removed: older lists stay in your QR code, still locked.","Смените фразу или начните заново, если забыли её. Ничего не удаляется: прежние списки остаются в вашем QR-коде, по-прежнему запертые."
+tool,tNewB,Use a new sentence,Использовать новую фразу
+tool,tFoot,None of these send anything. Your sentence and your keys never leave this device.,Ничто из этого ничего не отправляет. Ваша фраза и ваши ключи никогда не покидают это устройство.
+tool,saveD,"One QR code holds your locked list. Next time, scan it and type your sentence.",Один QR-код содержит ваш запертый список. В следующий раз отсканируйте его и введите фразу.
+tool,hintL,List label or hint,Название списка или подсказка
+tool,hintWarn,Anyone who has the QR code can read this label. Do not use words from your sentence.,"Любой, у кого есть QR-код, может прочитать это название. Не используйте слова из своей фразы."
+tool,m_saveNone,There is no list to export yet. Make a key first.,Пока нет списка для экспорта. Сначала создайте ключ.
+tool,m_five,"Your sentence is too short to protect an exported list. Make it at least 5 words or 20 letters, then export.","Фраза слишком короткая, чтобы защитить экспортированный список. Сделайте её не короче 5 слов или 20 букв, затем экспортируйте."
+tool,m_hintWord,The label repeats a word from your sentence. Choose different words.,В названии повторяется слово из вашей фразы. Выберите другие слова.
+tool,m_loaded,Locked lists found: {0}. Type a list’s sentence to open it.,"Найдено запертых списков: {0}. Введите фразу списка, чтобы открыть его."
+tool,m_loadNone,No new list was found in it.,Новых списков в нём не найдено.
+tool,m_loadBad,That is not a 1keygen code or keys file.,Это не код 1keygen и не файл ключей.
+tool,nsD,"Use this if someone may know your sentence, or you want a better one. Nothing is removed.","Используйте это, если кто-то мог узнать вашу фразу или вы хотите фразу получше. Ничего не удаляется."
+tool,ns0L,Your current sentence,Ваша текущая фраза
+tool,ns1L,Your new sentence,Ваша новая фраза
+tool,ns2L,Your new sentence again,Новая фраза ещё раз
+tool,nsNextT,What happens next,Что будет дальше
+tool,nsN1,"Your key names are copied into a new list, locked with the new sentence.","Названия ваших ключей копируются в новый список, запертый новой фразой."
+tool,nsN2,Each key is marked until you change it at its account.,"Каждый ключ остаётся отмеченным, пока вы не смените его в учётной записи."
+tool,nsN3,Your old list stays in your QR code. It opens with your old sentence.,Старый список остаётся в вашем QR-коде. Он открывается старой фразой.
+tool,nsForgotT,Forgot your current sentence?,Забыли текущую фразу?
+tool,nsForgotD,"Close this, type a new sentence on the first screen and choose Start a new list. Your old list stays, still locked, in case you remember.","Закройте это окно, введите новую фразу на первом экране и выберите «Начать новый список». Старый список останется запертым на случай, если вы вспомните."
+tool,nsDo,Make my new list,Создать мой новый список
+tool,m_nsNoList,Open your list first: type your current sentence on the first screen and make at least one key.,Сначала откройте список: введите текущую фразу на первом экране и создайте хотя бы один ключ.
+tool,m_nsCur,That is not the sentence you opened this list with.,"Это не та фраза, которой вы открыли этот список."
+tool,m_nsSame,The new sentence is the same as the current one.,Новая фраза совпадает с текущей.
+tool,m_nsFive,Make the new sentence at least 5 words or 20 letters.,Сделайте новую фразу не короче 5 слов или 20 букв.
+tool,m_nsDone,Your new list is ready. Change each marked key at its account.,Новый список готов. Смените каждый отмеченный ключ в его учётной записи.
+tool,m_nsExists,That sentence already opens a list in your QR code.,Эта фраза уже открывает список в вашем QR-коде.
+tool,c_stored,A key I was given,"Ключ, который мне выдали"
+tool,c_stored_d,"Recovery codes, a bank PIN, a Wi-Fi password","Коды восстановления, ПИН-код банка, пароль Wi-Fi"
+tool,q3_stored,Add a recovery key or a key you were given,"Добавьте ключ восстановления или ключ, который вам выдали"
+tool,mk_stored,Add to my list,Добавить в мой список
+tool,r_stored,Your stored key,Ваш сохранённый ключ
+tool,stTitleL,Title,Название
+tool,stTitleP,e.g. home wifi,напр. домашний wifi
+tool,stKeyL,The key,Ключ
+tool,stKeyN,Typed or pasted by you. The tool does not make or change it.,Введён или вставлен вами. Инструмент не создаёт и не меняет его.
+tool,stWarn,"This key is stored, not made. It is kept inside your list, locked with your sentence. It exists only in the QR code you export: if you lose that, this key is gone. Export your list after adding it.","Этот ключ хранится, а не создаётся. Он лежит в вашем списке, запертый вашей фразой. Он существует только в QR-коде, который вы экспортируете: потеряете его — потеряете и этот ключ. После добавления экспортируйте список."
+tool,m_stTitle,Give the key a title.,Дайте ключу название.
+tool,m_stKey,Type or paste the key.,Введите или вставьте ключ.
+tool,m_stVer,"The key number must be a whole number, 1 or more.","Номер ключа должен быть целым числом, 1 или больше."
+tool,i_stored,Stored in your list exactly as you typed it. It does not depend on your sentence.,"Хранится в вашем списке в точности так, как вы ввели. От фразы не зависит."
+tool,addedOn,added {0},добавлен {0}
+tool,grpMade,"Keys we regenerate, never stored","Ключи, которые мы создаём заново и никогда не храним"
+tool,grpStored,Recovery keys and keys you were given,Ключи восстановления и выданные вам ключи
+tool,unsavedStored,"Keys you added are not exported yet. Export your list, or they are lost when you close this page.","Добавленные ключи ещё не экспортированы. Экспортируйте список, иначе они пропадут при закрытии страницы."
+tool,symNote,Tap a symbol to add or remove it.,"Нажмите на символ, чтобы добавить или убрать его."
+tool,m_symNone,"Choose at least one symbol, or turn symbols off.",Выберите хотя бы один символ или отключите символы.
+tool,grpNote,Shown in groups of four for easy reading. The gaps are not part of the key.,Для удобства показан группами по четыре. Пробелы не входят в ключ.
+tool,replB,Regenerate,Создать заново
+tool,replQ,"Make a new key? Use this when the key leaked, expired or must be changed. You will then change it at the account.","Создать новый ключ? Используйте, если ключ утёк, истёк или его нужно сменить. Затем вы смените его в учётной записи."
+tool,replDo,Make a new key,Создать новый ключ
+tool,cancel,Cancel,Отмена
+tool,archT,Archived keys ({0}),Архивные ключи ({0})
+tool,archDel,Delete all archived,Удалить все архивные
+tool,archDelSure,Press again to delete all archived keys,"Нажмите ещё раз, чтобы удалить все архивные ключи"
+tool,selGo,Select,Выбрать
+tool,selCount,{0} of {1} chosen,Выбрано {0} из {1}
+tool,selAll,Choose all,Выбрать все
+tool,selNote,Deleting removes a name and its history from your list.,Удаление убирает название и его историю из вашего списка.
+tool,selDo,Delete,Удалить
+tool,selSure,Sure? Delete {0},Точно? Удалить: {0}
+tool,m_selDone,Deleted from your list: {0}.,Удалено из вашего списка: {0}.
+tool,m_hintNeed,Give this list a label or a hint before you export.,Перед экспортом дайте этому списку название или подсказку.
+tool,modIf,Modify key settings if refused,"Изменить настройки ключа, если его отклонили"
+tool,saveLong,Export my list,Экспортировать мой список
+tool,myKeysB,My keys,Мои ключи
+tool,stUnsaved,Not exported yet,Ещё не экспортирован
+tool,stSaved,Exported. Keep it somewhere safe.,Экспортирован. Храните его в надёжном месте.
+tool,stCopy,Your exported list is up to date.,Ваш экспортированный список актуален.
+tool,haveCopy,Open my QR code,Открыть мой QR-код
+tool,saveKey,Add to keys list,Добавить в список ключей
+tool,m_kept,Added to your list: {0}.,Добавлено в ваш список: {0}.
+tool,stChanged,Changes not exported yet,Изменения ещё не экспортированы
+tool,langA,Language,Язык
+tool,pmodeL,Pattern style,Вид графического ключа
+tool,pEasy,Easy,Простой
+tool,pComplex,Complex,Сложный
+tool,pmodeN,"Easy: neighbouring dots only, and lines never cross. Complex: any move the phone allows.","Простой: только соседние точки, линии не пересекаются. Сложный: любые ходы, которые допускает телефон."
+tool,fileSaved,exported {0},экспортирован {0}
+tool,m_savedSame,Exported to {0}.,Экспортировано в {0}.
+tool,m_savedDl,"Exported as {0} in your downloads. If an older file with this name is there, keep this new one.","Экспортировано как {0} в ваши загрузки. Если там есть более старый файл с таким именем, оставьте этот новый."
+tool,selShow,Show,Показать
+tool,m_showSkip,{0} of the chosen keys are still to be changed. Open them one at a time.,Из выбранных ключей ещё нужно сменить: {0}. Открывайте их по одному.
+tool,rowSet,Settings,Настройки
+tool,rowNew,Regenerate,Создать заново
+tool,rowDel,Delete,Удалить
+tool,rowDelSure,Delete it?,Удалить?
+tool,rowMore,History and details,История и подробности
+tool,rowShow,Show or hide this key,Показать или скрыть этот ключ
+tool,rowMaking,Making your key…,Создаём ваш ключ…
+tool,m_newV,A new key was made for {0}. Now change it at the account. The old key is in its history.,Для {0} создан новый ключ. Теперь смените его в учётной записи. Старый ключ остался в истории.
+tool,pasteLink,I have it as text,У меня он в виде текста
+tool,pasteL,Paste your text code or link,Вставьте текстовый код или ссылку
+tool,pasteDo,Open,Открыть
+tool,m_codeLine,Line {0} of the text code has a mistake. Check that line and try again.,В строке {0} текстового кода ошибка. Проверьте эту строку и попробуйте снова.
+tool,m_codeCut,This code is incomplete or was changed. Scan it or copy it again.,Этот код неполный или был изменён. Отсканируйте или скопируйте его заново.
+tool,m_oldBrowser,This browser is too old to open this list. Use a current browser.,"Этот браузер слишком старый, чтобы открыть этот список. Используйте современный браузер."
+tool,svNext,Generate my QR code,Создать мой QR-код
+tool,svPrint,Print,Печать
+tool,svText,Copy as text,Копировать как текст
+tool,svFile,Export as a keys file (for the offline tool),Экспортировать как файл ключей (для офлайн-инструмента)
+tool,svInfo,"This QR code holds your locked lists ({0}). Point a phone camera at it, or choose the exported file under “Open my QR code”.",Этот QR-код содержит ваши запертые списки ({0}). Наведите на него камеру телефона или выберите экспортированный файл в «Открыть мой QR-код».
+tool,svBig,The QR code exceeds the supported limit.,QR-код превышает поддерживаемый предел.
+tool,m_svImg,Exported as {0} in your downloads.,Экспортировано как {0} в ваши загрузки.
+tool,m_svText,"Text code copied. Paste it somewhere you keep, such as a note or an email to yourself.","Текстовый код скопирован. Вставьте его туда, где вы его сохраните, например в заметку или письмо самому себе."
+tool,m_svNoCopy,This browser did not allow copying. Use Export as file instead.,Этот браузер не разрешил копирование. Используйте «Экспортировать как файл».
+tool,svPaper,a printed page,напечатанная страница
+tool,svTextName,a text code,текстовый код
+tool,svAlt,Your code as a QR code,Ваш код в виде QR-кода
+tool,pgTitle,My 1keygen code,Мой код 1keygen
+tool,pg1,"Point a phone camera at this QR code, or open this file at 1keygen.com.",Наведите камеру телефона на этот QR-код или откройте этот файл на 1keygen.com.
+tool,pg2,Then type your sentence. Without your sentence this page is useless to anyone.,Затем введите свою фразу. Без вашей фразы эта страница бесполезна для кого угодно.
+tool,pgDate,Exported {0},Экспортировано {0}
+tool,pgLists,Lists: {0},Списки: {0}
+tool,pgFoot,A public tool from AMADSYS,Общедоступный инструмент от AMADSYS
+tool,svExport,Export as file,Экспортировать как файл
+tool,svMore,Other ways to keep it,Другие способы сохранить
+tool,svWhy,Why?,Почему?
+tool,svTip,"One QR code holds about 2,100 characters of locked data, and recovery keys take most of it. This list is larger. Export it as a file instead: a file has no size limit and opens the same way, under “Open my QR code”.","Один QR-код вмещает около 2100 символов запертых данных, и большую часть занимают ключи восстановления. Этот список больше. Экспортируйте его как файл: у файла нет ограничения по размеру, и открывается он так же, в «Открыть мой QR-код»."
+tool,svOnly,This QR code holds this list only ({0}). Your lists together exceed one QR code: open each list and export its own.,Этот QR-код содержит только этот список ({0}). Все ваши списки вместе не помещаются в один QR-код: откройте каждый список и экспортируйте его отдельно.
+tool,savedOn,exported {0},экспортирован {0}
+tool,regen,Regenerate,Создать заново
+tool,picsAdd,Three pictures · optional,Три картинки · по желанию
+tool,picsChange,Change,Изменить
+tool,picsOff,Remove,Убрать
+tool,picsEye,Show or hide my pictures,Показать или скрыть мои картинки
+tool,pics_who,Who,Кто
+tool,pics_what,What,Что
+tool,pics_where,Where,Где
+tool,picsQ_who,Who?,Кто?
+tool,picsQ_what,What?,Что?
+tool,picsQ_where,Where?,Где?
+tool,picsSubNew,"An optional extra beside your sentence. Tap the same three pictures, in the same order, every time. They are never stored.",Необязательное дополнение к вашей фразе. Каждый раз нажимайте одни и те же три картинки в одном и том же порядке. Они никогда не хранятся.
+tool,picsSubOpen,This list uses three pictures after your sentence. Tap them in order.,Этот список использует три картинки после вашей фразы. Нажмите их по порядку.
+tool,picsMove,"The pictures change places every time, so look for the picture, not where it sits.","Картинки каждый раз меняются местами, поэтому ищите картинку, а не место."
+tool,picsWarn,"Make a little story of them, such as “the falcon flies a kite on the mountain”. If you forget them, the keys made with them cannot be made again. Nobody can recover them, including us.","Сложите из них маленькую историю, например «сокол запускает воздушного змея на горе». Если вы их забудете, ключи, созданные с ними, нельзя будет создать снова. Никто не сможет их восстановить, включая нас."
+tool,m_picsSet,"Three pictures chosen. Press the eye to see them, then Next.","Три картинки выбраны. Нажмите на глаз, чтобы увидеть их, затем «Далее»."
+tool,m_nomatchPics,"This sentence with these pictures does not open any list here. Check the sentence and the pictures, or start a new list.",Эта фраза с этими картинками не открывает здесь ни один список. Проверьте фразу и картинки или начните новый список.
+tool,hintPics,three pictures,три картинки
+tool,picsEnter,Tap my three pictures,Нажать мои три картинки
+tool,hintPh,"e.g. Work, Family","напр. Работа, Семья"
+tool,svNote,Locked with your sentence. A forgotten sentence cannot be recovered by anyone.,Заперто вашей фразой. Забытую фразу не сможет восстановить никто.
+tool,rowUndo,Undo,Отменить
+tool,m_undone,Back to the previous key for {0}.,Возвращён предыдущий ключ для {0}.
+tool,s1w,"If you forget your sentence, nobody can recover it, including us.","Если вы забудете фразу, никто не сможет её восстановить, включая нас."
+tool,helpMark,?,?
+tool,part1,Type sentence,Ввести фразу
+tool,part2,Add keys,Добавить ключи
+tool,part3,Export list,Экспорт списка
+tool,inclN,Keys included: {0},Включено ключей: {0}
+tool,inclLists,Locked lists included: {0},Включено запертых списков: {0}
+tool,inclMade,Made from your sentence: only the name is included,Создаются из вашей фразы: включено только название
+tool,inclKept,"Keys you were given: included, locked","Выданные вам ключи: включены, заперты"
+tool,inclOther,Other locked lists exported with it: {0},"Другие запертые списки, которые экспортируются вместе: {0}"
+tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Этот перевод сделан ИИ и местами может требовать исправлений. Вы можете переключиться на английский в меню языков.
+landing,cand,Release candidate for review. Not the public release yet.,Версия-кандидат для проверки. Это ещё не публичный выпуск.
+landing,navHow,How it works,Как это работает
+landing,navCheck,Check it yourself,Проверьте сами
+landing,themeAria,Switch between light and dark,Переключить светлую и тёмную тему
+landing,langA,Language,Язык
+landing,h1a,One sentence.,Одна фраза.
+landing,h1b,Every key.,Все ключи.
+landing,lead,"Remember one sentence. Open this site on any device, at any time, and get any password, PIN or recovery key back.","Запомните одну фразу. Откройте этот сайт на любом устройстве в любое время и получите снова любой пароль, ПИН-код или ключ восстановления."
+landing,open,Open the tool,Открыть инструмент
+landing,facts,Sends nothing. No account. Nothing to install.,Ничего не отправляет. Без учётной записи. Без установки.
+landing,demoCap,Example,Пример
+landing,demoSen,Your sentence,Ваша фраза
+landing,demoName,PIN for: bank card,ПИН-код для: банковская карта
+landing,demoNote,The same sentence and name always give the same PIN.,Одна и та же фраза и название всегда дают один и тот же ПИН-код.
+landing,howT,How it works,Как это работает
+landing,howS,"Three steps, and no account.",Три шага и никакой учётной записи.
+landing,s1T,Type your sentence,Введите свою фразу
+landing,s1,"A small private memory, in your own language. It never leaves your device.",Небольшое личное воспоминание на вашем языке. Оно никогда не покидает ваше устройство.
+landing,s2T,Add the keys you need,Добавьте нужные ключи
+landing,s2,"A password, a PIN, a phone pattern, a vault key or a disk key. Name each after the thing itself. The same sentence and name always make the same key.","Пароль, ПИН-код, графический ключ телефона, ключ хранилища или ключ диска. Назовите каждый по самой вещи. Одна и та же фраза и название всегда создают один и тот же ключ."
+landing,s3T,Export one QR code,Экспортируйте один QR-код
+landing,s3,"It holds your list of names and any recovery keys you were given, locked with your sentence. Next time, scan it and type your sentence.","В нём ваш список названий и выданные вам ключи восстановления, запертые вашей фразой. В следующий раз отсканируйте его и введите фразу."
+landing,halfT,One half you remember. The other you can leave anywhere.,Одну половину вы помните. Другую можно оставить где угодно.
+landing,halfS,Nothing is kept by this site.,Этот сайт ничего не хранит.
+landing,half1K,Your half,Ваша половина
+landing,half1T,Your sentence,Ваша фраза
+landing,half1,"Only in your head. It is never written down, never stored and never sent. It makes your passwords and PINs again every time, the same on every device.","Только у вас в голове. Она никогда не записывается, не хранится и не отправляется. Она каждый раз заново создаёт ваши пароли и ПИН-коды, одинаковые на любом устройстве."
+landing,half2K,The other half,Вторая половина
+landing,half2T,Your QR code,Ваш QR-код
+landing,half2,"One image that holds your list of names and any recovery keys you were given, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.","Одно изображение, в котором ваш список названий и выданные вам ключи восстановления, запертые вашей фразой. Распечатайте его, сохраните файл или отправьте себе по почте: без вашей фразы оно бесполезно для кого угодно. Чтобы открыть, отсканируйте его камерой телефона."
+landing,picsT,Optional: three pictures.,По желанию: три картинки.
+landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and never stored.","Нажмите «кто», «что» и «где» в своём порядке как дополнение к фразе. Легко запомнить, одинаково на всех языках и никогда не хранится."
+landing,famT,Sound familiar?,Знакомо?
+landing,famS,The situations 1keygen is for.,"Ситуации, для которых создан 1keygen."
+landing,f1T,“I forgot it again.”,«Я опять забыл.»
+landing,f1,"No reset emails. Type your sentence and the site’s name, and the same password comes back.",Никаких писем для сброса. Введите фразу и название сайта — и тот же пароль вернётся.
+landing,f2T,“I use one password everywhere.”,«У меня везде один пароль.»
+landing,f2,"Every site gets its own strong password, and you still remember only one thing.","У каждого сайта свой надёжный пароль, а помнить по-прежнему нужно только одно."
+landing,f3T,“My phone died.”,«Мой телефон сломался.»
+landing,f3,"Recovery codes and other keys you were given are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.","Коды восстановления и другие выданные вам ключи хранятся запертыми в одном изображении, которое можно распечатать. Отсканируйте его любым телефоном, введите фразу — и они снова у вас."
+landing,f4T,“The site makes me change it.”,«Сайт заставляет менять пароль.»
+landing,f4,Press Regenerate and you have a new one. Your list remembers which one is current.,"Нажмите «Создать заново» — и у вас новый. Список помнит, какой из них текущий."
+landing,f5T,“I already have a password manager.”,«У меня уже есть менеджер паролей.»
+landing,f5,"Good. Use 1keygen for the keys it cannot keep: your phone’s PIN, your computer’s login, your disk’s recovery key and the manager’s own master password.","Отлично. Используйте 1keygen для ключей, которые он хранить не может: ПИН-код телефона, вход в компьютер, ключ восстановления диска и мастер-пароль самого менеджера."
+landing,f6T,"“Work, family and me.”","«Работа, семья и я.»"
+landing,f6,Keep separate lists. Each one has its own sentence and its own keys.,Ведите отдельные списки. У каждого своя фраза и свои ключи.
+landing,knowT,Know this before you start,Что нужно знать заранее
+landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.","Если вы забудете фразу, все созданные из неё ключи будут потеряны. Никто не сможет её восстановить, включая нас."
+landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","Тот, кто узнает вашу фразу, сможет создать все ваши ключи. Никогда не вводите её в чат, письмо или заметку."
+landing,k3,Use a different sentence for disks than for passwords.,"Для дисков используйте другую фразу, не ту, что для паролей."
+landing,chkT,Check it yourself,Проверьте сами
+landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","Инструмент — это один читаемый файл. Он работает совсем без интернета, и вы можете убедиться, что полученная копия — та самая, которую мы опубликовали."
+landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 файла инструмента (1keygen.html)
+landing,c1,Download the tool file (1keygen.html).,Скачайте файл инструмента (1keygen.html).
+landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,Вычислите SHA-256 скачанного файла и сравните с отпечатком выше.
+landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",В разделе «Инструменты» внутри инструмента выберите «Проверить эту копию»: он создаст 12 открытых тестовых ключей и сравнит их.
+landing,later,The offline version and the written method will be published on GitHub with the public release.,Офлайн-версия и описание метода будут опубликованы на GitHub вместе с публичным выпуском.
+landing,by,A public tool from,Общедоступный инструмент от
+landing,method,"Method 1.0. The same inputs always give the same key, on any device.",Метод 1.0. Одни и те же входные данные всегда дают один и тот же ключ на любом устройстве.
+landing,vid1T,"Why 1keygen, in 30 seconds","Зачем нужен 1keygen, за 30 секунд"
+landing,vid2T,"Watch it used, step by step · 90 seconds","Посмотрите, как им пользоваться, шаг за шагом · 90 секунд"
+landing,vidPlay,Play the video,Воспроизвести видео
+landing,vidOpen,Watch on YouTube,Смотреть на YouTube
+landing,priv,No cookies and no tracking script in the tool.,В инструменте нет файлов cookie и скриптов отслеживания.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Этот перевод сделан ИИ и местами может требовать исправлений. Вы можете переключиться на английский в меню языков.

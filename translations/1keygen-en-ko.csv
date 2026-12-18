@@ -1,0 +1,395 @@
+﻿where,key,English,ko
+tool,tag,Strong keys from one sentence only you know. Works offline. Sends nothing.,나만 아는 한 문장으로 만드는 강력한 키. 오프라인에서 작동합니다. 아무것도 전송하지 않습니다.
+tool,show,Show what I type,입력 내용 표시
+tool,again,Type it again (when you create a new key),다시 입력(새 키를 만들 때)
+tool,s1n,"Write it in your own language. Only letters and numbers count: capitals, spaces and punctuation make no difference.","자신의 언어로 쓰세요. 글자와 숫자만 계산됩니다. 대소문자, 띄어쓰기, 문장 부호는 영향을 주지 않습니다."
+tool,s1b,"First time: generate one key here and on a second device, and check that they match. Keyboards can differ.",처음에는 여기와 다른 기기에서 각각 키 하나를 생성해 서로 같은지 확인하세요. 키보드에 따라 다를 수 있습니다.
+tool,s2,What do you need?,무엇이 필요하세요?
+tool,c_password,Password,비밀번호
+tool,c_password_d,"Email, websites and apps","이메일, 웹사이트, 앱"
+tool,c_pin,PIN,PIN
+tool,c_pin_d,"Bank, card or phone code","은행, 카드 또는 휴대폰 번호"
+tool,c_pattern,Pattern,패턴
+tool,c_pattern_d,Swipe lock for a phone,휴대폰 밀어서 잠금
+tool,c_vault,Vault,보관함
+tool,c_vault_d,Password manager master key,비밀번호 관리자의 마스터 키
+tool,c_disk,Disk,디스크
+tool,c_disk_d,BitLocker recovery key,BitLocker 복구 키
+tool,c_dev,Developer,개발자
+tool,c_dev_d,Hex or Base64 secret,Hex 또는 Base64 비밀 값
+tool,n_password,Website or app name,웹사이트 또는 앱 이름
+tool,n_vault,Password manager name,비밀번호 관리자 이름
+tool,n_pin,What the PIN is for,PIN의 용도
+tool,n_pattern,Which phone,어느 휴대폰
+tool,n_dev,System or service name,시스템 또는 서비스 이름
+tool,p_password,e.g. gmail,예: gmail
+tool,p_vault,e.g. keepass,예: keepass
+tool,p_pin,e.g. bank card,예: 은행 카드
+tool,p_pattern,e.g. my phone,예: 내 휴대폰
+tool,p_dev,e.g. api server,예: api 서버
+tool,len,Number of characters (8 to 256),글자 수(8~256)
+tool,sym,Add symbols (for sites that demand them),기호 추가(기호를 요구하는 사이트용)
+tool,digitsL,Number of digits,자릿수
+tool,dotsL,Number of dots,점 개수
+tool,fmt,Format,형식
+tool,bytes,Key size in bytes (16 to 256),"키 크기(바이트, 16~256)"
+tool,diskWarn,"Use a different sentence for disks than for passwords. If an app ever leaks a password, an attacker can use it to guess that sentence offline.",디스크에는 비밀번호와 다른 문장을 사용하세요. 앱에서 비밀번호가 유출되면 공격자가 그것으로 그 문장을 오프라인에서 추측할 수 있습니다.
+tool,devType,Drive type,드라이브 종류
+tool,internal,Internal,내장
+tool,external,External,외장
+tool,machine,Computer name,컴퓨터 이름
+tool,letter,Drive letter,드라이브 문자
+tool,label,Drive label,드라이브 레이블
+tool,hintInt,"Use the letter the drive has now. If Windows changes the letter later, keep typing the original one here.",드라이브에 지금 붙어 있는 문자를 사용하세요. 나중에 Windows가 문자를 바꿔도 여기에는 원래 문자를 계속 입력하세요.
+tool,hintExt,"Drive label is the name shown for the drive in File Explorer. Type it the same way every time, even if you rename the drive later.",드라이브 레이블은 파일 탐색기에 표시되는 드라이브 이름입니다. 나중에 드라이브 이름을 바꾸더라도 매번 같은 방식으로 입력하세요.
+tool,go,Generate,생성
+tool,r_password,Your password,내 비밀번호
+tool,r_vault,Your vault key,내 보관함 키
+tool,r_pin,Your PIN,내 PIN
+tool,r_pattern,Your pattern,내 패턴
+tool,r_dev,Your key,내 키
+tool,r_disk,Your BitLocker recovery key,내 BitLocker 복구 키
+tool,patNote,"Start at the dot with the dark ring and follow the numbers. Dots are numbered 1 to 9, left to right, top to bottom.","어두운 고리가 있는 점에서 시작해 번호를 따라가세요. 점에는 왼쪽에서 오른쪽, 위에서 아래로 1부터 9까지 번호가 매겨져 있습니다."
+tool,ariaPat,Phone pattern,휴대폰 패턴
+tool,replay,Show the pattern again,패턴 다시 보기
+tool,copy,Copy,복사
+tool,copied,Copied,복사됨
+tool,copyNA,Copy not available here,여기서는 복사할 수 없습니다
+tool,copyBlocked,Copy blocked by browser,브라우저가 복사를 차단했습니다
+tool,cmdTitle,Commands to run in PowerShell (as Administrator),PowerShell에서 실행할 명령(관리자 권한)
+tool,cLetter,Drive letter in Windows now,현재 Windows의 드라이브 문자
+tool,cState,Drive is now,드라이브의 현재 상태
+tool,notEnc,Not encrypted,암호화되지 않음
+tool,enc,Already encrypted,이미 암호화됨
+tool,cSpace,Encrypt,암호화 범위
+tool,whole,Whole drive (slower),드라이브 전체(더 느림)
+tool,used,Used space only (faster),사용 중인 공간만(더 빠름)
+tool,cOs,This is the drive Windows runs from,Windows가 실행되는 드라이브입니다
+tool,cWarn,"The drive must be unlocked before you run these commands: you can open it in File Explorer, or it is the Windows drive you are signed in to. A locked drive rejects them. Step 0 checks this. If the drive is locked and you have no key or password for it, nothing can open it.","이 명령을 실행하기 전에 드라이브의 잠금이 풀려 있어야 합니다. 파일 탐색기에서 열 수 있거나, 로그인해 있는 Windows 드라이브여야 합니다. 잠긴 드라이브는 명령을 거부합니다. 0단계에서 이를 확인합니다. 드라이브가 잠겨 있고 키나 비밀번호가 없다면 무엇으로도 열 수 없습니다."
+tool,cCopy,Copy commands,명령 복사
+tool,cNote,"The commands contain no secret. PowerShell asks for the key when they run, so it stays out of the command history. Before your first drive, generate the same key on a second device and compare by eye.",명령에는 비밀이 들어 있지 않습니다. PowerShell이 실행할 때 키를 물어보므로 키가 명령 기록에 남지 않습니다. 첫 드라이브를 작업하기 전에 다른 기기에서 같은 키를 생성해 눈으로 비교하세요.
+tool,cNoLetter,Enter the drive letter to see the commands.,명령을 보려면 드라이브 문자를 입력하세요.
+tool,foot3,A public tool from,공개 도구. 제공:
+tool,m_noSentence,Enter your secret sentence in step 1.,1단계에서 비밀 문장을 입력하세요.
+tool,m_differ,The two sentence entries differ.,두 번 입력한 문장이 서로 다릅니다.
+tool,m_machine,Enter the computer name (run: hostname).,컴퓨터 이름을 입력하세요(실행: hostname).
+tool,m_letter,Enter the drive letter (one letter).,드라이브 문자를 입력하세요(한 글자).
+tool,m_label,Enter the drive label.,드라이브 레이블을 입력하세요.
+tool,m_ver,The key number must be 1 or higher.,키 번호는 1 이상이어야 합니다.
+tool,m_name,"Enter a name, so each key is different.",키마다 달라지도록 이름을 입력하세요.
+tool,m_range,Enter a number from {0} to {1}.,{0}부터 {1}까지의 숫자를 입력하세요.
+tool,m_weak,"Your sentence is short: {0} words, {1} letters. Make it at least 5 words or 20 letters. Press Next again to use it as it is.","문장이 짧습니다: {0}단어, {1}글자. 5단어 이상 또는 20글자 이상으로 만드세요. 그대로 쓰려면 다음을 한 번 더 누르세요."
+tool,m_error,Error: {0},오류: {0}
+tool,i_res,Result: {0} characters. ,결과: {0}자. 
+tool,i_resHy,Result: {0} characters with hyphens. ,결과: 하이픈 포함 {0}자. 
+tool,i_bits,Strength about {0} bits.,강도 약 {0}비트.
+tool,i_max,Strength about {0} bits (the most this method gives).,강도 약 {0}비트(이 방식의 최대치).
+tool,i_pat, Patterns are the weakest lock. Prefer a 6-digit PIN if the phone allows it., 패턴은 가장 약한 잠금입니다. 휴대폰이 지원하면 6자리 PIN을 권장합니다.
+tool,i_pin," Fine where wrong guesses are limited, such as a card or phone.", 카드나 휴대폰처럼 틀린 시도 횟수가 제한되는 곳에는 충분합니다.
+tool,i_short, Short: use 16 or more where the system allows., 짧습니다. 시스템이 허용하면 16 이상을 사용하세요.
+tool,i_disk,"48 digits, the format Windows expects for a BitLocker recovery key.",48자리. Windows가 BitLocker 복구 키에 요구하는 형식입니다.
+tool,h1,One sentence. Every key.,한 문장. 모든 키.
+tool,sub,"Remember one sentence. Get any password or PIN back, on any device, whenever you need it.","한 문장만 기억하세요. 어떤 비밀번호나 PIN이든, 어느 기기에서든, 필요할 때 다시 얻을 수 있습니다."
+tool,back,Back,뒤로
+tool,next,Next,다음
+tool,sentenceL,Your secret sentence,내 비밀 문장
+tool,confirmLink,Type it again to be sure,확실히 하려면 다시 입력
+tool,offline,Works offline. Sends nothing.,오프라인에서 작동합니다. 아무것도 전송하지 않습니다.
+tool,ask2,What do you need a key for?,어떤 용도의 키가 필요하세요?
+tool,q3_password,What is this password for?,이 비밀번호는 어디에 쓰나요?
+tool,q3_pin,What is this PIN for?,이 PIN은 어디에 쓰나요?
+tool,q3_pattern,Which phone is this pattern for?,이 패턴은 어느 휴대폰용인가요?
+tool,q3_vault,Which password manager is it for?,어느 비밀번호 관리자용인가요?
+tool,q3_dev,Which system is this key for?,이 키는 어느 시스템용인가요?
+tool,q3_disk,Which drive do you want to protect?,어느 드라이브를 보호하시겠어요?
+tool,mk_password,Generate my key,내 키 생성
+tool,mk_pin,Generate my key,내 키 생성
+tool,mk_pattern,Generate my key,내 키 생성
+tool,mk_vault,Generate my key,내 키 생성
+tool,mk_dev,Generate my key,내 키 생성
+tool,mk_disk,Generate my key,내 키 생성
+tool,more,More options,추가 옵션
+tool,verTag,Older key,이전 키
+tool,another,Make another key,다른 키 만들기
+tool,expired,"For your safety, the key and the sentence were cleared after 10 minutes.",안전을 위해 키와 문장이 10분 후에 지워졌습니다.
+tool,themeAria,Switch between light and dark,밝게/어둡게 전환
+tool,showAria,Show or hide what I type,입력 내용 표시 또는 숨기기
+tool,loading,Making your key,키를 만드는 중
+tool,nameHint,"Use the name written on the thing itself: the site’s address, the app’s name, the phone’s model.","그 대상에 적혀 있는 이름을 쓰세요: 사이트 주소, 앱 이름, 휴대폰 모델명."
+tool,copyShort,Copy,복사
+tool,p_machine,e.g. vivobook,예: vivobook
+tool,p_label,e.g. backup1,예: backup1
+tool,cSpaceNote,"Used space only suits a new or empty drive. If the drive held private files before, choose Whole drive, so files you deleted earlier are protected too.",사용 중인 공간만은 새 드라이브나 빈 드라이브에 적합합니다. 이전에 개인 파일이 있던 드라이브라면 드라이브 전체를 선택해 예전에 삭제한 파일도 보호하세요.
+tool,howT,How to make a sentence you will not forget,잊지 않을 문장 만드는 법
+tool,how1,Think of a small private memory that nobody else knows.,다른 누구도 모르는 작은 개인적 기억을 떠올리세요.
+tool,how2,"Write it as one sentence of five words or more (or at least 20 letters), with details: a colour, a place, a number.","그것을 다섯 단어 이상(또는 20글자 이상)의 한 문장으로 쓰고, 색깔, 장소, 숫자 같은 세부를 넣으세요."
+tool,how3,"Do not use a saying, a verse, a song line, or anything you have posted online.","속담, 경전 구절, 노래 가사, 온라인에 올린 적 있는 말은 쓰지 마세요."
+tool,exL,Example only. Make your own:,예시일 뿐입니다. 나만의 문장을 만드세요:
+tool,ex,my red bike fell near grandma's gate in summer,여름에 할머니 집 대문 옆에서 내 빨간 자전거가 넘어졌다
+tool,m_example,"That is the example sentence, and everyone can see it. Make your own.",그것은 예시 문장이고 누구나 볼 수 있습니다. 나만의 문장을 만드세요.
+tool,toolsT,Tools,도구
+tool,opening,Opening your list,목록을 여는 중
+tool,hintsT,{0} lists in your QR code,QR 코드에 목록 {0}개
+tool,hintsT1,1 list in your QR code,QR 코드에 목록 1개
+tool,listStarted,List started {0},목록 시작일 {0}
+tool,m_nomatch,This sentence does not open any list in your QR code. Check your typing first: one different word makes a different sentence.,이 문장으로는 QR 코드의 어떤 목록도 열리지 않습니다. 먼저 입력을 확인하세요. 단어 하나만 달라도 다른 문장이 됩니다.
+tool,startNew,Start a new list with this sentence,이 문장으로 새 목록 시작
+tool,startNote,"Starting a new list removes nothing. Older lists stay in your QR code, still locked, and open again with their own sentence.",새 목록을 시작해도 아무것도 삭제되지 않습니다. 이전 목록은 잠긴 채 QR 코드에 남아 있으며 각자의 문장으로 열립니다.
+tool,m_twice,"Type the new sentence again in the second box, then press the button once more.",두 번째 칸에 새 문장을 다시 입력한 뒤 버튼을 한 번 더 누르세요.
+tool,m_again,Enter your sentence and press Next.,문장을 입력하고 다음을 누르세요.
+tool,myKeys,My keys ({0}),내 키({0})
+tool,newKey,New key,새 키
+tool,madeOn,made {0},생성일 {0}
+tool,stillOld,still on the old sentence,아직 이전 문장 사용 중
+tool,changedOn,changed {0},변경일 {0}
+tool,toChange,To change,변경 필요
+tool,changed,Changed,변경됨
+tool,keysNote,Keys in the first group are made again from your sentence each time and are never stored. Your list keeps only their names and settings.,첫 번째 그룹의 키는 매번 문장에서 다시 만들어지며 저장되지 않습니다. 목록에는 이름과 설정만 들어 있습니다.
+tool,pendB,"{0} of {1} keys still to change. Change each one at its account, then mark it here.",키 {1}개 중 {0}개를 아직 변경해야 합니다. 각 계정에서 변경한 뒤 여기에 표시하세요.
+tool,pendNote,Keep your old sentence in mind until every key is changed. Your old list is still in your QR code and opens with the old sentence.,모든 키를 변경할 때까지 이전 문장을 기억해 두세요. 이전 목록은 QR 코드에 남아 있으며 이전 문장으로 열립니다.
+tool,activeTag,Current key,현재 키
+tool,histT,History,기록
+tool,active,Current,현재
+tool,del,Delete,삭제
+tool,histNote,Tap a date to show that key again. The current key cannot be deleted.,날짜를 누르면 그 키를 다시 표시합니다. 현재 키는 삭제할 수 없습니다.
+tool,sw1,Sign in with your old key,이전 키로 로그인하기
+tool,sw2,Set your new key there,그곳에서 새 키 설정하기
+tool,sw3,Tell your list it is done,완료했다고 목록에 알리기
+tool,swOldL,Your old sentence,이전 문장
+tool,swShow,Show my old key,이전 키 표시
+tool,swOldNote,Made from your old sentence.,이전 문장으로 만든 키입니다.
+tool,swNote,The tool cannot see your account. The mark is removed only when you confirm.,이 도구는 계정을 볼 수 없습니다. 표시는 직접 확인할 때만 사라집니다.
+tool,swDone,I changed it,변경했습니다
+tool,m_oldNo,That sentence does not open an older list in your QR code.,그 문장으로는 QR 코드의 이전 목록이 열리지 않습니다.
+tool,m_marked,Marked as changed.,변경됨으로 표시했습니다.
+tool,swDisk,"For a drive, add the new key while the drive is unlocked, then remove the old one. Choose Already encrypted below to get both commands.",드라이브의 경우 잠금이 풀린 상태에서 새 키를 추가한 다음 이전 키를 제거하세요. 아래에서 이미 암호화됨을 선택하면 두 명령을 모두 볼 수 있습니다.
+tool,tCheckT,Check this copy,이 사본 검사
+tool,tCheckD,Runs the method's 12 published test values inside this copy.,이 방식의 공개된 테스트 값 12개를 이 사본 안에서 실행합니다.
+tool,tCheckB,Run the check,검사 실행
+tool,m_checking,Checking {0} of 12,검사 중 {0}/12
+tool,m_checkOk,12 of 12 test values passed.,테스트 값 12개 중 12개 통과.
+tool,m_checkBad,Only {0} of 12 test values passed. Do not use this copy.,테스트 값 12개 중 {0}개만 통과했습니다. 이 사본을 사용하지 마세요.
+tool,saveT,Export my list,내 목록 내보내기
+tool,tNewT,New sentence,새 문장
+tool,tNewD,"Change your sentence, or start again if you forgot it. Nothing is removed: older lists stay in your QR code, still locked.","문장을 바꾸거나, 잊어버렸다면 새로 시작하세요. 아무것도 삭제되지 않습니다. 이전 목록은 잠긴 채 QR 코드에 남습니다."
+tool,tNewB,Use a new sentence,새 문장 사용
+tool,tFoot,None of these send anything. Your sentence and your keys never leave this device.,이 중 어느 것도 아무것도 전송하지 않습니다. 문장과 키는 이 기기를 벗어나지 않습니다.
+tool,saveD,"One QR code holds your locked list. Next time, scan it and type your sentence.",QR 코드 하나에 잠긴 목록이 담깁니다. 다음에는 그것을 스캔하고 문장을 입력하세요.
+tool,hintL,List label or hint,목록 이름 또는 힌트
+tool,hintWarn,Anyone who has the QR code can read this label. Do not use words from your sentence.,QR 코드를 가진 사람은 누구나 이 이름을 읽을 수 있습니다. 문장에 있는 단어는 쓰지 마세요.
+tool,m_saveNone,There is no list to export yet. Make a key first.,아직 내보낼 목록이 없습니다. 먼저 키를 만드세요.
+tool,m_five,"Your sentence is too short to protect an exported list. Make it at least 5 words or 20 letters, then export.",문장이 너무 짧아 내보낸 목록을 보호할 수 없습니다. 5단어 이상 또는 20글자 이상으로 만든 뒤 내보내세요.
+tool,m_hintWord,The label repeats a word from your sentence. Choose different words.,이름에 문장의 단어가 들어 있습니다. 다른 단어를 고르세요.
+tool,m_loaded,Locked lists found: {0}. Type a list’s sentence to open it.,잠긴 목록을 찾았습니다: {0}개. 열려면 해당 목록의 문장을 입력하세요.
+tool,m_loadNone,No new list was found in it.,새 목록을 찾지 못했습니다.
+tool,m_loadBad,That is not a 1keygen code or keys file.,1keygen 코드나 키 파일이 아닙니다.
+tool,nsD,"Use this if someone may know your sentence, or you want a better one. Nothing is removed.",누군가 내 문장을 알 수도 있거나 더 좋은 문장을 원할 때 사용하세요. 아무것도 삭제되지 않습니다.
+tool,ns0L,Your current sentence,현재 문장
+tool,ns1L,Your new sentence,새 문장
+tool,ns2L,Your new sentence again,새 문장 다시 입력
+tool,nsNextT,What happens next,다음에 일어나는 일
+tool,nsN1,"Your key names are copied into a new list, locked with the new sentence.",키 이름이 새 문장으로 잠긴 새 목록에 복사됩니다.
+tool,nsN2,Each key is marked until you change it at its account.,각 키는 계정에서 변경할 때까지 표시가 붙습니다.
+tool,nsN3,Your old list stays in your QR code. It opens with your old sentence.,이전 목록은 QR 코드에 남습니다. 이전 문장으로 열립니다.
+tool,nsForgotT,Forgot your current sentence?,현재 문장을 잊으셨나요?
+tool,nsForgotD,"Close this, type a new sentence on the first screen and choose Start a new list. Your old list stays, still locked, in case you remember.",이 화면을 닫고 첫 화면에서 새 문장을 입력한 뒤 새 목록 시작을 선택하세요. 이전 목록은 기억날 때를 대비해 잠긴 채 남아 있습니다.
+tool,nsDo,Make my new list,새 목록 만들기
+tool,m_nsNoList,Open your list first: type your current sentence on the first screen and make at least one key.,먼저 목록을 여세요. 첫 화면에서 현재 문장을 입력하고 키를 하나 이상 만드세요.
+tool,m_nsCur,That is not the sentence you opened this list with.,이 목록을 열 때 쓴 문장이 아닙니다.
+tool,m_nsSame,The new sentence is the same as the current one.,새 문장이 현재 문장과 같습니다.
+tool,m_nsFive,Make the new sentence at least 5 words or 20 letters.,새 문장을 5단어 이상 또는 20글자 이상으로 만드세요.
+tool,m_nsDone,Your new list is ready. Change each marked key at its account.,새 목록이 준비되었습니다. 표시된 키를 각 계정에서 변경하세요.
+tool,m_nsExists,That sentence already opens a list in your QR code.,그 문장은 이미 QR 코드의 목록을 엽니다.
+tool,c_stored,A key I was given,받은 키
+tool,c_stored_d,"Recovery codes, a bank PIN, a Wi-Fi password","복구 코드, 은행 PIN, Wi-Fi 비밀번호"
+tool,q3_stored,Add a recovery key or a key you were given,복구 키 또는 받은 키 추가
+tool,mk_stored,Add to my list,내 목록에 추가
+tool,r_stored,Your stored key,보관한 키
+tool,stTitleL,Title,제목
+tool,stTitleP,e.g. home wifi,예: 집 와이파이
+tool,stKeyL,The key,키
+tool,stKeyN,Typed or pasted by you. The tool does not make or change it.,직접 입력하거나 붙여 넣은 값입니다. 도구는 이 값을 만들거나 바꾸지 않습니다.
+tool,stWarn,"This key is stored, not made. It is kept inside your list, locked with your sentence. It exists only in the QR code you export: if you lose that, this key is gone. Export your list after adding it.","이 키는 생성되는 것이 아니라 보관되는 것입니다. 문장으로 잠긴 채 목록 안에 들어 있습니다. 내보낸 QR 코드 안에만 존재하므로, 그것을 잃으면 이 키도 사라집니다. 추가한 뒤 목록을 내보내세요."
+tool,m_stTitle,Give the key a title.,키에 제목을 붙이세요.
+tool,m_stKey,Type or paste the key.,키를 입력하거나 붙여 넣으세요.
+tool,m_stVer,"The key number must be a whole number, 1 or more.",키 번호는 1 이상의 정수여야 합니다.
+tool,i_stored,Stored in your list exactly as you typed it. It does not depend on your sentence.,입력한 그대로 목록에 보관됩니다. 문장과는 무관합니다.
+tool,addedOn,added {0},추가일 {0}
+tool,grpMade,"Keys we regenerate, never stored",다시 만드는 키(저장하지 않음)
+tool,grpStored,Recovery keys and keys you were given,복구 키와 받은 키
+tool,unsavedStored,"Keys you added are not exported yet. Export your list, or they are lost when you close this page.",추가한 키가 아직 내보내지지 않았습니다. 목록을 내보내지 않으면 이 페이지를 닫을 때 사라집니다.
+tool,symNote,Tap a symbol to add or remove it.,기호를 눌러 추가하거나 제거하세요.
+tool,m_symNone,"Choose at least one symbol, or turn symbols off.",기호를 하나 이상 고르거나 기호를 끄세요.
+tool,grpNote,Shown in groups of four for easy reading. The gaps are not part of the key.,읽기 쉽도록 네 글자씩 나누어 표시합니다. 빈칸은 키의 일부가 아닙니다.
+tool,replB,Regenerate,다시 생성
+tool,replQ,"Make a new key? Use this when the key leaked, expired or must be changed. You will then change it at the account.",새 키를 만들까요? 키가 유출되었거나 만료되었거나 바꿔야 할 때 사용하세요. 그런 다음 계정에서 변경하게 됩니다.
+tool,replDo,Make a new key,새 키 만들기
+tool,cancel,Cancel,취소
+tool,archT,Archived keys ({0}),보관 처리된 키({0})
+tool,archDel,Delete all archived,보관 처리된 키 모두 삭제
+tool,archDelSure,Press again to delete all archived keys,보관 처리된 키를 모두 삭제하려면 다시 누르세요
+tool,selGo,Select,선택
+tool,selCount,{0} of {1} chosen,{1}개 중 {0}개 선택
+tool,selAll,Choose all,모두 선택
+tool,selNote,Deleting removes a name and its history from your list.,삭제하면 이름과 그 기록이 목록에서 사라집니다.
+tool,selDo,Delete,삭제
+tool,selSure,Sure? Delete {0},정말요? {0}개 삭제
+tool,m_selDone,Deleted from your list: {0}.,목록에서 삭제했습니다: {0}.
+tool,m_hintNeed,Give this list a label or a hint before you export.,내보내기 전에 이 목록에 이름이나 힌트를 붙이세요.
+tool,modIf,Modify key settings if refused,거부되면 키 설정 변경
+tool,saveLong,Export my list,내 목록 내보내기
+tool,myKeysB,My keys,내 키
+tool,stUnsaved,Not exported yet,아직 내보내지 않음
+tool,stSaved,Exported. Keep it somewhere safe.,내보냈습니다. 안전한 곳에 보관하세요.
+tool,stCopy,Your exported list is up to date.,내보낸 목록이 최신 상태입니다.
+tool,haveCopy,Open my QR code,내 QR 코드 열기
+tool,saveKey,Add to keys list,키 목록에 추가
+tool,m_kept,Added to your list: {0}.,목록에 추가했습니다: {0}.
+tool,stChanged,Changes not exported yet,변경 사항을 아직 내보내지 않음
+tool,langA,Language,언어
+tool,pmodeL,Pattern style,패턴 종류
+tool,pEasy,Easy,쉬움
+tool,pComplex,Complex,복잡
+tool,pmodeN,"Easy: neighbouring dots only, and lines never cross. Complex: any move the phone allows.",쉬움: 이웃한 점만 사용하고 선이 교차하지 않습니다. 복잡: 휴대폰이 허용하는 모든 이동.
+tool,fileSaved,exported {0},내보낸 날 {0}
+tool,m_savedSame,Exported to {0}.,{0}에 내보냈습니다.
+tool,m_savedDl,"Exported as {0} in your downloads. If an older file with this name is there, keep this new one.",다운로드에 {0}(으)로 내보냈습니다. 같은 이름의 이전 파일이 있으면 이 새 파일을 보관하세요.
+tool,selShow,Show,표시
+tool,m_showSkip,{0} of the chosen keys are still to be changed. Open them one at a time.,선택한 키 중 {0}개는 아직 변경해야 합니다. 하나씩 여세요.
+tool,rowSet,Settings,설정
+tool,rowNew,Regenerate,다시 생성
+tool,rowDel,Delete,삭제
+tool,rowDelSure,Delete it?,삭제할까요?
+tool,rowMore,History and details,기록 및 세부 정보
+tool,rowShow,Show or hide this key,이 키 표시 또는 숨기기
+tool,rowMaking,Making your key…,키를 만드는 중…
+tool,m_newV,A new key was made for {0}. Now change it at the account. The old key is in its history.,{0}의 새 키를 만들었습니다. 이제 계정에서 변경하세요. 이전 키는 기록에 있습니다.
+tool,pasteLink,I have it as text,텍스트로 가지고 있어요
+tool,pasteL,Paste your text code or link,텍스트 코드 또는 링크 붙여넣기
+tool,pasteDo,Open,열기
+tool,m_codeLine,Line {0} of the text code has a mistake. Check that line and try again.,텍스트 코드의 {0}번째 줄에 오류가 있습니다. 그 줄을 확인하고 다시 시도하세요.
+tool,m_codeCut,This code is incomplete or was changed. Scan it or copy it again.,이 코드는 불완전하거나 변경되었습니다. 다시 스캔하거나 복사하세요.
+tool,m_oldBrowser,This browser is too old to open this list. Use a current browser.,이 브라우저는 너무 오래되어 이 목록을 열 수 없습니다. 최신 브라우저를 사용하세요.
+tool,svNext,Generate my QR code,내 QR 코드 생성
+tool,svPrint,Print,인쇄
+tool,svText,Copy as text,텍스트로 복사
+tool,svFile,Export as a keys file (for the offline tool),키 파일로 내보내기(오프라인 도구용)
+tool,svInfo,"This QR code holds your locked lists ({0}). Point a phone camera at it, or choose the exported file under “Open my QR code”.","이 QR 코드에는 잠긴 목록({0})이 들어 있습니다. 휴대폰 카메라로 비추거나, 내보낸 파일을 “내 QR 코드 열기”에서 선택하세요."
+tool,svBig,The QR code exceeds the supported limit.,QR 코드가 지원 한도를 초과합니다.
+tool,m_svImg,Exported as {0} in your downloads.,다운로드에 {0}(으)로 내보냈습니다.
+tool,m_svText,"Text code copied. Paste it somewhere you keep, such as a note or an email to yourself.",텍스트 코드를 복사했습니다. 메모나 자신에게 보내는 이메일처럼 보관할 곳에 붙여 넣으세요.
+tool,m_svNoCopy,This browser did not allow copying. Use Export as file instead.,이 브라우저에서 복사가 허용되지 않았습니다. 대신 파일로 내보내기를 사용하세요.
+tool,svPaper,a printed page,인쇄한 페이지
+tool,svTextName,a text code,텍스트 코드
+tool,svAlt,Your code as a QR code,QR 코드로 된 내 코드
+tool,pgTitle,My 1keygen code,내 1keygen 코드
+tool,pg1,"Point a phone camera at this QR code, or open this file at 1keygen.com.","휴대폰 카메라로 이 QR 코드를 비추거나, 이 파일을 1keygen.com에서 여세요."
+tool,pg2,Then type your sentence. Without your sentence this page is useless to anyone.,그런 다음 문장을 입력하세요. 문장이 없으면 이 페이지는 누구에게도 쓸모가 없습니다.
+tool,pgDate,Exported {0},내보낸 날 {0}
+tool,pgLists,Lists: {0},목록: {0}
+tool,pgFoot,A public tool from AMADSYS,AMADSYS의 공개 도구
+tool,svExport,Export as file,파일로 내보내기
+tool,svMore,Other ways to keep it,다른 보관 방법
+tool,svWhy,Why?,왜죠?
+tool,svTip,"One QR code holds about 2,100 characters of locked data, and recovery keys take most of it. This list is larger. Export it as a file instead: a file has no size limit and opens the same way, under “Open my QR code”.","QR 코드 하나에는 잠긴 데이터가 약 2,100자 들어가며, 복구 키가 그 대부분을 차지합니다. 이 목록은 그보다 큽니다. 대신 파일로 내보내세요. 파일은 크기 제한이 없고 “내 QR 코드 열기”에서 같은 방식으로 열립니다."
+tool,svOnly,This QR code holds this list only ({0}). Your lists together exceed one QR code: open each list and export its own.,이 QR 코드에는 이 목록({0})만 들어 있습니다. 목록을 모두 합치면 QR 코드 하나를 넘습니다. 목록을 각각 열어 따로 내보내세요.
+tool,savedOn,exported {0},내보낸 날 {0}
+tool,regen,Regenerate,다시 생성
+tool,picsAdd,Three pictures · optional,그림 세 개 · 선택 사항
+tool,picsChange,Change,변경
+tool,picsOff,Remove,제거
+tool,picsEye,Show or hide my pictures,내 그림 표시 또는 숨기기
+tool,pics_who,Who,누가
+tool,pics_what,What,무엇을
+tool,pics_where,Where,어디서
+tool,picsQ_who,Who?,누가?
+tool,picsQ_what,What?,무엇을?
+tool,picsQ_where,Where?,어디서?
+tool,picsSubNew,"An optional extra beside your sentence. Tap the same three pictures, in the same order, every time. They are never stored.",문장에 곁들이는 선택 사항입니다. 매번 같은 그림 세 개를 같은 순서로 누르세요. 그림은 저장되지 않습니다.
+tool,picsSubOpen,This list uses three pictures after your sentence. Tap them in order.,이 목록은 문장 다음에 그림 세 개를 사용합니다. 순서대로 누르세요.
+tool,picsMove,"The pictures change places every time, so look for the picture, not where it sits.",그림의 위치는 매번 바뀝니다. 위치가 아니라 그림을 찾으세요.
+tool,picsWarn,"Make a little story of them, such as “the falcon flies a kite on the mountain”. If you forget them, the keys made with them cannot be made again. Nobody can recover them, including us.",“매가 산에서 연을 날린다”처럼 짧은 이야기로 만들어 두세요. 그림을 잊으면 그것으로 만든 키를 다시 만들 수 없습니다. 저희를 포함해 누구도 복구할 수 없습니다.
+tool,m_picsSet,"Three pictures chosen. Press the eye to see them, then Next.",그림 세 개를 골랐습니다. 눈 버튼을 눌러 확인한 뒤 다음을 누르세요.
+tool,m_nomatchPics,"This sentence with these pictures does not open any list here. Check the sentence and the pictures, or start a new list.",이 문장과 이 그림으로는 여기의 어떤 목록도 열리지 않습니다. 문장과 그림을 확인하거나 새 목록을 시작하세요.
+tool,hintPics,three pictures,그림 세 개
+tool,picsEnter,Tap my three pictures,내 그림 세 개 누르기
+tool,hintPh,"e.g. Work, Family","예: 직장, 가족"
+tool,svNote,Locked with your sentence. A forgotten sentence cannot be recovered by anyone.,내 문장으로 잠겨 있습니다. 잊어버린 문장은 누구도 복구할 수 없습니다.
+tool,rowUndo,Undo,실행 취소
+tool,m_undone,Back to the previous key for {0}.,{0}의 이전 키로 되돌렸습니다.
+tool,s1w,"If you forget your sentence, nobody can recover it, including us.",문장을 잊으면 저희를 포함해 누구도 복구할 수 없습니다.
+tool,helpMark,?,?
+tool,part1,Type sentence,문장 입력
+tool,part2,Add keys,키 추가
+tool,part3,Export list,목록 내보내기
+tool,inclN,Keys included: {0},포함된 키: {0}
+tool,inclLists,Locked lists included: {0},포함된 잠긴 목록: {0}
+tool,inclMade,Made from your sentence: only the name is included,문장으로 만드는 키: 이름만 포함
+tool,inclKept,"Keys you were given: included, locked",받은 키: 잠긴 채 포함
+tool,inclOther,Other locked lists exported with it: {0},함께 내보내는 다른 잠긴 목록: {0}
+tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,"이 번역은 AI가 만든 것으로, 일부 수정이 필요할 수 있습니다. 언어 메뉴에서 영어로 전환할 수 있습니다."
+landing,cand,Release candidate for review. Not the public release yet.,검토용 출시 후보 버전입니다. 아직 공개 버전이 아닙니다.
+landing,navHow,How it works,작동 방식
+landing,navCheck,Check it yourself,직접 확인하기
+landing,themeAria,Switch between light and dark,밝게/어둡게 전환
+landing,langA,Language,언어
+landing,h1a,One sentence.,한 문장.
+landing,h1b,Every key.,모든 키.
+landing,lead,"Remember one sentence. Open this site on any device, at any time, and get any password, PIN or recovery key back.","한 문장만 기억하세요. 언제든, 어느 기기에서든 이 사이트를 열면 어떤 비밀번호, PIN, 복구 키든 다시 얻을 수 있습니다."
+landing,open,Open the tool,도구 열기
+landing,facts,Sends nothing. No account. Nothing to install.,아무것도 전송하지 않습니다. 계정 불필요. 설치 불필요.
+landing,demoCap,Example,예시
+landing,demoSen,Your sentence,내 문장
+landing,demoName,PIN for: bank card,PIN 용도: 은행 카드
+landing,demoNote,The same sentence and name always give the same PIN.,같은 문장과 같은 이름은 언제나 같은 PIN을 만듭니다.
+landing,howT,How it works,작동 방식
+landing,howS,"Three steps, and no account.","세 단계, 그리고 계정이 필요 없습니다."
+landing,s1T,Type your sentence,문장을 입력하세요
+landing,s1,"A small private memory, in your own language. It never leaves your device.",자신의 언어로 쓴 작은 개인적 기억. 기기 밖으로 나가지 않습니다.
+landing,s2T,Add the keys you need,필요한 키를 추가하세요
+landing,s2,"A password, a PIN, a phone pattern, a vault key or a disk key. Name each after the thing itself. The same sentence and name always make the same key.","비밀번호, PIN, 휴대폰 패턴, 보관함 키 또는 디스크 키. 각각 그 대상의 이름을 붙이세요. 같은 문장과 같은 이름은 언제나 같은 키를 만듭니다."
+landing,s3T,Export one QR code,QR 코드 하나를 내보내세요
+landing,s3,"It holds your list of names and any recovery keys you were given, locked with your sentence. Next time, scan it and type your sentence.",이름 목록과 받은 복구 키가 내 문장으로 잠긴 채 들어 있습니다. 다음에는 그것을 스캔하고 문장을 입력하세요.
+landing,halfT,One half you remember. The other you can leave anywhere.,절반은 기억합니다. 나머지 절반은 어디에 두어도 됩니다.
+landing,halfS,Nothing is kept by this site.,이 사이트는 아무것도 보관하지 않습니다.
+landing,half1K,Your half,나의 절반
+landing,half1T,Your sentence,내 문장
+landing,half1,"Only in your head. It is never written down, never stored and never sent. It makes your passwords and PINs again every time, the same on every device.","머릿속에만 있습니다. 적히지도, 저장되지도, 전송되지도 않습니다. 매번 비밀번호와 PIN을 다시 만들며, 어느 기기에서나 결과가 같습니다."
+landing,half2K,The other half,나머지 절반
+landing,half2T,Your QR code,내 QR 코드
+landing,half2,"One image that holds your list of names and any recovery keys you were given, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.","이름 목록과 받은 복구 키를 내 문장으로 잠가 담은 이미지 한 장입니다. 인쇄하거나, 파일을 보관하거나, 자신에게 이메일로 보내세요. 문장이 없으면 누구에게도 쓸모가 없습니다. 열려면 휴대폰 카메라로 스캔하세요."
+landing,picsT,Optional: three pictures.,선택 사항: 그림 세 개.
+landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and never stored.","누가, 무엇을, 어디서를 나만의 순서로 눌러 문장에 곁들입니다. 기억하기 쉽고, 모든 언어에서 같으며, 저장되지 않습니다."
+landing,famT,Sound familiar?,익숙한 이야기인가요?
+landing,famS,The situations 1keygen is for.,1keygen이 필요한 상황들입니다.
+landing,f1T,“I forgot it again.”,“또 잊어버렸어요.”
+landing,f1,"No reset emails. Type your sentence and the site’s name, and the same password comes back.",재설정 이메일이 필요 없습니다. 문장과 사이트 이름을 입력하면 같은 비밀번호가 돌아옵니다.
+landing,f2T,“I use one password everywhere.”,“어디서나 같은 비밀번호를 써요.”
+landing,f2,"Every site gets its own strong password, and you still remember only one thing.","사이트마다 고유한 강력한 비밀번호가 생기고, 기억할 것은 여전히 하나뿐입니다."
+landing,f3T,“My phone died.”,“휴대폰이 고장 났어요.”
+landing,f3,"Recovery codes and other keys you were given are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.",복구 코드와 받은 다른 키는 인쇄할 수 있는 이미지 한 장에 잠긴 채 들어 있습니다. 아무 휴대폰으로나 스캔하고 문장을 입력하면 돌아옵니다.
+landing,f4T,“The site makes me change it.”,“사이트가 바꾸라고 해요.”
+landing,f4,Press Regenerate and you have a new one. Your list remembers which one is current.,다시 생성을 누르면 새것이 생깁니다. 어느 것이 현재 것인지는 목록이 기억합니다.
+landing,f5T,“I already have a password manager.”,“이미 비밀번호 관리자가 있어요.”
+landing,f5,"Good. Use 1keygen for the keys it cannot keep: your phone’s PIN, your computer’s login, your disk’s recovery key and the manager’s own master password.","좋습니다. 1keygen은 관리자가 보관할 수 없는 키에 쓰세요. 휴대폰 PIN, 컴퓨터 로그인, 디스크 복구 키, 그리고 관리자 자체의 마스터 비밀번호입니다."
+landing,f6T,"“Work, family and me.”","“직장, 가족, 그리고 나.”"
+landing,f6,Keep separate lists. Each one has its own sentence and its own keys.,목록을 따로 두세요. 목록마다 고유한 문장과 키가 있습니다.
+landing,knowT,Know this before you start,시작하기 전에 알아 두세요
+landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",문장을 잊으면 그것으로 만든 모든 키를 잃습니다. 저희를 포함해 누구도 복구할 수 없습니다.
+landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","내 문장을 알게 된 사람은 내 키를 모두 만들 수 있습니다. 채팅, 이메일, 메모에 절대 입력하지 마세요."
+landing,k3,Use a different sentence for disks than for passwords.,디스크에는 비밀번호와 다른 문장을 사용하세요.
+landing,chkT,Check it yourself,직접 확인하기
+landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","이 도구는 읽을 수 있는 파일 하나입니다. 인터넷 없이도 작동하며, 받은 사본이 저희가 공개한 것과 같은지 확인할 수 있습니다."
+landing,fpL,SHA-256 of the tool file (1keygen.html),도구 파일(1keygen.html)의 SHA-256
+landing,c1,Download the tool file (1keygen.html).,도구 파일(1keygen.html)을 다운로드하세요.
+landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,다운로드한 파일의 SHA-256을 계산해 위의 지문과 비교하세요.
+landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",도구 안의 도구 메뉴에서 “이 사본 검사”를 선택하세요. 공개 테스트 키 12개를 만들어 비교합니다.
+landing,later,The offline version and the written method will be published on GitHub with the public release.,오프라인 버전과 방식 설명서는 공개 버전과 함께 GitHub에 게시됩니다.
+landing,by,A public tool from,공개 도구. 제공:
+landing,method,"Method 1.0. The same inputs always give the same key, on any device.",방식 1.0. 같은 입력은 어느 기기에서나 언제나 같은 키를 만듭니다.
+landing,vid1T,"Why 1keygen, in 30 seconds","왜 1keygen인가, 30초 만에"
+landing,vid2T,"Watch it used, step by step · 90 seconds",사용하는 모습을 단계별로 보기 · 90초
+landing,vidPlay,Play the video,동영상 재생
+landing,vidOpen,Watch on YouTube,YouTube에서 보기
+landing,priv,No cookies and no tracking script in the tool.,도구에는 쿠키도 추적 스크립트도 없습니다.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,"이 번역은 AI가 만든 것으로, 일부 수정이 필요할 수 있습니다. 언어 메뉴에서 영어로 전환할 수 있습니다."

@@ -1,0 +1,395 @@
+﻿where,key,English,th
+tool,tag,Strong keys from one sentence only you know. Works offline. Sends nothing.,กุญแจที่แข็งแรงจากประโยคเดียวที่มีแต่คุณรู้ ใช้งานได้แบบออฟไลน์ ไม่ส่งข้อมูลใด ๆ
+tool,show,Show what I type,แสดงสิ่งที่ฉันพิมพ์
+tool,again,Type it again (when you create a new key),พิมพ์อีกครั้ง (เมื่อสร้างกุญแจใหม่)
+tool,s1n,"Write it in your own language. Only letters and numbers count: capitals, spaces and punctuation make no difference.",เขียนเป็นภาษาของคุณเอง นับเฉพาะตัวอักษรและตัวเลขเท่านั้น ตัวพิมพ์ใหญ่ ช่องว่าง และเครื่องหมายวรรคตอนไม่มีผล
+tool,s1b,"First time: generate one key here and on a second device, and check that they match. Keyboards can differ.",ครั้งแรก: สร้างกุญแจหนึ่งดอกที่นี่และบนอุปกรณ์เครื่องที่สอง แล้วตรวจว่าตรงกัน แป้นพิมพ์อาจต่างกันได้
+tool,s2,What do you need?,คุณต้องการอะไร
+tool,c_password,Password,รหัสผ่าน
+tool,c_password_d,"Email, websites and apps",อีเมล เว็บไซต์ และแอป
+tool,c_pin,PIN,PIN
+tool,c_pin_d,"Bank, card or phone code",รหัสธนาคาร บัตร หรือโทรศัพท์
+tool,c_pattern,Pattern,รูปแบบ
+tool,c_pattern_d,Swipe lock for a phone,การล็อกแบบลากนิ้วของโทรศัพท์
+tool,c_vault,Vault,ตู้นิรภัย
+tool,c_vault_d,Password manager master key,กุญแจหลักของตัวจัดการรหัสผ่าน
+tool,c_disk,Disk,ดิสก์
+tool,c_disk_d,BitLocker recovery key,คีย์กู้คืน BitLocker
+tool,c_dev,Developer,นักพัฒนา
+tool,c_dev_d,Hex or Base64 secret,ข้อมูลลับแบบ Hex หรือ Base64
+tool,n_password,Website or app name,ชื่อเว็บไซต์หรือแอป
+tool,n_vault,Password manager name,ชื่อตัวจัดการรหัสผ่าน
+tool,n_pin,What the PIN is for,PIN นี้ใช้กับอะไร
+tool,n_pattern,Which phone,โทรศัพท์เครื่องไหน
+tool,n_dev,System or service name,ชื่อระบบหรือบริการ
+tool,p_password,e.g. gmail,เช่น gmail
+tool,p_vault,e.g. keepass,เช่น keepass
+tool,p_pin,e.g. bank card,เช่น บัตรธนาคาร
+tool,p_pattern,e.g. my phone,เช่น โทรศัพท์ของฉัน
+tool,p_dev,e.g. api server,เช่น เซิร์ฟเวอร์ api
+tool,len,Number of characters (8 to 256),จำนวนอักขระ (8 ถึง 256)
+tool,sym,Add symbols (for sites that demand them),เพิ่มสัญลักษณ์ (สำหรับเว็บไซต์ที่บังคับ)
+tool,digitsL,Number of digits,จำนวนหลัก
+tool,dotsL,Number of dots,จำนวนจุด
+tool,fmt,Format,รูปแบบ
+tool,bytes,Key size in bytes (16 to 256),ขนาดกุญแจเป็นไบต์ (16 ถึง 256)
+tool,diskWarn,"Use a different sentence for disks than for passwords. If an app ever leaks a password, an attacker can use it to guess that sentence offline.",ใช้ประโยคสำหรับดิสก์ที่ต่างจากประโยคสำหรับรหัสผ่าน หากแอปใดทำรหัสผ่านรั่ว ผู้โจมตีอาจใช้มันเดาประโยคนั้นแบบออฟไลน์ได้
+tool,devType,Drive type,ประเภทไดรฟ์
+tool,internal,Internal,ภายใน
+tool,external,External,ภายนอก
+tool,machine,Computer name,ชื่อคอมพิวเตอร์
+tool,letter,Drive letter,อักษรไดรฟ์
+tool,label,Drive label,ชื่อไดรฟ์
+tool,hintInt,"Use the letter the drive has now. If Windows changes the letter later, keep typing the original one here.",ใช้อักษรที่ไดรฟ์มีอยู่ตอนนี้ หาก Windows เปลี่ยนอักษรในภายหลัง ให้พิมพ์อักษรเดิมที่นี่ต่อไป
+tool,hintExt,"Drive label is the name shown for the drive in File Explorer. Type it the same way every time, even if you rename the drive later.",ชื่อไดรฟ์คือชื่อที่ File Explorer แสดงสำหรับไดรฟ์นั้น พิมพ์ให้เหมือนเดิมทุกครั้ง แม้คุณจะเปลี่ยนชื่อไดรฟ์ในภายหลัง
+tool,go,Generate,สร้าง
+tool,r_password,Your password,รหัสผ่านของคุณ
+tool,r_vault,Your vault key,กุญแจตู้นิรภัยของคุณ
+tool,r_pin,Your PIN,PIN ของคุณ
+tool,r_pattern,Your pattern,รูปแบบของคุณ
+tool,r_dev,Your key,กุญแจของคุณ
+tool,r_disk,Your BitLocker recovery key,คีย์กู้คืน BitLocker ของคุณ
+tool,patNote,"Start at the dot with the dark ring and follow the numbers. Dots are numbered 1 to 9, left to right, top to bottom.",เริ่มที่จุดซึ่งมีวงแหวนสีเข้ม แล้วไล่ตามตัวเลข จุดมีหมายเลข 1 ถึง 9 จากซ้ายไปขวา บนลงล่าง
+tool,ariaPat,Phone pattern,รูปแบบปลดล็อกโทรศัพท์
+tool,replay,Show the pattern again,แสดงรูปแบบอีกครั้ง
+tool,copy,Copy,คัดลอก
+tool,copied,Copied,คัดลอกแล้ว
+tool,copyNA,Copy not available here,คัดลอกที่นี่ไม่ได้
+tool,copyBlocked,Copy blocked by browser,เบราว์เซอร์บล็อกการคัดลอก
+tool,cmdTitle,Commands to run in PowerShell (as Administrator),คำสั่งสำหรับรันใน PowerShell (ในฐานะผู้ดูแลระบบ)
+tool,cLetter,Drive letter in Windows now,อักษรไดรฟ์ใน Windows ตอนนี้
+tool,cState,Drive is now,ตอนนี้ไดรฟ์
+tool,notEnc,Not encrypted,ยังไม่เข้ารหัส
+tool,enc,Already encrypted,เข้ารหัสแล้ว
+tool,cSpace,Encrypt,เข้ารหัส
+tool,whole,Whole drive (slower),ทั้งไดรฟ์ (ช้ากว่า)
+tool,used,Used space only (faster),เฉพาะพื้นที่ที่ใช้ (เร็วกว่า)
+tool,cOs,This is the drive Windows runs from,นี่คือไดรฟ์ที่ Windows ทำงานอยู่
+tool,cWarn,"The drive must be unlocked before you run these commands: you can open it in File Explorer, or it is the Windows drive you are signed in to. A locked drive rejects them. Step 0 checks this. If the drive is locked and you have no key or password for it, nothing can open it.",ต้องปลดล็อกไดรฟ์ก่อนรันคำสั่งเหล่านี้ คือคุณเปิดมันใน File Explorer ได้ หรือเป็นไดรฟ์ Windows ที่คุณลงชื่อเข้าใช้อยู่ ไดรฟ์ที่ล็อกอยู่จะปฏิเสธคำสั่ง ขั้นตอน 0 ตรวจสอบเรื่องนี้ หากไดรฟ์ล็อกอยู่และคุณไม่มีกุญแจหรือรหัสผ่านของมัน ก็ไม่มีอะไรเปิดมันได้
+tool,cCopy,Copy commands,คัดลอกคำสั่ง
+tool,cNote,"The commands contain no secret. PowerShell asks for the key when they run, so it stays out of the command history. Before your first drive, generate the same key on a second device and compare by eye.",คำสั่งไม่มีข้อมูลลับ PowerShell จะถามกุญแจตอนรัน จึงไม่ค้างอยู่ในประวัติคำสั่ง ก่อนทำไดรฟ์แรก ให้สร้างกุญแจเดียวกันบนอุปกรณ์เครื่องที่สองแล้วเทียบด้วยตา
+tool,cNoLetter,Enter the drive letter to see the commands.,ใส่อักษรไดรฟ์เพื่อดูคำสั่ง
+tool,foot3,A public tool from,เครื่องมือสาธารณะจาก
+tool,m_noSentence,Enter your secret sentence in step 1.,ใส่ประโยคลับของคุณในขั้นตอนที่ 1
+tool,m_differ,The two sentence entries differ.,ประโยคที่พิมพ์สองครั้งไม่ตรงกัน
+tool,m_machine,Enter the computer name (run: hostname).,ใส่ชื่อคอมพิวเตอร์ (รัน: hostname)
+tool,m_letter,Enter the drive letter (one letter).,ใส่อักษรไดรฟ์ (หนึ่งตัวอักษร)
+tool,m_label,Enter the drive label.,ใส่ชื่อไดรฟ์
+tool,m_ver,The key number must be 1 or higher.,หมายเลขกุญแจต้องเป็น 1 ขึ้นไป
+tool,m_name,"Enter a name, so each key is different.",ใส่ชื่อ เพื่อให้กุญแจแต่ละดอกต่างกัน
+tool,m_range,Enter a number from {0} to {1}.,ใส่ตัวเลขตั้งแต่ {0} ถึง {1}
+tool,m_weak,"Your sentence is short: {0} words, {1} letters. Make it at least 5 words or 20 letters. Press Next again to use it as it is.",ประโยคของคุณสั้น: {0} คำ {1} ตัวอักษร ทำให้ยาวอย่างน้อย 5 คำหรือ 20 ตัวอักษร กด ถัดไป อีกครั้งเพื่อใช้ตามนี้
+tool,m_error,Error: {0},ข้อผิดพลาด: {0}
+tool,i_res,Result: {0} characters. ,ผลลัพธ์: {0} อักขระ 
+tool,i_resHy,Result: {0} characters with hyphens. ,ผลลัพธ์: {0} อักขระพร้อมขีดกลาง 
+tool,i_bits,Strength about {0} bits.,ความแข็งแรงประมาณ {0} บิต
+tool,i_max,Strength about {0} bits (the most this method gives).,ความแข็งแรงประมาณ {0} บิต (สูงสุดที่วิธีนี้ให้ได้)
+tool,i_pat, Patterns are the weakest lock. Prefer a 6-digit PIN if the phone allows it., รูปแบบเป็นการล็อกที่อ่อนที่สุด ควรใช้ PIN 6 หลักหากโทรศัพท์รองรับ
+tool,i_pin," Fine where wrong guesses are limited, such as a card or phone.", ใช้ได้ดีในที่ที่จำกัดการเดาผิด เช่น บัตรหรือโทรศัพท์
+tool,i_short, Short: use 16 or more where the system allows., สั้น: ใช้ 16 ขึ้นไปหากระบบรองรับ
+tool,i_disk,"48 digits, the format Windows expects for a BitLocker recovery key.",48 หลัก ตามรูปแบบที่ Windows ต้องการสำหรับคีย์กู้คืน BitLocker
+tool,h1,One sentence. Every key.,ประโยคเดียว กุญแจทุกดอก
+tool,sub,"Remember one sentence. Get any password or PIN back, on any device, whenever you need it.",จำประโยคเดียว แล้วเอารหัสผ่านหรือ PIN ใดก็ได้กลับมา บนอุปกรณ์ใดก็ได้ เมื่อไรก็ตามที่ต้องการ
+tool,back,Back,ย้อนกลับ
+tool,next,Next,ถัดไป
+tool,sentenceL,Your secret sentence,ประโยคลับของคุณ
+tool,confirmLink,Type it again to be sure,พิมพ์อีกครั้งเพื่อความแน่ใจ
+tool,offline,Works offline. Sends nothing.,ใช้งานได้แบบออฟไลน์ ไม่ส่งข้อมูลใด ๆ
+tool,ask2,What do you need a key for?,คุณต้องการกุญแจสำหรับอะไร
+tool,q3_password,What is this password for?,รหัสผ่านนี้ใช้กับอะไร
+tool,q3_pin,What is this PIN for?,PIN นี้ใช้กับอะไร
+tool,q3_pattern,Which phone is this pattern for?,รูปแบบนี้สำหรับโทรศัพท์เครื่องไหน
+tool,q3_vault,Which password manager is it for?,สำหรับตัวจัดการรหัสผ่านตัวไหน
+tool,q3_dev,Which system is this key for?,กุญแจนี้สำหรับระบบใด
+tool,q3_disk,Which drive do you want to protect?,คุณต้องการปกป้องไดรฟ์ไหน
+tool,mk_password,Generate my key,สร้างกุญแจของฉัน
+tool,mk_pin,Generate my key,สร้างกุญแจของฉัน
+tool,mk_pattern,Generate my key,สร้างกุญแจของฉัน
+tool,mk_vault,Generate my key,สร้างกุญแจของฉัน
+tool,mk_dev,Generate my key,สร้างกุญแจของฉัน
+tool,mk_disk,Generate my key,สร้างกุญแจของฉัน
+tool,more,More options,ตัวเลือกเพิ่มเติม
+tool,verTag,Older key,กุญแจเก่า
+tool,another,Make another key,สร้างกุญแจอีกดอก
+tool,expired,"For your safety, the key and the sentence were cleared after 10 minutes.",เพื่อความปลอดภัยของคุณ กุญแจและประโยคถูกล้างหลังผ่านไป 10 นาที
+tool,themeAria,Switch between light and dark,สลับระหว่างสว่างและมืด
+tool,showAria,Show or hide what I type,แสดงหรือซ่อนสิ่งที่ฉันพิมพ์
+tool,loading,Making your key,กำลังสร้างกุญแจของคุณ
+tool,nameHint,"Use the name written on the thing itself: the site’s address, the app’s name, the phone’s model.",ใช้ชื่อที่เขียนอยู่บนสิ่งนั้นเอง: ที่อยู่เว็บไซต์ ชื่อแอป รุ่นของโทรศัพท์
+tool,copyShort,Copy,คัดลอก
+tool,p_machine,e.g. vivobook,เช่น vivobook
+tool,p_label,e.g. backup1,เช่น backup1
+tool,cSpaceNote,"Used space only suits a new or empty drive. If the drive held private files before, choose Whole drive, so files you deleted earlier are protected too.",เฉพาะพื้นที่ที่ใช้เหมาะกับไดรฟ์ใหม่หรือไดรฟ์ว่าง หากไดรฟ์เคยมีไฟล์ส่วนตัว ให้เลือก ทั้งไดรฟ์ เพื่อให้ไฟล์ที่ลบไปก่อนหน้าได้รับการปกป้องด้วย
+tool,howT,How to make a sentence you will not forget,วิธีสร้างประโยคที่คุณจะไม่ลืม
+tool,how1,Think of a small private memory that nobody else knows.,นึกถึงความทรงจำส่วนตัวเล็ก ๆ ที่ไม่มีใครอื่นรู้
+tool,how2,"Write it as one sentence of five words or more (or at least 20 letters), with details: a colour, a place, a number.",เขียนเป็นหนึ่งประโยคที่มีห้าคำขึ้นไป (หรืออย่างน้อย 20 ตัวอักษร) พร้อมรายละเอียด: สี สถานที่ ตัวเลข
+tool,how3,"Do not use a saying, a verse, a song line, or anything you have posted online.",อย่าใช้สุภาษิต บทสวด เนื้อเพลง หรือสิ่งใดที่คุณเคยโพสต์ออนไลน์
+tool,exL,Example only. Make your own:,ตัวอย่างเท่านั้น สร้างของคุณเอง:
+tool,ex,my red bike fell near grandma's gate in summer,จักรยานสีแดงของฉันล้มใกล้ประตูบ้านยายตอนหน้าร้อน
+tool,m_example,"That is the example sentence, and everyone can see it. Make your own.",นั่นคือประโยคตัวอย่าง และทุกคนเห็นได้ สร้างของคุณเอง
+tool,toolsT,Tools,เครื่องมือ
+tool,opening,Opening your list,กำลังเปิดรายการของคุณ
+tool,hintsT,{0} lists in your QR code,{0} รายการในคิวอาร์โค้ดของคุณ
+tool,hintsT1,1 list in your QR code,1 รายการในคิวอาร์โค้ดของคุณ
+tool,listStarted,List started {0},เริ่มรายการเมื่อ {0}
+tool,m_nomatch,This sentence does not open any list in your QR code. Check your typing first: one different word makes a different sentence.,ประโยคนี้เปิดรายการใดในคิวอาร์โค้ดของคุณไม่ได้ ตรวจการพิมพ์ก่อน: ต่างกันคำเดียวก็กลายเป็นอีกประโยค
+tool,startNew,Start a new list with this sentence,เริ่มรายการใหม่ด้วยประโยคนี้
+tool,startNote,"Starting a new list removes nothing. Older lists stay in your QR code, still locked, and open again with their own sentence.",การเริ่มรายการใหม่ไม่ลบสิ่งใด รายการเก่ายังอยู่ในคิวอาร์โค้ดของคุณ ยังล็อกอยู่ และเปิดได้ด้วยประโยคของมันเอง
+tool,m_twice,"Type the new sentence again in the second box, then press the button once more.",พิมพ์ประโยคใหม่อีกครั้งในช่องที่สอง แล้วกดปุ่มอีกครั้ง
+tool,m_again,Enter your sentence and press Next.,ใส่ประโยคของคุณแล้วกด ถัดไป
+tool,myKeys,My keys ({0}),กุญแจของฉัน ({0})
+tool,newKey,New key,กุญแจใหม่
+tool,madeOn,made {0},สร้างเมื่อ {0}
+tool,stillOld,still on the old sentence,ยังใช้ประโยคเก่า
+tool,changedOn,changed {0},เปลี่ยนเมื่อ {0}
+tool,toChange,To change,ต้องเปลี่ยน
+tool,changed,Changed,เปลี่ยนแล้ว
+tool,keysNote,Keys in the first group are made again from your sentence each time and are never stored. Your list keeps only their names and settings.,กุญแจในกลุ่มแรกถูกสร้างใหม่จากประโยคของคุณทุกครั้งและไม่เคยถูกเก็บ รายการของคุณมีเพียงชื่อและการตั้งค่าของมัน
+tool,pendB,"{0} of {1} keys still to change. Change each one at its account, then mark it here.",ยังเหลือ {0} จาก {1} ดอกที่ต้องเปลี่ยน เปลี่ยนแต่ละดอกที่บัญชีของมัน แล้วทำเครื่องหมายที่นี่
+tool,pendNote,Keep your old sentence in mind until every key is changed. Your old list is still in your QR code and opens with the old sentence.,จำประโยคเก่าไว้จนกว่าจะเปลี่ยนกุญแจครบ รายการเก่ายังอยู่ในคิวอาร์โค้ดของคุณและเปิดได้ด้วยประโยคเก่า
+tool,activeTag,Current key,กุญแจปัจจุบัน
+tool,histT,History,ประวัติ
+tool,active,Current,ปัจจุบัน
+tool,del,Delete,ลบ
+tool,histNote,Tap a date to show that key again. The current key cannot be deleted.,แตะวันที่เพื่อแสดงกุญแจดอกนั้นอีกครั้ง ลบกุญแจปัจจุบันไม่ได้
+tool,sw1,Sign in with your old key,ลงชื่อเข้าใช้ด้วยกุญแจเก่า
+tool,sw2,Set your new key there,ตั้งกุญแจใหม่ของคุณที่นั่น
+tool,sw3,Tell your list it is done,บอกรายการของคุณว่าเสร็จแล้ว
+tool,swOldL,Your old sentence,ประโยคเก่าของคุณ
+tool,swShow,Show my old key,แสดงกุญแจเก่าของฉัน
+tool,swOldNote,Made from your old sentence.,สร้างจากประโยคเก่าของคุณ
+tool,swNote,The tool cannot see your account. The mark is removed only when you confirm.,เครื่องมือมองไม่เห็นบัญชีของคุณ เครื่องหมายจะถูกเอาออกเมื่อคุณยืนยันเท่านั้น
+tool,swDone,I changed it,ฉันเปลี่ยนแล้ว
+tool,m_oldNo,That sentence does not open an older list in your QR code.,ประโยคนั้นเปิดรายการเก่าในคิวอาร์โค้ดของคุณไม่ได้
+tool,m_marked,Marked as changed.,ทำเครื่องหมายว่าเปลี่ยนแล้ว
+tool,swDisk,"For a drive, add the new key while the drive is unlocked, then remove the old one. Choose Already encrypted below to get both commands.",สำหรับไดรฟ์ ให้เพิ่มกุญแจใหม่ขณะที่ไดรฟ์ปลดล็อกอยู่ แล้วจึงเอากุญแจเก่าออก เลือก เข้ารหัสแล้ว ด้านล่างเพื่อรับทั้งสองคำสั่ง
+tool,tCheckT,Check this copy,ตรวจสอบสำเนานี้
+tool,tCheckD,Runs the method's 12 published test values inside this copy.,รันค่าทดสอบ 12 ค่าที่เผยแพร่ของวิธีนี้ภายในสำเนานี้
+tool,tCheckB,Run the check,เริ่มตรวจสอบ
+tool,m_checking,Checking {0} of 12,กำลังตรวจ {0} จาก 12
+tool,m_checkOk,12 of 12 test values passed.,ค่าทดสอบผ่าน 12 จาก 12
+tool,m_checkBad,Only {0} of 12 test values passed. Do not use this copy.,ค่าทดสอบผ่านเพียง {0} จาก 12 อย่าใช้สำเนานี้
+tool,saveT,Export my list,ส่งออกรายการของฉัน
+tool,tNewT,New sentence,ประโยคใหม่
+tool,tNewD,"Change your sentence, or start again if you forgot it. Nothing is removed: older lists stay in your QR code, still locked.",เปลี่ยนประโยคของคุณ หรือเริ่มใหม่หากลืม ไม่มีสิ่งใดถูกลบ: รายการเก่ายังอยู่ในคิวอาร์โค้ดของคุณ ยังล็อกอยู่
+tool,tNewB,Use a new sentence,ใช้ประโยคใหม่
+tool,tFoot,None of these send anything. Your sentence and your keys never leave this device.,ไม่มีข้อใดในนี้ส่งข้อมูลออกไป ประโยคและกุญแจของคุณไม่เคยออกจากอุปกรณ์นี้
+tool,saveD,"One QR code holds your locked list. Next time, scan it and type your sentence.",คิวอาร์โค้ดเดียวเก็บรายการที่ล็อกของคุณ ครั้งหน้าให้สแกนแล้วพิมพ์ประโยคของคุณ
+tool,hintL,List label or hint,ชื่อหรือคำใบ้ของรายการ
+tool,hintWarn,Anyone who has the QR code can read this label. Do not use words from your sentence.,ใครก็ตามที่มีคิวอาร์โค้ดจะอ่านชื่อนี้ได้ อย่าใช้คำจากประโยคของคุณ
+tool,m_saveNone,There is no list to export yet. Make a key first.,ยังไม่มีรายการให้ส่งออก สร้างกุญแจก่อน
+tool,m_five,"Your sentence is too short to protect an exported list. Make it at least 5 words or 20 letters, then export.",ประโยคของคุณสั้นเกินกว่าจะปกป้องรายการที่ส่งออก ทำให้ยาวอย่างน้อย 5 คำหรือ 20 ตัวอักษร แล้วจึงส่งออก
+tool,m_hintWord,The label repeats a word from your sentence. Choose different words.,ชื่อนี้ซ้ำกับคำในประโยคของคุณ เลือกคำอื่น
+tool,m_loaded,Locked lists found: {0}. Type a list’s sentence to open it.,พบรายการที่ล็อก: {0} พิมพ์ประโยคของรายการเพื่อเปิด
+tool,m_loadNone,No new list was found in it.,ไม่พบรายการใหม่ในนั้น
+tool,m_loadBad,That is not a 1keygen code or keys file.,นั่นไม่ใช่โค้ด 1keygen หรือไฟล์กุญแจ
+tool,nsD,"Use this if someone may know your sentence, or you want a better one. Nothing is removed.",ใช้เมื่ออาจมีคนรู้ประโยคของคุณ หรือคุณอยากได้ประโยคที่ดีกว่า ไม่มีสิ่งใดถูกลบ
+tool,ns0L,Your current sentence,ประโยคปัจจุบันของคุณ
+tool,ns1L,Your new sentence,ประโยคใหม่ของคุณ
+tool,ns2L,Your new sentence again,ประโยคใหม่ของคุณอีกครั้ง
+tool,nsNextT,What happens next,สิ่งที่จะเกิดขึ้นต่อไป
+tool,nsN1,"Your key names are copied into a new list, locked with the new sentence.",ชื่อกุญแจของคุณจะถูกคัดลอกไปยังรายการใหม่ที่ล็อกด้วยประโยคใหม่
+tool,nsN2,Each key is marked until you change it at its account.,กุญแจแต่ละดอกจะถูกทำเครื่องหมายไว้จนกว่าคุณจะเปลี่ยนมันที่บัญชี
+tool,nsN3,Your old list stays in your QR code. It opens with your old sentence.,รายการเก่ายังอยู่ในคิวอาร์โค้ดของคุณ เปิดได้ด้วยประโยคเก่า
+tool,nsForgotT,Forgot your current sentence?,ลืมประโยคปัจจุบันหรือ
+tool,nsForgotD,"Close this, type a new sentence on the first screen and choose Start a new list. Your old list stays, still locked, in case you remember.",ปิดหน้านี้ พิมพ์ประโยคใหม่ในหน้าจอแรก แล้วเลือก เริ่มรายการใหม่ รายการเก่ายังอยู่ ยังล็อกอยู่ เผื่อคุณนึกออก
+tool,nsDo,Make my new list,สร้างรายการใหม่ของฉัน
+tool,m_nsNoList,Open your list first: type your current sentence on the first screen and make at least one key.,เปิดรายการของคุณก่อน: พิมพ์ประโยคปัจจุบันในหน้าจอแรกและสร้างกุญแจอย่างน้อยหนึ่งดอก
+tool,m_nsCur,That is not the sentence you opened this list with.,นั่นไม่ใช่ประโยคที่คุณใช้เปิดรายการนี้
+tool,m_nsSame,The new sentence is the same as the current one.,ประโยคใหม่เหมือนกับประโยคปัจจุบัน
+tool,m_nsFive,Make the new sentence at least 5 words or 20 letters.,ทำให้ประโยคใหม่ยาวอย่างน้อย 5 คำหรือ 20 ตัวอักษร
+tool,m_nsDone,Your new list is ready. Change each marked key at its account.,รายการใหม่ของคุณพร้อมแล้ว เปลี่ยนกุญแจที่ทำเครื่องหมายไว้แต่ละดอกที่บัญชีของมัน
+tool,m_nsExists,That sentence already opens a list in your QR code.,ประโยคนั้นเปิดรายการหนึ่งในคิวอาร์โค้ดของคุณอยู่แล้ว
+tool,c_stored,A key I was given,กุญแจที่ฉันได้รับมา
+tool,c_stored_d,"Recovery codes, a bank PIN, a Wi-Fi password",รหัสกู้คืน PIN ธนาคาร รหัสผ่าน Wi-Fi
+tool,q3_stored,Add a recovery key or a key you were given,เพิ่มคีย์กู้คืนหรือกุญแจที่คุณได้รับมา
+tool,mk_stored,Add to my list,เพิ่มลงในรายการของฉัน
+tool,r_stored,Your stored key,กุญแจที่คุณเก็บไว้
+tool,stTitleL,Title,ชื่อเรื่อง
+tool,stTitleP,e.g. home wifi,เช่น wifi บ้าน
+tool,stKeyL,The key,กุญแจ
+tool,stKeyN,Typed or pasted by you. The tool does not make or change it.,คุณพิมพ์หรือวางเอง เครื่องมือไม่ได้สร้างหรือเปลี่ยนแปลงมัน
+tool,stWarn,"This key is stored, not made. It is kept inside your list, locked with your sentence. It exists only in the QR code you export: if you lose that, this key is gone. Export your list after adding it.",กุญแจนี้ถูกเก็บไว้ ไม่ได้ถูกสร้าง มันอยู่ในรายการของคุณ ล็อกด้วยประโยคของคุณ มันมีอยู่เฉพาะในคิวอาร์โค้ดที่คุณส่งออก หากทำหาย กุญแจนี้ก็หายไปด้วย ส่งออกรายการของคุณหลังจากเพิ่มมัน
+tool,m_stTitle,Give the key a title.,ตั้งชื่อเรื่องให้กุญแจ
+tool,m_stKey,Type or paste the key.,พิมพ์หรือวางกุญแจ
+tool,m_stVer,"The key number must be a whole number, 1 or more.",หมายเลขกุญแจต้องเป็นจำนวนเต็ม 1 ขึ้นไป
+tool,i_stored,Stored in your list exactly as you typed it. It does not depend on your sentence.,เก็บไว้ในรายการของคุณตรงตามที่คุณพิมพ์ ไม่ขึ้นกับประโยคของคุณ
+tool,addedOn,added {0},เพิ่มเมื่อ {0}
+tool,grpMade,"Keys we regenerate, never stored",กุญแจที่เราสร้างใหม่ ไม่เคยถูกเก็บ
+tool,grpStored,Recovery keys and keys you were given,คีย์กู้คืนและกุญแจที่คุณได้รับมา
+tool,unsavedStored,"Keys you added are not exported yet. Export your list, or they are lost when you close this page.",กุญแจที่คุณเพิ่มยังไม่ได้ส่งออก ส่งออกรายการของคุณ มิฉะนั้นจะหายเมื่อปิดหน้านี้
+tool,symNote,Tap a symbol to add or remove it.,แตะสัญลักษณ์เพื่อเพิ่มหรือเอาออก
+tool,m_symNone,"Choose at least one symbol, or turn symbols off.",เลือกอย่างน้อยหนึ่งสัญลักษณ์ หรือปิดการใช้สัญลักษณ์
+tool,grpNote,Shown in groups of four for easy reading. The gaps are not part of the key.,แสดงเป็นกลุ่มละสี่ตัวเพื่อให้อ่านง่าย ช่องว่างไม่ใช่ส่วนหนึ่งของกุญแจ
+tool,replB,Regenerate,สร้างใหม่
+tool,replQ,"Make a new key? Use this when the key leaked, expired or must be changed. You will then change it at the account.",สร้างกุญแจใหม่หรือไม่ ใช้เมื่อกุญแจรั่ว หมดอายุ หรือต้องเปลี่ยน จากนั้นคุณจะไปเปลี่ยนที่บัญชี
+tool,replDo,Make a new key,สร้างกุญแจใหม่
+tool,cancel,Cancel,ยกเลิก
+tool,archT,Archived keys ({0}),กุญแจที่เก็บถาวร ({0})
+tool,archDel,Delete all archived,ลบที่เก็บถาวรทั้งหมด
+tool,archDelSure,Press again to delete all archived keys,กดอีกครั้งเพื่อลบกุญแจที่เก็บถาวรทั้งหมด
+tool,selGo,Select,เลือก
+tool,selCount,{0} of {1} chosen,เลือกแล้ว {0} จาก {1}
+tool,selAll,Choose all,เลือกทั้งหมด
+tool,selNote,Deleting removes a name and its history from your list.,การลบจะเอาชื่อและประวัติของมันออกจากรายการของคุณ
+tool,selDo,Delete,ลบ
+tool,selSure,Sure? Delete {0},แน่ใจหรือไม่ ลบ {0}
+tool,m_selDone,Deleted from your list: {0}.,ลบออกจากรายการของคุณแล้ว: {0}
+tool,m_hintNeed,Give this list a label or a hint before you export.,ตั้งชื่อหรือคำใบ้ให้รายการนี้ก่อนส่งออก
+tool,modIf,Modify key settings if refused,แก้การตั้งค่ากุญแจหากถูกปฏิเสธ
+tool,saveLong,Export my list,ส่งออกรายการของฉัน
+tool,myKeysB,My keys,กุญแจของฉัน
+tool,stUnsaved,Not exported yet,ยังไม่ได้ส่งออก
+tool,stSaved,Exported. Keep it somewhere safe.,ส่งออกแล้ว เก็บไว้ในที่ปลอดภัย
+tool,stCopy,Your exported list is up to date.,รายการที่คุณส่งออกเป็นปัจจุบันแล้ว
+tool,haveCopy,Open my QR code,เปิดคิวอาร์โค้ดของฉัน
+tool,saveKey,Add to keys list,เพิ่มลงในรายการกุญแจ
+tool,m_kept,Added to your list: {0}.,เพิ่มลงในรายการของคุณแล้ว: {0}
+tool,stChanged,Changes not exported yet,การเปลี่ยนแปลงยังไม่ได้ส่งออก
+tool,langA,Language,ภาษา
+tool,pmodeL,Pattern style,ลักษณะรูปแบบ
+tool,pEasy,Easy,ง่าย
+tool,pComplex,Complex,ซับซ้อน
+tool,pmodeN,"Easy: neighbouring dots only, and lines never cross. Complex: any move the phone allows.",ง่าย: เฉพาะจุดที่อยู่ติดกัน และเส้นไม่ตัดกัน ซับซ้อน: ทุกการลากที่โทรศัพท์ยอมให้ทำ
+tool,fileSaved,exported {0},ส่งออกเมื่อ {0}
+tool,m_savedSame,Exported to {0}.,ส่งออกไปที่ {0} แล้ว
+tool,m_savedDl,"Exported as {0} in your downloads. If an older file with this name is there, keep this new one.",ส่งออกเป็น {0} ในโฟลเดอร์ดาวน์โหลดของคุณ หากมีไฟล์เก่าชื่อเดียวกัน ให้เก็บไฟล์ใหม่นี้
+tool,selShow,Show,แสดง
+tool,m_showSkip,{0} of the chosen keys are still to be changed. Open them one at a time.,{0} ดอกจากที่เลือกยังต้องเปลี่ยน เปิดทีละดอก
+tool,rowSet,Settings,การตั้งค่า
+tool,rowNew,Regenerate,สร้างใหม่
+tool,rowDel,Delete,ลบ
+tool,rowDelSure,Delete it?,ลบหรือไม่
+tool,rowMore,History and details,ประวัติและรายละเอียด
+tool,rowShow,Show or hide this key,แสดงหรือซ่อนกุญแจนี้
+tool,rowMaking,Making your key…,กำลังสร้างกุญแจของคุณ…
+tool,m_newV,A new key was made for {0}. Now change it at the account. The old key is in its history.,สร้างกุญแจใหม่ให้ {0} แล้ว ตอนนี้ไปเปลี่ยนที่บัญชี กุญแจเก่าอยู่ในประวัติของมัน
+tool,pasteLink,I have it as text,ฉันมีเป็นข้อความ
+tool,pasteL,Paste your text code or link,วางโค้ดข้อความหรือลิงก์ของคุณ
+tool,pasteDo,Open,เปิด
+tool,m_codeLine,Line {0} of the text code has a mistake. Check that line and try again.,บรรทัดที่ {0} ของโค้ดข้อความมีข้อผิดพลาด ตรวจบรรทัดนั้นแล้วลองอีกครั้ง
+tool,m_codeCut,This code is incomplete or was changed. Scan it or copy it again.,โค้ดนี้ไม่ครบหรือถูกเปลี่ยน สแกนหรือคัดลอกใหม่
+tool,m_oldBrowser,This browser is too old to open this list. Use a current browser.,เบราว์เซอร์นี้เก่าเกินกว่าจะเปิดรายการนี้ ใช้เบราว์เซอร์รุ่นปัจจุบัน
+tool,svNext,Generate my QR code,สร้างคิวอาร์โค้ดของฉัน
+tool,svPrint,Print,พิมพ์
+tool,svText,Copy as text,คัดลอกเป็นข้อความ
+tool,svFile,Export as a keys file (for the offline tool),ส่งออกเป็นไฟล์กุญแจ (สำหรับเครื่องมือออฟไลน์)
+tool,svInfo,"This QR code holds your locked lists ({0}). Point a phone camera at it, or choose the exported file under “Open my QR code”.",คิวอาร์โค้ดนี้เก็บรายการที่ล็อกของคุณ ({0}) หันกล้องโทรศัพท์ไปที่มัน หรือเลือกไฟล์ที่ส่งออกใน “เปิดคิวอาร์โค้ดของฉัน”
+tool,svBig,The QR code exceeds the supported limit.,คิวอาร์โค้ดเกินขีดจำกัดที่รองรับ
+tool,m_svImg,Exported as {0} in your downloads.,ส่งออกเป็น {0} ในโฟลเดอร์ดาวน์โหลดของคุณ
+tool,m_svText,"Text code copied. Paste it somewhere you keep, such as a note or an email to yourself.",คัดลอกโค้ดข้อความแล้ว วางไว้ในที่ที่คุณเก็บไว้ เช่น โน้ตหรืออีเมลถึงตัวเอง
+tool,m_svNoCopy,This browser did not allow copying. Use Export as file instead.,เบราว์เซอร์นี้ไม่อนุญาตให้คัดลอก ใช้ ส่งออกเป็นไฟล์ แทน
+tool,svPaper,a printed page,หน้าที่พิมพ์
+tool,svTextName,a text code,โค้ดข้อความ
+tool,svAlt,Your code as a QR code,โค้ดของคุณในรูปคิวอาร์โค้ด
+tool,pgTitle,My 1keygen code,โค้ด 1keygen ของฉัน
+tool,pg1,"Point a phone camera at this QR code, or open this file at 1keygen.com.",หันกล้องโทรศัพท์ไปที่คิวอาร์โค้ดนี้ หรือเปิดไฟล์นี้ที่ 1keygen.com
+tool,pg2,Then type your sentence. Without your sentence this page is useless to anyone.,จากนั้นพิมพ์ประโยคของคุณ หากไม่มีประโยคของคุณ หน้านี้ไม่มีประโยชน์กับใครเลย
+tool,pgDate,Exported {0},ส่งออกเมื่อ {0}
+tool,pgLists,Lists: {0},รายการ: {0}
+tool,pgFoot,A public tool from AMADSYS,เครื่องมือสาธารณะจาก AMADSYS
+tool,svExport,Export as file,ส่งออกเป็นไฟล์
+tool,svMore,Other ways to keep it,วิธีอื่นในการเก็บรักษา
+tool,svWhy,Why?,ทำไม
+tool,svTip,"One QR code holds about 2,100 characters of locked data, and recovery keys take most of it. This list is larger. Export it as a file instead: a file has no size limit and opens the same way, under “Open my QR code”.","คิวอาร์โค้ดหนึ่งอันเก็บข้อมูลที่ล็อกได้ราว 2,100 อักขระ และคีย์กู้คืนใช้พื้นที่ส่วนใหญ่ รายการนี้ใหญ่กว่านั้น ให้ส่งออกเป็นไฟล์แทน: ไฟล์ไม่จำกัดขนาดและเปิดได้ด้วยวิธีเดียวกัน ใน “เปิดคิวอาร์โค้ดของฉัน”"
+tool,svOnly,This QR code holds this list only ({0}). Your lists together exceed one QR code: open each list and export its own.,คิวอาร์โค้ดนี้เก็บเฉพาะรายการนี้ ({0}) รายการทั้งหมดของคุณรวมกันเกินหนึ่งคิวอาร์โค้ด: เปิดแต่ละรายการแล้วส่งออกของมันเอง
+tool,savedOn,exported {0},ส่งออกเมื่อ {0}
+tool,regen,Regenerate,สร้างใหม่
+tool,picsAdd,Three pictures · optional,สามภาพ · ไม่บังคับ
+tool,picsChange,Change,เปลี่ยน
+tool,picsOff,Remove,เอาออก
+tool,picsEye,Show or hide my pictures,แสดงหรือซ่อนภาพของฉัน
+tool,pics_who,Who,ใคร
+tool,pics_what,What,อะไร
+tool,pics_where,Where,ที่ไหน
+tool,picsQ_who,Who?,ใคร
+tool,picsQ_what,What?,อะไร
+tool,picsQ_where,Where?,ที่ไหน
+tool,picsSubNew,"An optional extra beside your sentence. Tap the same three pictures, in the same order, every time. They are never stored.",ส่วนเสริมที่ไม่บังคับ ใช้คู่กับประโยคของคุณ แตะสามภาพเดิม ตามลำดับเดิม ทุกครั้ง ภาพไม่เคยถูกเก็บ
+tool,picsSubOpen,This list uses three pictures after your sentence. Tap them in order.,รายการนี้ใช้สามภาพต่อจากประโยคของคุณ แตะตามลำดับ
+tool,picsMove,"The pictures change places every time, so look for the picture, not where it sits.",ภาพสลับตำแหน่งทุกครั้ง จึงให้มองหาภาพ ไม่ใช่ตำแหน่ง
+tool,picsWarn,"Make a little story of them, such as “the falcon flies a kite on the mountain”. If you forget them, the keys made with them cannot be made again. Nobody can recover them, including us.",แต่งเป็นเรื่องสั้น ๆ เช่น “เหยี่ยวเล่นว่าวบนภูเขา” หากคุณลืมภาพ กุญแจที่สร้างด้วยภาพเหล่านั้นจะสร้างซ้ำไม่ได้ ไม่มีใครกู้คืนได้ รวมถึงเราด้วย
+tool,m_picsSet,"Three pictures chosen. Press the eye to see them, then Next.",เลือกสามภาพแล้ว กดรูปดวงตาเพื่อดู แล้วกด ถัดไป
+tool,m_nomatchPics,"This sentence with these pictures does not open any list here. Check the sentence and the pictures, or start a new list.",ประโยคนี้กับภาพเหล่านี้เปิดรายการใดที่นี่ไม่ได้ ตรวจประโยคและภาพ หรือเริ่มรายการใหม่
+tool,hintPics,three pictures,สามภาพ
+tool,picsEnter,Tap my three pictures,แตะสามภาพของฉัน
+tool,hintPh,"e.g. Work, Family",เช่น งาน ครอบครัว
+tool,svNote,Locked with your sentence. A forgotten sentence cannot be recovered by anyone.,ล็อกด้วยประโยคของคุณ ประโยคที่ลืมแล้วไม่มีใครกู้คืนได้
+tool,rowUndo,Undo,เลิกทำ
+tool,m_undone,Back to the previous key for {0}.,กลับไปใช้กุญแจก่อนหน้าของ {0} แล้ว
+tool,s1w,"If you forget your sentence, nobody can recover it, including us.",หากคุณลืมประโยคของคุณ ไม่มีใครกู้คืนได้ รวมถึงเราด้วย
+tool,helpMark,?,?
+tool,part1,Type sentence,พิมพ์ประโยค
+tool,part2,Add keys,เพิ่มกุญแจ
+tool,part3,Export list,ส่งออกรายการ
+tool,inclN,Keys included: {0},กุญแจที่รวมอยู่: {0}
+tool,inclLists,Locked lists included: {0},รายการที่ล็อกซึ่งรวมอยู่: {0}
+tool,inclMade,Made from your sentence: only the name is included,สร้างจากประโยคของคุณ: รวมเฉพาะชื่อ
+tool,inclKept,"Keys you were given: included, locked",กุญแจที่คุณได้รับมา: รวมอยู่และล็อกไว้
+tool,inclOther,Other locked lists exported with it: {0},รายการที่ล็อกอื่นซึ่งส่งออกไปด้วย: {0}
+tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,คำแปลนี้จัดทำโดย AI และอาจต้องแก้ไขในบางจุด คุณสลับเป็นภาษาอังกฤษได้จากเมนูภาษา
+landing,cand,Release candidate for review. Not the public release yet.,รุ่นทดสอบก่อนเผยแพร่ สำหรับตรวจทาน ยังไม่ใช่รุ่นสาธารณะ
+landing,navHow,How it works,วิธีการทำงาน
+landing,navCheck,Check it yourself,ตรวจสอบด้วยตัวเอง
+landing,themeAria,Switch between light and dark,สลับระหว่างสว่างและมืด
+landing,langA,Language,ภาษา
+landing,h1a,One sentence.,ประโยคเดียว
+landing,h1b,Every key.,กุญแจทุกดอก
+landing,lead,"Remember one sentence. Open this site on any device, at any time, and get any password, PIN or recovery key back.",จำประโยคเดียว เปิดเว็บไซต์นี้บนอุปกรณ์ใดก็ได้ เมื่อไรก็ได้ แล้วเอารหัสผ่าน PIN หรือคีย์กู้คืนใดก็ได้กลับมา
+landing,open,Open the tool,เปิดเครื่องมือ
+landing,facts,Sends nothing. No account. Nothing to install.,ไม่ส่งข้อมูลใด ๆ ไม่ต้องมีบัญชี ไม่ต้องติดตั้ง
+landing,demoCap,Example,ตัวอย่าง
+landing,demoSen,Your sentence,ประโยคของคุณ
+landing,demoName,PIN for: bank card,PIN สำหรับ: บัตรธนาคาร
+landing,demoNote,The same sentence and name always give the same PIN.,ประโยคเดิมและชื่อเดิมให้ PIN เดิมเสมอ
+landing,howT,How it works,วิธีการทำงาน
+landing,howS,"Three steps, and no account.",สามขั้นตอน และไม่ต้องมีบัญชี
+landing,s1T,Type your sentence,พิมพ์ประโยคของคุณ
+landing,s1,"A small private memory, in your own language. It never leaves your device.",ความทรงจำส่วนตัวเล็ก ๆ ในภาษาของคุณเอง มันไม่เคยออกจากอุปกรณ์ของคุณ
+landing,s2T,Add the keys you need,เพิ่มกุญแจที่คุณต้องการ
+landing,s2,"A password, a PIN, a phone pattern, a vault key or a disk key. Name each after the thing itself. The same sentence and name always make the same key.",รหัสผ่าน PIN รูปแบบปลดล็อกโทรศัพท์ กุญแจตู้นิรภัย หรือกุญแจดิสก์ ตั้งชื่อแต่ละดอกตามสิ่งนั้นเอง ประโยคเดิมและชื่อเดิมสร้างกุญแจเดิมเสมอ
+landing,s3T,Export one QR code,ส่งออกคิวอาร์โค้ดเดียว
+landing,s3,"It holds your list of names and any recovery keys you were given, locked with your sentence. Next time, scan it and type your sentence.",มันเก็บรายการชื่อของคุณและคีย์กู้คืนที่คุณได้รับมา ล็อกด้วยประโยคของคุณ ครั้งหน้าให้สแกนแล้วพิมพ์ประโยคของคุณ
+landing,halfT,One half you remember. The other you can leave anywhere.,ครึ่งหนึ่งคุณจำไว้ อีกครึ่งคุณวางไว้ที่ไหนก็ได้
+landing,halfS,Nothing is kept by this site.,เว็บไซต์นี้ไม่เก็บสิ่งใดไว้
+landing,half1K,Your half,ครึ่งของคุณ
+landing,half1T,Your sentence,ประโยคของคุณ
+landing,half1,"Only in your head. It is never written down, never stored and never sent. It makes your passwords and PINs again every time, the same on every device.",อยู่ในหัวคุณเท่านั้น ไม่เคยถูกจด ไม่เคยถูกเก็บ และไม่เคยถูกส่ง มันสร้างรหัสผ่านและ PIN ของคุณขึ้นใหม่ทุกครั้ง เหมือนกันบนทุกอุปกรณ์
+landing,half2K,The other half,อีกครึ่งหนึ่ง
+landing,half2T,Your QR code,คิวอาร์โค้ดของคุณ
+landing,half2,"One image that holds your list of names and any recovery keys you were given, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.",ภาพเดียวที่เก็บรายการชื่อของคุณและคีย์กู้คืนที่คุณได้รับมา ล็อกด้วยประโยคของคุณ พิมพ์ออกมา เก็บไฟล์ไว้ หรือส่งอีเมลถึงตัวเอง: หากไม่มีประโยคของคุณ มันไม่มีประโยชน์กับใครเลย สแกนด้วยกล้องโทรศัพท์เพื่อเปิด
+landing,picsT,Optional: three pictures.,ไม่บังคับ: สามภาพ
+landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and never stored.",แตะ ใคร อะไร และที่ไหน ตามลำดับของคุณเอง เป็นส่วนเสริมคู่กับประโยค จำง่าย เหมือนกันในทุกภาษา และไม่เคยถูกเก็บ
+landing,famT,Sound familiar?,ฟังดูคุ้นไหม
+landing,famS,The situations 1keygen is for.,สถานการณ์ที่ 1keygen สร้างมาเพื่อช่วย
+landing,f1T,“I forgot it again.”,“ฉันลืมอีกแล้ว”
+landing,f1,"No reset emails. Type your sentence and the site’s name, and the same password comes back.",ไม่ต้องมีอีเมลรีเซ็ต พิมพ์ประโยคของคุณและชื่อเว็บไซต์ แล้วรหัสผ่านเดิมก็กลับมา
+landing,f2T,“I use one password everywhere.”,“ฉันใช้รหัสผ่านเดียวทุกที่”
+landing,f2,"Every site gets its own strong password, and you still remember only one thing.",ทุกเว็บไซต์ได้รหัสผ่านที่แข็งแรงของตัวเอง และคุณยังจำเพียงสิ่งเดียว
+landing,f3T,“My phone died.”,“โทรศัพท์ฉันพัง”
+landing,f3,"Recovery codes and other keys you were given are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.",รหัสกู้คืนและกุญแจอื่นที่คุณได้รับมาถูกเก็บแบบล็อกไว้ในภาพเดียวที่พิมพ์ได้ สแกนด้วยโทรศัพท์เครื่องใดก็ได้ พิมพ์ประโยคของคุณ แล้วทุกอย่างก็กลับมา
+landing,f4T,“The site makes me change it.”,“เว็บไซต์บังคับให้ฉันเปลี่ยน”
+landing,f4,Press Regenerate and you have a new one. Your list remembers which one is current.,กด สร้างใหม่ แล้วคุณก็ได้อันใหม่ รายการของคุณจำไว้ว่าอันไหนเป็นปัจจุบัน
+landing,f5T,“I already have a password manager.”,“ฉันมีตัวจัดการรหัสผ่านอยู่แล้ว”
+landing,f5,"Good. Use 1keygen for the keys it cannot keep: your phone’s PIN, your computer’s login, your disk’s recovery key and the manager’s own master password.",ดีแล้ว ใช้ 1keygen กับกุญแจที่มันเก็บไม่ได้: PIN ของโทรศัพท์ การเข้าสู่ระบบคอมพิวเตอร์ คีย์กู้คืนของดิสก์ และรหัสผ่านหลักของตัวจัดการเอง
+landing,f6T,"“Work, family and me.”",“งาน ครอบครัว และตัวฉัน”
+landing,f6,Keep separate lists. Each one has its own sentence and its own keys.,แยกรายการกัน แต่ละรายการมีประโยคและกุญแจของตัวเอง
+landing,knowT,Know this before you start,ควรรู้เรื่องนี้ก่อนเริ่ม
+landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",หากคุณลืมประโยค กุญแจทุกดอกที่สร้างจากมันจะหายไป ไม่มีใครกู้คืนได้ รวมถึงเราด้วย
+landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.",ใครก็ตามที่รู้ประโยคของคุณสร้างกุญแจของคุณได้ทุกดอก อย่าพิมพ์มันลงในแชต อีเมล หรือโน้ต
+landing,k3,Use a different sentence for disks than for passwords.,ใช้ประโยคสำหรับดิสก์ที่ต่างจากประโยคสำหรับรหัสผ่าน
+landing,chkT,Check it yourself,ตรวจสอบด้วยตัวเอง
+landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.",เครื่องมือนี้เป็นไฟล์เดียวที่อ่านได้ ใช้งานได้โดยไม่ต้องมีอินเทอร์เน็ตเลย และคุณตรวจได้ว่าสำเนาที่ได้รับเป็นฉบับที่เราเผยแพร่
+landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 ของไฟล์เครื่องมือ (1keygen.html)
+landing,c1,Download the tool file (1keygen.html).,ดาวน์โหลดไฟล์เครื่องมือ (1keygen.html)
+landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,คำนวณ SHA-256 ของไฟล์ที่ดาวน์โหลด แล้วเทียบกับลายนิ้วมือด้านบน
+landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",ในเมนู เครื่องมือ ภายในเครื่องมือ เลือก “ตรวจสอบสำเนานี้”: มันสร้างกุญแจทดสอบสาธารณะ 12 ดอกแล้วเปรียบเทียบ
+landing,later,The offline version and the written method will be published on GitHub with the public release.,รุ่นออฟไลน์และเอกสารอธิบายวิธีจะเผยแพร่บน GitHub พร้อมกับรุ่นสาธารณะ
+landing,by,A public tool from,เครื่องมือสาธารณะจาก
+landing,method,"Method 1.0. The same inputs always give the same key, on any device.",วิธี 1.0 ข้อมูลนำเข้าเดิมให้กุญแจเดิมเสมอ บนทุกอุปกรณ์
+landing,vid1T,"Why 1keygen, in 30 seconds",ทำไมต้อง 1keygen ใน 30 วินาที
+landing,vid2T,"Watch it used, step by step · 90 seconds",ดูวิธีใช้ทีละขั้นตอน · 90 วินาที
+landing,vidPlay,Play the video,เล่นวิดีโอ
+landing,vidOpen,Watch on YouTube,ดูบน YouTube
+landing,priv,No cookies and no tracking script in the tool.,เครื่องมือนี้ไม่มีคุกกี้และไม่มีสคริปต์ติดตาม
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,คำแปลนี้จัดทำโดย AI และอาจต้องแก้ไขในบางจุด คุณสลับเป็นภาษาอังกฤษได้จากเมนูภาษา

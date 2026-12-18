@@ -1,0 +1,395 @@
+﻿where,key,English,fr
+tool,tag,Strong keys from one sentence only you know. Works offline. Sends nothing.,Des clés solides à partir d’une phrase que vous seul connaissez. Fonctionne hors ligne. N’envoie rien.
+tool,show,Show what I type,Afficher ce que je tape
+tool,again,Type it again (when you create a new key),Tapez-la encore (quand vous créez une nouvelle clé)
+tool,s1n,"Write it in your own language. Only letters and numbers count: capitals, spaces and punctuation make no difference.","Écrivez-la dans votre propre langue. Seuls les lettres et les chiffres comptent : les majuscules, les espaces et la ponctuation ne changent rien."
+tool,s1b,"First time: generate one key here and on a second device, and check that they match. Keyboards can differ.","La première fois : générez une clé ici et sur un second appareil, et vérifiez qu’elles sont identiques. Les claviers peuvent différer."
+tool,s2,What do you need?,De quoi avez-vous besoin ?
+tool,c_password,Password,Mot de passe
+tool,c_password_d,"Email, websites and apps","E-mail, sites web et applications"
+tool,c_pin,PIN,Code PIN
+tool,c_pin_d,"Bank, card or phone code","Code de banque, de carte ou de téléphone"
+tool,c_pattern,Pattern,Schéma
+tool,c_pattern_d,Swipe lock for a phone,Verrouillage par glissement d’un téléphone
+tool,c_vault,Vault,Coffre
+tool,c_vault_d,Password manager master key,Clé maîtresse d’un gestionnaire de mots de passe
+tool,c_disk,Disk,Disque
+tool,c_disk_d,BitLocker recovery key,Clé de récupération BitLocker
+tool,c_dev,Developer,Développeur
+tool,c_dev_d,Hex or Base64 secret,Secret en Hex ou Base64
+tool,n_password,Website or app name,Nom du site web ou de l’application
+tool,n_vault,Password manager name,Nom du gestionnaire de mots de passe
+tool,n_pin,What the PIN is for,À quoi sert ce code PIN
+tool,n_pattern,Which phone,Quel téléphone
+tool,n_dev,System or service name,Nom du système ou du service
+tool,p_password,e.g. gmail,p. ex. gmail
+tool,p_vault,e.g. keepass,p. ex. keepass
+tool,p_pin,e.g. bank card,p. ex. carte bancaire
+tool,p_pattern,e.g. my phone,p. ex. mon téléphone
+tool,p_dev,e.g. api server,p. ex. serveur api
+tool,len,Number of characters (8 to 256),Nombre de caractères (8 à 256)
+tool,sym,Add symbols (for sites that demand them),Ajouter des symboles (pour les sites qui les exigent)
+tool,digitsL,Number of digits,Nombre de chiffres
+tool,dotsL,Number of dots,Nombre de points
+tool,fmt,Format,Format
+tool,bytes,Key size in bytes (16 to 256),Taille de la clé en octets (16 à 256)
+tool,diskWarn,"Use a different sentence for disks than for passwords. If an app ever leaks a password, an attacker can use it to guess that sentence offline.","Utilisez pour les disques une autre phrase que pour les mots de passe. Si une application laisse un jour fuiter un mot de passe, un attaquant peut s’en servir pour deviner cette phrase hors ligne."
+tool,devType,Drive type,Type de lecteur
+tool,internal,Internal,Interne
+tool,external,External,Externe
+tool,machine,Computer name,Nom de l’ordinateur
+tool,letter,Drive letter,Lettre du lecteur
+tool,label,Drive label,Nom du lecteur
+tool,hintInt,"Use the letter the drive has now. If Windows changes the letter later, keep typing the original one here.","Utilisez la lettre que le lecteur porte maintenant. Si Windows la change plus tard, continuez à taper ici la lettre d’origine."
+tool,hintExt,"Drive label is the name shown for the drive in File Explorer. Type it the same way every time, even if you rename the drive later.","Le nom du lecteur est celui affiché dans l’Explorateur de fichiers. Tapez-le toujours de la même façon, même si vous renommez le lecteur plus tard."
+tool,go,Generate,Générer
+tool,r_password,Your password,Votre mot de passe
+tool,r_vault,Your vault key,Votre clé de coffre
+tool,r_pin,Your PIN,Votre code PIN
+tool,r_pattern,Your pattern,Votre schéma
+tool,r_dev,Your key,Votre clé
+tool,r_disk,Your BitLocker recovery key,Votre clé de récupération BitLocker
+tool,patNote,"Start at the dot with the dark ring and follow the numbers. Dots are numbered 1 to 9, left to right, top to bottom.","Commencez au point entouré d’un anneau sombre et suivez les numéros. Les points sont numérotés de 1 à 9, de gauche à droite et de haut en bas."
+tool,ariaPat,Phone pattern,Schéma du téléphone
+tool,replay,Show the pattern again,Montrer le schéma à nouveau
+tool,copy,Copy,Copier
+tool,copied,Copied,Copié
+tool,copyNA,Copy not available here,Copie impossible ici
+tool,copyBlocked,Copy blocked by browser,Copie bloquée par le navigateur
+tool,cmdTitle,Commands to run in PowerShell (as Administrator),Commandes à exécuter dans PowerShell (en tant qu’administrateur)
+tool,cLetter,Drive letter in Windows now,Lettre du lecteur dans Windows actuellement
+tool,cState,Drive is now,Le lecteur est actuellement
+tool,notEnc,Not encrypted,Non chiffré
+tool,enc,Already encrypted,Déjà chiffré
+tool,cSpace,Encrypt,Chiffrer
+tool,whole,Whole drive (slower),Tout le lecteur (plus lent)
+tool,used,Used space only (faster),L’espace utilisé seulement (plus rapide)
+tool,cOs,This is the drive Windows runs from,C’est le lecteur à partir duquel Windows démarre
+tool,cWarn,"The drive must be unlocked before you run these commands: you can open it in File Explorer, or it is the Windows drive you are signed in to. A locked drive rejects them. Step 0 checks this. If the drive is locked and you have no key or password for it, nothing can open it.","Le lecteur doit être déverrouillé avant d’exécuter ces commandes : vous pouvez l’ouvrir dans l’Explorateur de fichiers, ou c’est le lecteur Windows sur lequel vous êtes connecté. Un lecteur verrouillé les refuse. L’étape 0 le vérifie. Si le lecteur est verrouillé et que vous n’avez ni clé ni mot de passe, rien ne peut l’ouvrir."
+tool,cCopy,Copy commands,Copier les commandes
+tool,cNote,"The commands contain no secret. PowerShell asks for the key when they run, so it stays out of the command history. Before your first drive, generate the same key on a second device and compare by eye.","Les commandes ne contiennent aucun secret. PowerShell demande la clé à l’exécution, elle ne reste donc pas dans l’historique des commandes. Avant votre premier lecteur, générez la même clé sur un second appareil et comparez à l’œil."
+tool,cNoLetter,Enter the drive letter to see the commands.,Saisissez la lettre du lecteur pour voir les commandes.
+tool,foot3,A public tool from,Un outil public de
+tool,m_noSentence,Enter your secret sentence in step 1.,Saisissez votre phrase secrète à l’étape 1.
+tool,m_differ,The two sentence entries differ.,Les deux saisies de la phrase diffèrent.
+tool,m_machine,Enter the computer name (run: hostname).,Saisissez le nom de l’ordinateur (exécutez : hostname).
+tool,m_letter,Enter the drive letter (one letter).,Saisissez la lettre du lecteur (une lettre).
+tool,m_label,Enter the drive label.,Saisissez le nom du lecteur.
+tool,m_ver,The key number must be 1 or higher.,Le numéro de clé doit être 1 ou plus.
+tool,m_name,"Enter a name, so each key is different.","Saisissez un nom, pour que chaque clé soit différente."
+tool,m_range,Enter a number from {0} to {1}.,Saisissez un nombre de {0} à {1}.
+tool,m_weak,"Your sentence is short: {0} words, {1} letters. Make it at least 5 words or 20 letters. Press Next again to use it as it is.","Votre phrase est courte : {0} mots, {1} lettres. Faites-en une d’au moins 5 mots ou 20 lettres. Appuyez encore sur Suivant pour l’utiliser telle quelle."
+tool,m_error,Error: {0},Erreur : {0}
+tool,i_res,Result: {0} characters. ,Résultat : {0} caractères. 
+tool,i_resHy,Result: {0} characters with hyphens. ,Résultat : {0} caractères avec tirets. 
+tool,i_bits,Strength about {0} bits.,Robustesse d’environ {0} bits.
+tool,i_max,Strength about {0} bits (the most this method gives).,Robustesse d’environ {0} bits (le maximum de cette méthode).
+tool,i_pat, Patterns are the weakest lock. Prefer a 6-digit PIN if the phone allows it., Les schémas sont le verrou le plus faible. Préférez un code PIN à 6 chiffres si le téléphone le permet.
+tool,i_pin," Fine where wrong guesses are limited, such as a card or phone."," Convient là où les essais erronés sont limités, comme une carte ou un téléphone."
+tool,i_short, Short: use 16 or more where the system allows., Court : utilisez 16 ou plus là où le système le permet.
+tool,i_disk,"48 digits, the format Windows expects for a BitLocker recovery key.","48 chiffres, le format que Windows attend pour une clé de récupération BitLocker."
+tool,h1,One sentence. Every key.,Une phrase. Toutes vos clés.
+tool,sub,"Remember one sentence. Get any password or PIN back, on any device, whenever you need it.","Retenez une phrase. Retrouvez n’importe quel mot de passe ou code PIN, sur n’importe quel appareil, quand vous en avez besoin."
+tool,back,Back,Retour
+tool,next,Next,Suivant
+tool,sentenceL,Your secret sentence,Votre phrase secrète
+tool,confirmLink,Type it again to be sure,Tapez-la encore pour être sûr
+tool,offline,Works offline. Sends nothing.,Fonctionne hors ligne. N’envoie rien.
+tool,ask2,What do you need a key for?,Pour quoi vous faut-il une clé ?
+tool,q3_password,What is this password for?,À quoi sert ce mot de passe ?
+tool,q3_pin,What is this PIN for?,À quoi sert ce code PIN ?
+tool,q3_pattern,Which phone is this pattern for?,Pour quel téléphone est ce schéma ?
+tool,q3_vault,Which password manager is it for?,Pour quel gestionnaire de mots de passe ?
+tool,q3_dev,Which system is this key for?,Pour quel système est cette clé ?
+tool,q3_disk,Which drive do you want to protect?,Quel lecteur voulez-vous protéger ?
+tool,mk_password,Generate my key,Générer ma clé
+tool,mk_pin,Generate my key,Générer ma clé
+tool,mk_pattern,Generate my key,Générer ma clé
+tool,mk_vault,Generate my key,Générer ma clé
+tool,mk_dev,Generate my key,Générer ma clé
+tool,mk_disk,Generate my key,Générer ma clé
+tool,more,More options,Plus d’options
+tool,verTag,Older key,Ancienne clé
+tool,another,Make another key,Créer une autre clé
+tool,expired,"For your safety, the key and the sentence were cleared after 10 minutes.","Pour votre sécurité, la clé et la phrase ont été effacées après 10 minutes."
+tool,themeAria,Switch between light and dark,Basculer entre clair et sombre
+tool,showAria,Show or hide what I type,Afficher ou masquer ce que je tape
+tool,loading,Making your key,Création de votre clé
+tool,nameHint,"Use the name written on the thing itself: the site’s address, the app’s name, the phone’s model.","Utilisez le nom inscrit sur la chose elle-même : l’adresse du site, le nom de l’application, le modèle du téléphone."
+tool,copyShort,Copy,Copier
+tool,p_machine,e.g. vivobook,p. ex. vivobook
+tool,p_label,e.g. backup1,p. ex. backup1
+tool,cSpaceNote,"Used space only suits a new or empty drive. If the drive held private files before, choose Whole drive, so files you deleted earlier are protected too.","L’espace utilisé seulement convient à un lecteur neuf ou vide. Si le lecteur a contenu des fichiers privés, choisissez Tout le lecteur, afin de protéger aussi les fichiers supprimés auparavant."
+tool,howT,How to make a sentence you will not forget,Comment créer une phrase que vous n’oublierez pas
+tool,how1,Think of a small private memory that nobody else knows.,Pensez à un petit souvenir personnel que personne d’autre ne connaît.
+tool,how2,"Write it as one sentence of five words or more (or at least 20 letters), with details: a colour, a place, a number.","Écrivez-le en une phrase de cinq mots ou plus (ou au moins 20 lettres), avec des détails : une couleur, un lieu, un nombre."
+tool,how3,"Do not use a saying, a verse, a song line, or anything you have posted online.","N’utilisez pas un proverbe, un verset, un vers de chanson, ni rien que vous ayez publié en ligne."
+tool,exL,Example only. Make your own:,Simple exemple. Créez la vôtre :
+tool,ex,my red bike fell near grandma's gate in summer,mon vélo rouge est tombé près du portail de mamie en été
+tool,m_example,"That is the example sentence, and everyone can see it. Make your own.","C’est la phrase d’exemple, et tout le monde peut la voir. Créez la vôtre."
+tool,toolsT,Tools,Outils
+tool,opening,Opening your list,Ouverture de votre liste
+tool,hintsT,{0} lists in your QR code,{0} listes dans votre code QR
+tool,hintsT1,1 list in your QR code,1 liste dans votre code QR
+tool,listStarted,List started {0},Liste commencée le {0}
+tool,m_nomatch,This sentence does not open any list in your QR code. Check your typing first: one different word makes a different sentence.,Cette phrase n’ouvre aucune liste de votre code QR. Vérifiez d’abord votre saisie : un seul mot différent donne une autre phrase.
+tool,startNew,Start a new list with this sentence,Commencer une nouvelle liste avec cette phrase
+tool,startNote,"Starting a new list removes nothing. Older lists stay in your QR code, still locked, and open again with their own sentence.","Commencer une nouvelle liste ne supprime rien. Les listes plus anciennes restent dans votre code QR, toujours verrouillées, et s’ouvrent avec leur propre phrase."
+tool,m_twice,"Type the new sentence again in the second box, then press the button once more.","Tapez encore la nouvelle phrase dans la seconde case, puis appuyez de nouveau sur le bouton."
+tool,m_again,Enter your sentence and press Next.,Saisissez votre phrase et appuyez sur Suivant.
+tool,myKeys,My keys ({0}),Mes clés ({0})
+tool,newKey,New key,Nouvelle clé
+tool,madeOn,made {0},créée le {0}
+tool,stillOld,still on the old sentence,encore sur l’ancienne phrase
+tool,changedOn,changed {0},changée le {0}
+tool,toChange,To change,À changer
+tool,changed,Changed,Changée
+tool,keysNote,Keys in the first group are made again from your sentence each time and are never stored. Your list keeps only their names and settings.,Les clés du premier groupe sont recréées à partir de votre phrase à chaque fois et ne sont jamais stockées. Votre liste ne contient que leurs noms et réglages.
+tool,pendB,"{0} of {1} keys still to change. Change each one at its account, then mark it here.","Encore {0} clés sur {1} à changer. Changez chacune sur son compte, puis cochez-la ici."
+tool,pendNote,Keep your old sentence in mind until every key is changed. Your old list is still in your QR code and opens with the old sentence.,Gardez votre ancienne phrase en tête jusqu’à ce que chaque clé soit changée. Votre ancienne liste est toujours dans votre code QR et s’ouvre avec l’ancienne phrase.
+tool,activeTag,Current key,Clé actuelle
+tool,histT,History,Historique
+tool,active,Current,Actuelle
+tool,del,Delete,Supprimer
+tool,histNote,Tap a date to show that key again. The current key cannot be deleted.,Touchez une date pour afficher de nouveau cette clé. La clé actuelle ne peut pas être supprimée.
+tool,sw1,Sign in with your old key,Connectez-vous avec votre ancienne clé
+tool,sw2,Set your new key there,Définissez-y votre nouvelle clé
+tool,sw3,Tell your list it is done,Indiquez à votre liste que c’est fait
+tool,swOldL,Your old sentence,Votre ancienne phrase
+tool,swShow,Show my old key,Afficher mon ancienne clé
+tool,swOldNote,Made from your old sentence.,Créée à partir de votre ancienne phrase.
+tool,swNote,The tool cannot see your account. The mark is removed only when you confirm.,L’outil ne peut pas voir votre compte. La marque n’est retirée que lorsque vous confirmez.
+tool,swDone,I changed it,Je l’ai changée
+tool,m_oldNo,That sentence does not open an older list in your QR code.,Cette phrase n’ouvre pas de liste plus ancienne dans votre code QR.
+tool,m_marked,Marked as changed.,Marquée comme changée.
+tool,swDisk,"For a drive, add the new key while the drive is unlocked, then remove the old one. Choose Already encrypted below to get both commands.","Pour un lecteur, ajoutez la nouvelle clé pendant que le lecteur est déverrouillé, puis retirez l’ancienne. Choisissez Déjà chiffré ci-dessous pour obtenir les deux commandes."
+tool,tCheckT,Check this copy,Vérifier cette copie
+tool,tCheckD,Runs the method's 12 published test values inside this copy.,Exécute dans cette copie les 12 valeurs de test publiées de la méthode.
+tool,tCheckB,Run the check,Lancer la vérification
+tool,m_checking,Checking {0} of 12,Vérification {0} sur 12
+tool,m_checkOk,12 of 12 test values passed.,12 valeurs de test sur 12 réussies.
+tool,m_checkBad,Only {0} of 12 test values passed. Do not use this copy.,Seulement {0} valeurs de test sur 12 réussies. N’utilisez pas cette copie.
+tool,saveT,Export my list,Exporter ma liste
+tool,tNewT,New sentence,Nouvelle phrase
+tool,tNewD,"Change your sentence, or start again if you forgot it. Nothing is removed: older lists stay in your QR code, still locked.","Changez de phrase, ou recommencez si vous l’avez oubliée. Rien n’est supprimé : les listes plus anciennes restent dans votre code QR, toujours verrouillées."
+tool,tNewB,Use a new sentence,Utiliser une nouvelle phrase
+tool,tFoot,None of these send anything. Your sentence and your keys never leave this device.,Rien de tout cela n’envoie quoi que ce soit. Votre phrase et vos clés ne quittent jamais cet appareil.
+tool,saveD,"One QR code holds your locked list. Next time, scan it and type your sentence.","Un seul code QR contient votre liste verrouillée. La prochaine fois, scannez-le et tapez votre phrase."
+tool,hintL,List label or hint,Nom ou indice de la liste
+tool,hintWarn,Anyone who has the QR code can read this label. Do not use words from your sentence.,Toute personne qui a le code QR peut lire ce nom. N’utilisez pas de mots de votre phrase.
+tool,m_saveNone,There is no list to export yet. Make a key first.,Il n’y a pas encore de liste à exporter. Créez d’abord une clé.
+tool,m_five,"Your sentence is too short to protect an exported list. Make it at least 5 words or 20 letters, then export.","Votre phrase est trop courte pour protéger une liste exportée. Faites-en une d’au moins 5 mots ou 20 lettres, puis exportez."
+tool,m_hintWord,The label repeats a word from your sentence. Choose different words.,Le nom reprend un mot de votre phrase. Choisissez d’autres mots.
+tool,m_loaded,Locked lists found: {0}. Type a list’s sentence to open it.,Listes verrouillées trouvées : {0}. Tapez la phrase d’une liste pour l’ouvrir.
+tool,m_loadNone,No new list was found in it.,Aucune nouvelle liste n’y a été trouvée.
+tool,m_loadBad,That is not a 1keygen code or keys file.,Ce n’est ni un code 1keygen ni un fichier de clés.
+tool,nsD,"Use this if someone may know your sentence, or you want a better one. Nothing is removed.","À utiliser si quelqu’un connaît peut-être votre phrase, ou si vous en voulez une meilleure. Rien n’est supprimé."
+tool,ns0L,Your current sentence,Votre phrase actuelle
+tool,ns1L,Your new sentence,Votre nouvelle phrase
+tool,ns2L,Your new sentence again,Votre nouvelle phrase encore
+tool,nsNextT,What happens next,Ce qui se passe ensuite
+tool,nsN1,"Your key names are copied into a new list, locked with the new sentence.","Les noms de vos clés sont copiés dans une nouvelle liste, verrouillée avec la nouvelle phrase."
+tool,nsN2,Each key is marked until you change it at its account.,Chaque clé reste marquée jusqu’à ce que vous la changiez sur son compte.
+tool,nsN3,Your old list stays in your QR code. It opens with your old sentence.,Votre ancienne liste reste dans votre code QR. Elle s’ouvre avec votre ancienne phrase.
+tool,nsForgotT,Forgot your current sentence?,Phrase actuelle oubliée ?
+tool,nsForgotD,"Close this, type a new sentence on the first screen and choose Start a new list. Your old list stays, still locked, in case you remember.","Fermez ceci, tapez une nouvelle phrase sur le premier écran et choisissez Commencer une nouvelle liste. Votre ancienne liste reste, toujours verrouillée, au cas où vous vous en souviendriez."
+tool,nsDo,Make my new list,Créer ma nouvelle liste
+tool,m_nsNoList,Open your list first: type your current sentence on the first screen and make at least one key.,Ouvrez d’abord votre liste : tapez votre phrase actuelle sur le premier écran et créez au moins une clé.
+tool,m_nsCur,That is not the sentence you opened this list with.,Ce n’est pas la phrase avec laquelle vous avez ouvert cette liste.
+tool,m_nsSame,The new sentence is the same as the current one.,La nouvelle phrase est identique à l’actuelle.
+tool,m_nsFive,Make the new sentence at least 5 words or 20 letters.,La nouvelle phrase doit faire au moins 5 mots ou 20 lettres.
+tool,m_nsDone,Your new list is ready. Change each marked key at its account.,Votre nouvelle liste est prête. Changez chaque clé marquée sur son compte.
+tool,m_nsExists,That sentence already opens a list in your QR code.,Cette phrase ouvre déjà une liste de votre code QR.
+tool,c_stored,A key I was given,Une clé qu’on m’a donnée
+tool,c_stored_d,"Recovery codes, a bank PIN, a Wi-Fi password","Codes de récupération, code PIN bancaire, mot de passe Wi-Fi"
+tool,q3_stored,Add a recovery key or a key you were given,Ajoutez une clé de récupération ou une clé qu’on vous a donnée
+tool,mk_stored,Add to my list,Ajouter à ma liste
+tool,r_stored,Your stored key,Votre clé enregistrée
+tool,stTitleL,Title,Titre
+tool,stTitleP,e.g. home wifi,p. ex. wifi maison
+tool,stKeyL,The key,La clé
+tool,stKeyN,Typed or pasted by you. The tool does not make or change it.,Tapée ou collée par vous. L’outil ne la crée pas et ne la modifie pas.
+tool,stWarn,"This key is stored, not made. It is kept inside your list, locked with your sentence. It exists only in the QR code you export: if you lose that, this key is gone. Export your list after adding it.","Cette clé est enregistrée, pas générée. Elle est conservée dans votre liste, verrouillée avec votre phrase. Elle n’existe que dans le code QR que vous exportez : si vous le perdez, cette clé est perdue. Exportez votre liste après l’avoir ajoutée."
+tool,m_stTitle,Give the key a title.,Donnez un titre à la clé.
+tool,m_stKey,Type or paste the key.,Tapez ou collez la clé.
+tool,m_stVer,"The key number must be a whole number, 1 or more.","Le numéro de clé doit être un nombre entier, 1 ou plus."
+tool,i_stored,Stored in your list exactly as you typed it. It does not depend on your sentence.,Enregistrée dans votre liste exactement comme vous l’avez tapée. Elle ne dépend pas de votre phrase.
+tool,addedOn,added {0},ajoutée le {0}
+tool,grpMade,"Keys we regenerate, never stored","Clés que nous régénérons, jamais stockées"
+tool,grpStored,Recovery keys and keys you were given,Clés de récupération et clés qu’on vous a données
+tool,unsavedStored,"Keys you added are not exported yet. Export your list, or they are lost when you close this page.","Les clés que vous avez ajoutées ne sont pas encore exportées. Exportez votre liste, sinon elles seront perdues à la fermeture de cette page."
+tool,symNote,Tap a symbol to add or remove it.,Touchez un symbole pour l’ajouter ou le retirer.
+tool,m_symNone,"Choose at least one symbol, or turn symbols off.","Choisissez au moins un symbole, ou désactivez les symboles."
+tool,grpNote,Shown in groups of four for easy reading. The gaps are not part of the key.,Affichée par groupes de quatre pour faciliter la lecture. Les espaces ne font pas partie de la clé.
+tool,replB,Regenerate,Régénérer
+tool,replQ,"Make a new key? Use this when the key leaked, expired or must be changed. You will then change it at the account.","Créer une nouvelle clé ? À utiliser quand la clé a fuité, a expiré ou doit être changée. Vous la changerez ensuite sur le compte."
+tool,replDo,Make a new key,Créer une nouvelle clé
+tool,cancel,Cancel,Annuler
+tool,archT,Archived keys ({0}),Clés archivées ({0})
+tool,archDel,Delete all archived,Supprimer toutes les archivées
+tool,archDelSure,Press again to delete all archived keys,Appuyez encore pour supprimer toutes les clés archivées
+tool,selGo,Select,Sélectionner
+tool,selCount,{0} of {1} chosen,{0} sur {1} choisies
+tool,selAll,Choose all,Tout choisir
+tool,selNote,Deleting removes a name and its history from your list.,La suppression retire un nom et son historique de votre liste.
+tool,selDo,Delete,Supprimer
+tool,selSure,Sure? Delete {0},Sûr ? Supprimer {0}
+tool,m_selDone,Deleted from your list: {0}.,Supprimées de votre liste : {0}.
+tool,m_hintNeed,Give this list a label or a hint before you export.,Donnez un nom ou un indice à cette liste avant d’exporter.
+tool,modIf,Modify key settings if refused,Modifier les réglages de la clé si elle est refusée
+tool,saveLong,Export my list,Exporter ma liste
+tool,myKeysB,My keys,Mes clés
+tool,stUnsaved,Not exported yet,Pas encore exportée
+tool,stSaved,Exported. Keep it somewhere safe.,Exportée. Gardez-la en lieu sûr.
+tool,stCopy,Your exported list is up to date.,Votre liste exportée est à jour.
+tool,haveCopy,Open my QR code,Ouvrir mon code QR
+tool,saveKey,Add to keys list,Ajouter à la liste de clés
+tool,m_kept,Added to your list: {0}.,Ajoutée à votre liste : {0}.
+tool,stChanged,Changes not exported yet,Modifications pas encore exportées
+tool,langA,Language,Langue
+tool,pmodeL,Pattern style,Style de schéma
+tool,pEasy,Easy,Facile
+tool,pComplex,Complex,Complexe
+tool,pmodeN,"Easy: neighbouring dots only, and lines never cross. Complex: any move the phone allows.","Facile : points voisins uniquement, et les lignes ne se croisent jamais. Complexe : tout mouvement que le téléphone autorise."
+tool,fileSaved,exported {0},exportée le {0}
+tool,m_savedSame,Exported to {0}.,Exportée vers {0}.
+tool,m_savedDl,"Exported as {0} in your downloads. If an older file with this name is there, keep this new one.","Exportée sous le nom {0} dans vos téléchargements. Si un fichier plus ancien de ce nom s’y trouve, gardez ce nouveau."
+tool,selShow,Show,Afficher
+tool,m_showSkip,{0} of the chosen keys are still to be changed. Open them one at a time.,{0} des clés choisies restent à changer. Ouvrez-les une par une.
+tool,rowSet,Settings,Réglages
+tool,rowNew,Regenerate,Régénérer
+tool,rowDel,Delete,Supprimer
+tool,rowDelSure,Delete it?,La supprimer ?
+tool,rowMore,History and details,Historique et détails
+tool,rowShow,Show or hide this key,Afficher ou masquer cette clé
+tool,rowMaking,Making your key…,Création de votre clé…
+tool,m_newV,A new key was made for {0}. Now change it at the account. The old key is in its history.,Une nouvelle clé a été créée pour {0}. Changez-la maintenant sur le compte. L’ancienne clé est dans son historique.
+tool,pasteLink,I have it as text,Je l’ai sous forme de texte
+tool,pasteL,Paste your text code or link,Collez votre code texte ou votre lien
+tool,pasteDo,Open,Ouvrir
+tool,m_codeLine,Line {0} of the text code has a mistake. Check that line and try again.,La ligne {0} du code texte contient une erreur. Vérifiez cette ligne et réessayez.
+tool,m_codeCut,This code is incomplete or was changed. Scan it or copy it again.,Ce code est incomplet ou a été modifié. Scannez-le ou copiez-le de nouveau.
+tool,m_oldBrowser,This browser is too old to open this list. Use a current browser.,Ce navigateur est trop ancien pour ouvrir cette liste. Utilisez un navigateur récent.
+tool,svNext,Generate my QR code,Générer mon code QR
+tool,svPrint,Print,Imprimer
+tool,svText,Copy as text,Copier en texte
+tool,svFile,Export as a keys file (for the offline tool),Exporter en fichier de clés (pour l’outil hors ligne)
+tool,svInfo,"This QR code holds your locked lists ({0}). Point a phone camera at it, or choose the exported file under “Open my QR code”.","Ce code QR contient vos listes verrouillées ({0}). Pointez la caméra d’un téléphone dessus, ou choisissez le fichier exporté sous « Ouvrir mon code QR »."
+tool,svBig,The QR code exceeds the supported limit.,Le code QR dépasse la limite prise en charge.
+tool,m_svImg,Exported as {0} in your downloads.,Exportée sous le nom {0} dans vos téléchargements.
+tool,m_svText,"Text code copied. Paste it somewhere you keep, such as a note or an email to yourself.","Code texte copié. Collez-le dans un endroit que vous conservez, comme une note ou un e-mail à vous-même."
+tool,m_svNoCopy,This browser did not allow copying. Use Export as file instead.,Ce navigateur n’a pas autorisé la copie. Utilisez plutôt Exporter en fichier.
+tool,svPaper,a printed page,une page imprimée
+tool,svTextName,a text code,un code texte
+tool,svAlt,Your code as a QR code,Votre code sous forme de code QR
+tool,pgTitle,My 1keygen code,Mon code 1keygen
+tool,pg1,"Point a phone camera at this QR code, or open this file at 1keygen.com.","Pointez la caméra d’un téléphone sur ce code QR, ou ouvrez ce fichier sur 1keygen.com."
+tool,pg2,Then type your sentence. Without your sentence this page is useless to anyone.,"Puis tapez votre phrase. Sans votre phrase, cette page ne sert à personne."
+tool,pgDate,Exported {0},Exporté le {0}
+tool,pgLists,Lists: {0},Listes : {0}
+tool,pgFoot,A public tool from AMADSYS,Un outil public d’AMADSYS
+tool,svExport,Export as file,Exporter en fichier
+tool,svMore,Other ways to keep it,Autres façons de le conserver
+tool,svWhy,Why?,Pourquoi ?
+tool,svTip,"One QR code holds about 2,100 characters of locked data, and recovery keys take most of it. This list is larger. Export it as a file instead: a file has no size limit and opens the same way, under “Open my QR code”.","Un code QR contient environ 2 100 caractères de données verrouillées, et les clés de récupération en occupent la plus grande part. Cette liste est plus grande. Exportez-la plutôt en fichier : un fichier n’a pas de limite de taille et s’ouvre de la même façon, sous « Ouvrir mon code QR »."
+tool,svOnly,This QR code holds this list only ({0}). Your lists together exceed one QR code: open each list and export its own.,Ce code QR contient uniquement cette liste ({0}). Vos listes réunies dépassent un code QR : ouvrez chaque liste et exportez le sien.
+tool,savedOn,exported {0},exportée le {0}
+tool,regen,Regenerate,Régénérer
+tool,picsAdd,Three pictures · optional,Trois images · facultatif
+tool,picsChange,Change,Changer
+tool,picsOff,Remove,Retirer
+tool,picsEye,Show or hide my pictures,Afficher ou masquer mes images
+tool,pics_who,Who,Qui
+tool,pics_what,What,Quoi
+tool,pics_where,Where,Où
+tool,picsQ_who,Who?,Qui ?
+tool,picsQ_what,What?,Quoi ?
+tool,picsQ_where,Where?,Où ?
+tool,picsSubNew,"An optional extra beside your sentence. Tap the same three pictures, in the same order, every time. They are never stored.","Un complément facultatif à votre phrase. Touchez les trois mêmes images, dans le même ordre, à chaque fois. Elles ne sont jamais stockées."
+tool,picsSubOpen,This list uses three pictures after your sentence. Tap them in order.,Cette liste utilise trois images après votre phrase. Touchez-les dans l’ordre.
+tool,picsMove,"The pictures change places every time, so look for the picture, not where it sits.","Les images changent de place à chaque fois : cherchez l’image, pas son emplacement."
+tool,picsWarn,"Make a little story of them, such as “the falcon flies a kite on the mountain”. If you forget them, the keys made with them cannot be made again. Nobody can recover them, including us.","Faites-en une petite histoire, comme « le faucon fait voler un cerf-volant sur la montagne ». Si vous les oubliez, les clés créées avec elles ne pourront plus être recréées. Personne ne peut les retrouver, pas même nous."
+tool,m_picsSet,"Three pictures chosen. Press the eye to see them, then Next.","Trois images choisies. Appuyez sur l’œil pour les voir, puis sur Suivant."
+tool,m_nomatchPics,"This sentence with these pictures does not open any list here. Check the sentence and the pictures, or start a new list.","Cette phrase avec ces images n’ouvre aucune liste ici. Vérifiez la phrase et les images, ou commencez une nouvelle liste."
+tool,hintPics,three pictures,trois images
+tool,picsEnter,Tap my three pictures,Toucher mes trois images
+tool,hintPh,"e.g. Work, Family","p. ex. Travail, Famille"
+tool,svNote,Locked with your sentence. A forgotten sentence cannot be recovered by anyone.,Verrouillé avec votre phrase. Personne ne peut retrouver une phrase oubliée.
+tool,rowUndo,Undo,Annuler
+tool,m_undone,Back to the previous key for {0}.,Retour à la clé précédente pour {0}.
+tool,s1w,"If you forget your sentence, nobody can recover it, including us.","Si vous oubliez votre phrase, personne ne peut la retrouver, pas même nous."
+tool,helpMark,?,?
+tool,part1,Type sentence,Taper la phrase
+tool,part2,Add keys,Ajouter des clés
+tool,part3,Export list,Exporter la liste
+tool,inclN,Keys included: {0},Clés incluses : {0}
+tool,inclLists,Locked lists included: {0},Listes verrouillées incluses : {0}
+tool,inclMade,Made from your sentence: only the name is included,Créées à partir de votre phrase : seul le nom est inclus
+tool,inclKept,"Keys you were given: included, locked","Clés qu’on vous a données : incluses, verrouillées"
+tool,inclOther,Other locked lists exported with it: {0},Autres listes verrouillées exportées avec elle : {0}
+tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Cette traduction a été réalisée par une IA et peut nécessiter des corrections par endroits. Vous pouvez passer à l’anglais depuis le menu des langues.
+landing,cand,Release candidate for review. Not the public release yet.,Version candidate pour relecture. Pas encore la version publique.
+landing,navHow,How it works,Comment ça marche
+landing,navCheck,Check it yourself,Vérifiez vous-même
+landing,themeAria,Switch between light and dark,Basculer entre clair et sombre
+landing,langA,Language,Langue
+landing,h1a,One sentence.,Une phrase.
+landing,h1b,Every key.,Toutes vos clés.
+landing,lead,"Remember one sentence. Open this site on any device, at any time, and get any password, PIN or recovery key back.","Retenez une phrase. Ouvrez ce site sur n’importe quel appareil, à tout moment, et retrouvez n’importe quel mot de passe, code PIN ou clé de récupération."
+landing,open,Open the tool,Ouvrir l’outil
+landing,facts,Sends nothing. No account. Nothing to install.,N’envoie rien. Pas de compte. Rien à installer.
+landing,demoCap,Example,Exemple
+landing,demoSen,Your sentence,Votre phrase
+landing,demoName,PIN for: bank card,Code PIN pour : carte bancaire
+landing,demoNote,The same sentence and name always give the same PIN.,La même phrase et le même nom donnent toujours le même code PIN.
+landing,howT,How it works,Comment ça marche
+landing,howS,"Three steps, and no account.","Trois étapes, et pas de compte."
+landing,s1T,Type your sentence,Tapez votre phrase
+landing,s1,"A small private memory, in your own language. It never leaves your device.","Un petit souvenir personnel, dans votre propre langue. Il ne quitte jamais votre appareil."
+landing,s2T,Add the keys you need,Ajoutez les clés dont vous avez besoin
+landing,s2,"A password, a PIN, a phone pattern, a vault key or a disk key. Name each after the thing itself. The same sentence and name always make the same key.","Un mot de passe, un code PIN, un schéma de téléphone, une clé de coffre ou une clé de disque. Nommez chacune d’après la chose elle-même. La même phrase et le même nom créent toujours la même clé."
+landing,s3T,Export one QR code,Exportez un seul code QR
+landing,s3,"It holds your list of names and any recovery keys you were given, locked with your sentence. Next time, scan it and type your sentence.","Il contient votre liste de noms et les clés de récupération qu’on vous a données, verrouillées avec votre phrase. La prochaine fois, scannez-le et tapez votre phrase."
+landing,halfT,One half you remember. The other you can leave anywhere.,Une moitié dont vous vous souvenez. L’autre que vous pouvez laisser n’importe où.
+landing,halfS,Nothing is kept by this site.,Ce site ne conserve rien.
+landing,half1K,Your half,Votre moitié
+landing,half1T,Your sentence,Votre phrase
+landing,half1,"Only in your head. It is never written down, never stored and never sent. It makes your passwords and PINs again every time, the same on every device.","Seulement dans votre tête. Elle n’est jamais notée, jamais stockée et jamais envoyée. Elle recrée vos mots de passe et codes PIN à chaque fois, identiques sur tous les appareils."
+landing,half2K,The other half,L’autre moitié
+landing,half2T,Your QR code,Votre code QR
+landing,half2,"One image that holds your list of names and any recovery keys you were given, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.","Une image qui contient votre liste de noms et les clés de récupération qu’on vous a données, verrouillée avec votre phrase. Imprimez-la, gardez le fichier ou envoyez-la-vous par e-mail : sans votre phrase, elle ne sert à personne. Scannez-la avec la caméra d’un téléphone pour l’ouvrir."
+landing,picsT,Optional: three pictures.,Facultatif : trois images.
+landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and never stored.","Touchez qui, quoi et où, dans votre propre ordre, en complément de la phrase. Faciles à retenir, identiques dans toutes les langues, et jamais stockées."
+landing,famT,Sound familiar?,Ça vous parle ?
+landing,famS,The situations 1keygen is for.,Les situations pour lesquelles 1keygen existe.
+landing,f1T,“I forgot it again.”,« Je l’ai encore oublié. »
+landing,f1,"No reset emails. Type your sentence and the site’s name, and the same password comes back.","Pas d’e-mails de réinitialisation. Tapez votre phrase et le nom du site, et le même mot de passe revient."
+landing,f2T,“I use one password everywhere.”,« J’utilise le même mot de passe partout. »
+landing,f2,"Every site gets its own strong password, and you still remember only one thing.","Chaque site reçoit son propre mot de passe solide, et vous ne retenez toujours qu’une seule chose."
+landing,f3T,“My phone died.”,« Mon téléphone est mort. »
+landing,f3,"Recovery codes and other keys you were given are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.","Les codes de récupération et les autres clés qu’on vous a données sont conservés, verrouillés, dans une image que vous pouvez imprimer. Scannez-la avec n’importe quel téléphone, tapez votre phrase, et ils sont de retour."
+landing,f4T,“The site makes me change it.”,« Le site m’oblige à le changer. »
+landing,f4,Press Regenerate and you have a new one. Your list remembers which one is current.,Appuyez sur Régénérer et vous en avez un nouveau. Votre liste retient lequel est l’actuel.
+landing,f5T,“I already have a password manager.”,« J’ai déjà un gestionnaire de mots de passe. »
+landing,f5,"Good. Use 1keygen for the keys it cannot keep: your phone’s PIN, your computer’s login, your disk’s recovery key and the manager’s own master password.","Très bien. Utilisez 1keygen pour les clés qu’il ne peut pas garder : le code PIN de votre téléphone, la connexion à votre ordinateur, la clé de récupération de votre disque et le mot de passe maître du gestionnaire lui-même."
+landing,f6T,"“Work, family and me.”","« Le travail, la famille et moi. »"
+landing,f6,Keep separate lists. Each one has its own sentence and its own keys.,Gardez des listes séparées. Chacune a sa propre phrase et ses propres clés.
+landing,knowT,Know this before you start,À savoir avant de commencer
+landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.","Si vous oubliez votre phrase, toutes les clés créées avec elle sont perdues. Personne ne peut la retrouver, pas même nous."
+landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","Quiconque apprend votre phrase peut créer toutes vos clés. Ne la tapez jamais dans une discussion, un e-mail ou une note."
+landing,k3,Use a different sentence for disks than for passwords.,Utilisez pour les disques une autre phrase que pour les mots de passe.
+landing,chkT,Check it yourself,Vérifiez vous-même
+landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","L’outil est un seul fichier lisible. Il fonctionne sans aucune connexion, et vous pouvez vérifier que la copie reçue est bien celle que nous avons publiée."
+landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 du fichier de l’outil (1keygen.html)
+landing,c1,Download the tool file (1keygen.html).,Téléchargez le fichier de l’outil (1keygen.html).
+landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,Calculez le SHA-256 du fichier téléchargé et comparez-le à l’empreinte ci-dessus.
+landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.","Dans Outils, à l’intérieur de l’outil, choisissez « Vérifier cette copie » : il crée 12 clés de test publiques et les compare."
+landing,later,The offline version and the written method will be published on GitHub with the public release.,La version hors ligne et la méthode écrite seront publiées sur GitHub avec la version publique.
+landing,by,A public tool from,Un outil public de
+landing,method,"Method 1.0. The same inputs always give the same key, on any device.","Méthode 1.0. Les mêmes entrées donnent toujours la même clé, sur n’importe quel appareil."
+landing,vid1T,"Why 1keygen, in 30 seconds","Pourquoi 1keygen, en 30 secondes"
+landing,vid2T,"Watch it used, step by step · 90 seconds","Voir l’utilisation, pas à pas · 90 secondes"
+landing,vidPlay,Play the video,Lire la vidéo
+landing,vidOpen,Watch on YouTube,Regarder sur YouTube
+landing,priv,No cookies and no tracking script in the tool.,Aucun cookie ni script de suivi dans l’outil.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Cette traduction a été réalisée par une IA et peut nécessiter des corrections par endroits. Vous pouvez passer à l’anglais depuis le menu des langues.

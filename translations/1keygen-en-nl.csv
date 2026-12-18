@@ -1,0 +1,395 @@
+﻿where,key,English,nl
+tool,tag,Strong keys from one sentence only you know. Works offline. Sends nothing.,Sterke sleutels uit één zin die alleen jij kent. Werkt offline. Verstuurt niets.
+tool,show,Show what I type,Tonen wat ik typ
+tool,again,Type it again (when you create a new key),Typ hem nog een keer (als je een nieuwe sleutel maakt)
+tool,s1n,"Write it in your own language. Only letters and numbers count: capitals, spaces and punctuation make no difference.","Schrijf hem in je eigen taal. Alleen letters en cijfers tellen: hoofdletters, spaties en leestekens maken geen verschil."
+tool,s1b,"First time: generate one key here and on a second device, and check that they match. Keyboards can differ.","De eerste keer: maak één sleutel hier en op een tweede apparaat, en controleer of ze gelijk zijn. Toetsenborden kunnen verschillen."
+tool,s2,What do you need?,Wat heb je nodig?
+tool,c_password,Password,Wachtwoord
+tool,c_password_d,"Email, websites and apps","E-mail, websites en apps"
+tool,c_pin,PIN,Pincode
+tool,c_pin_d,"Bank, card or phone code","Code van bank, pas of telefoon"
+tool,c_pattern,Pattern,Patroon
+tool,c_pattern_d,Swipe lock for a phone,Veegvergrendeling van een telefoon
+tool,c_vault,Vault,Kluis
+tool,c_vault_d,Password manager master key,Hoofdsleutel van een wachtwoordmanager
+tool,c_disk,Disk,Schijf
+tool,c_disk_d,BitLocker recovery key,BitLocker-herstelsleutel
+tool,c_dev,Developer,Ontwikkelaar
+tool,c_dev_d,Hex or Base64 secret,Geheim in Hex of Base64
+tool,n_password,Website or app name,Naam van de website of app
+tool,n_vault,Password manager name,Naam van de wachtwoordmanager
+tool,n_pin,What the PIN is for,Waar de pincode voor is
+tool,n_pattern,Which phone,Welke telefoon
+tool,n_dev,System or service name,Naam van het systeem of de dienst
+tool,p_password,e.g. gmail,bijv. gmail
+tool,p_vault,e.g. keepass,bijv. keepass
+tool,p_pin,e.g. bank card,bijv. bankpas
+tool,p_pattern,e.g. my phone,bijv. mijn telefoon
+tool,p_dev,e.g. api server,bijv. api-server
+tool,len,Number of characters (8 to 256),Aantal tekens (8 tot 256)
+tool,sym,Add symbols (for sites that demand them),Symbolen toevoegen (voor sites die ze eisen)
+tool,digitsL,Number of digits,Aantal cijfers
+tool,dotsL,Number of dots,Aantal punten
+tool,fmt,Format,Formaat
+tool,bytes,Key size in bytes (16 to 256),Sleutelgrootte in bytes (16 tot 256)
+tool,diskWarn,"Use a different sentence for disks than for passwords. If an app ever leaks a password, an attacker can use it to guess that sentence offline.","Gebruik voor schijven een andere zin dan voor wachtwoorden. Als een app ooit een wachtwoord lekt, kan een aanvaller daarmee die zin offline raden."
+tool,devType,Drive type,Type schijf
+tool,internal,Internal,Intern
+tool,external,External,Extern
+tool,machine,Computer name,Computernaam
+tool,letter,Drive letter,Stationsletter
+tool,label,Drive label,Schijfnaam
+tool,hintInt,"Use the letter the drive has now. If Windows changes the letter later, keep typing the original one here.","Gebruik de letter die de schijf nu heeft. Verandert Windows de letter later, typ hier dan de oorspronkelijke."
+tool,hintExt,"Drive label is the name shown for the drive in File Explorer. Type it the same way every time, even if you rename the drive later.","De schijfnaam is de naam die Verkenner voor de schijf toont. Typ hem elke keer hetzelfde, ook als je de schijf later hernoemt."
+tool,go,Generate,Maken
+tool,r_password,Your password,Je wachtwoord
+tool,r_vault,Your vault key,Je kluissleutel
+tool,r_pin,Your PIN,Je pincode
+tool,r_pattern,Your pattern,Je patroon
+tool,r_dev,Your key,Je sleutel
+tool,r_disk,Your BitLocker recovery key,Je BitLocker-herstelsleutel
+tool,patNote,"Start at the dot with the dark ring and follow the numbers. Dots are numbered 1 to 9, left to right, top to bottom.","Begin bij de punt met de donkere ring en volg de nummers. De punten zijn genummerd van 1 tot 9, van links naar rechts en van boven naar beneden."
+tool,ariaPat,Phone pattern,Telefoonpatroon
+tool,replay,Show the pattern again,Patroon opnieuw tonen
+tool,copy,Copy,Kopiëren
+tool,copied,Copied,Gekopieerd
+tool,copyNA,Copy not available here,Kopiëren kan hier niet
+tool,copyBlocked,Copy blocked by browser,Kopiëren geblokkeerd door de browser
+tool,cmdTitle,Commands to run in PowerShell (as Administrator),Opdrachten voor PowerShell (als Administrator)
+tool,cLetter,Drive letter in Windows now,Stationsletter in Windows nu
+tool,cState,Drive is now,De schijf is nu
+tool,notEnc,Not encrypted,Niet versleuteld
+tool,enc,Already encrypted,Al versleuteld
+tool,cSpace,Encrypt,Versleutelen
+tool,whole,Whole drive (slower),Hele schijf (langzamer)
+tool,used,Used space only (faster),Alleen gebruikte ruimte (sneller)
+tool,cOs,This is the drive Windows runs from,Dit is de schijf waarvan Windows opstart
+tool,cWarn,"The drive must be unlocked before you run these commands: you can open it in File Explorer, or it is the Windows drive you are signed in to. A locked drive rejects them. Step 0 checks this. If the drive is locked and you have no key or password for it, nothing can open it.","De schijf moet ontgrendeld zijn voordat je deze opdrachten uitvoert: je kunt hem openen in Verkenner, of het is de Windows-schijf waarop je bent aangemeld. Een vergrendelde schijf weigert ze. Stap 0 controleert dit. Is de schijf vergrendeld en heb je er geen sleutel of wachtwoord voor, dan kan niets hem openen."
+tool,cCopy,Copy commands,Opdrachten kopiëren
+tool,cNote,"The commands contain no secret. PowerShell asks for the key when they run, so it stays out of the command history. Before your first drive, generate the same key on a second device and compare by eye.","De opdrachten bevatten geen geheim. PowerShell vraagt om de sleutel bij het uitvoeren, dus hij blijft buiten de opdrachtgeschiedenis. Maak vóór je eerste schijf dezelfde sleutel op een tweede apparaat en vergelijk ze op het oog."
+tool,cNoLetter,Enter the drive letter to see the commands.,Typ de stationsletter om de opdrachten te zien.
+tool,foot3,A public tool from,Een openbaar hulpmiddel van
+tool,m_noSentence,Enter your secret sentence in step 1.,Typ je geheime zin in stap 1.
+tool,m_differ,The two sentence entries differ.,De twee getypte zinnen verschillen.
+tool,m_machine,Enter the computer name (run: hostname).,Typ de computernaam (voer uit: hostname).
+tool,m_letter,Enter the drive letter (one letter).,Typ de stationsletter (één letter).
+tool,m_label,Enter the drive label.,Typ de schijfnaam.
+tool,m_ver,The key number must be 1 or higher.,Het sleutelnummer moet 1 of hoger zijn.
+tool,m_name,"Enter a name, so each key is different.","Typ een naam, zodat elke sleutel anders is."
+tool,m_range,Enter a number from {0} to {1}.,Typ een getal van {0} tot {1}.
+tool,m_weak,"Your sentence is short: {0} words, {1} letters. Make it at least 5 words or 20 letters. Press Next again to use it as it is.","Je zin is kort: {0} woorden, {1} letters. Maak hem minstens 5 woorden of 20 letters. Druk nog eens op Volgende om hem zo te gebruiken."
+tool,m_error,Error: {0},Fout: {0}
+tool,i_res,Result: {0} characters. ,Resultaat: {0} tekens. 
+tool,i_resHy,Result: {0} characters with hyphens. ,Resultaat: {0} tekens met streepjes. 
+tool,i_bits,Strength about {0} bits.,Sterkte ongeveer {0} bits.
+tool,i_max,Strength about {0} bits (the most this method gives).,Sterkte ongeveer {0} bits (het maximum van deze methode).
+tool,i_pat, Patterns are the weakest lock. Prefer a 6-digit PIN if the phone allows it., Patronen zijn het zwakste slot. Kies liever een pincode van 6 cijfers als de telefoon dat toelaat.
+tool,i_pin," Fine where wrong guesses are limited, such as a card or phone."," Prima waar foute pogingen beperkt zijn, zoals bij een pas of telefoon."
+tool,i_short, Short: use 16 or more where the system allows., Kort: gebruik 16 of meer waar het systeem dat toelaat.
+tool,i_disk,"48 digits, the format Windows expects for a BitLocker recovery key.","48 cijfers, het formaat dat Windows verwacht voor een BitLocker-herstelsleutel."
+tool,h1,One sentence. Every key.,Eén zin. Elke sleutel.
+tool,sub,"Remember one sentence. Get any password or PIN back, on any device, whenever you need it.","Onthoud één zin. Krijg elk wachtwoord of elke pincode terug, op elk apparaat, wanneer je het nodig hebt."
+tool,back,Back,Terug
+tool,next,Next,Volgende
+tool,sentenceL,Your secret sentence,Je geheime zin
+tool,confirmLink,Type it again to be sure,Typ hem nog eens voor de zekerheid
+tool,offline,Works offline. Sends nothing.,Werkt offline. Verstuurt niets.
+tool,ask2,What do you need a key for?,Waar heb je een sleutel voor nodig?
+tool,q3_password,What is this password for?,Waar is dit wachtwoord voor?
+tool,q3_pin,What is this PIN for?,Waar is deze pincode voor?
+tool,q3_pattern,Which phone is this pattern for?,Voor welke telefoon is dit patroon?
+tool,q3_vault,Which password manager is it for?,Voor welke wachtwoordmanager is het?
+tool,q3_dev,Which system is this key for?,Voor welk systeem is deze sleutel?
+tool,q3_disk,Which drive do you want to protect?,Welke schijf wil je beschermen?
+tool,mk_password,Generate my key,Mijn sleutel maken
+tool,mk_pin,Generate my key,Mijn sleutel maken
+tool,mk_pattern,Generate my key,Mijn sleutel maken
+tool,mk_vault,Generate my key,Mijn sleutel maken
+tool,mk_dev,Generate my key,Mijn sleutel maken
+tool,mk_disk,Generate my key,Mijn sleutel maken
+tool,more,More options,Meer opties
+tool,verTag,Older key,Oudere sleutel
+tool,another,Make another key,Nog een sleutel maken
+tool,expired,"For your safety, the key and the sentence were cleared after 10 minutes.",Voor je veiligheid zijn de sleutel en de zin na 10 minuten gewist.
+tool,themeAria,Switch between light and dark,Wisselen tussen licht en donker
+tool,showAria,Show or hide what I type,Tonen of verbergen wat ik typ
+tool,loading,Making your key,Je sleutel wordt gemaakt
+tool,nameHint,"Use the name written on the thing itself: the site’s address, the app’s name, the phone’s model.","Gebruik de naam die op het ding zelf staat: het adres van de site, de naam van de app, het model van de telefoon."
+tool,copyShort,Copy,Kopiëren
+tool,p_machine,e.g. vivobook,bijv. vivobook
+tool,p_label,e.g. backup1,bijv. backup1
+tool,cSpaceNote,"Used space only suits a new or empty drive. If the drive held private files before, choose Whole drive, so files you deleted earlier are protected too.","Alleen gebruikte ruimte past bij een nieuwe of lege schijf. Stonden er eerder privébestanden op, kies dan Hele schijf, zodat ook eerder verwijderde bestanden beschermd zijn."
+tool,howT,How to make a sentence you will not forget,Zo maak je een zin die je niet vergeet
+tool,how1,Think of a small private memory that nobody else knows.,Denk aan een kleine privéherinnering die niemand anders kent.
+tool,how2,"Write it as one sentence of five words or more (or at least 20 letters), with details: a colour, a place, a number.","Schrijf die als één zin van vijf woorden of meer (of minstens 20 letters), met details: een kleur, een plek, een getal."
+tool,how3,"Do not use a saying, a verse, a song line, or anything you have posted online.","Gebruik geen gezegde, geen vers, geen regel uit een lied en niets dat je online hebt gezet."
+tool,exL,Example only. Make your own:,Alleen een voorbeeld. Maak je eigen zin:
+tool,ex,my red bike fell near grandma's gate in summer,mijn rode fiets viel in de zomer om bij het hek van oma
+tool,m_example,"That is the example sentence, and everyone can see it. Make your own.","Dat is de voorbeeldzin, en iedereen kan hem zien. Maak je eigen zin."
+tool,toolsT,Tools,Hulpmiddelen
+tool,opening,Opening your list,Je lijst wordt geopend
+tool,hintsT,{0} lists in your QR code,{0} lijsten in je QR-code
+tool,hintsT1,1 list in your QR code,1 lijst in je QR-code
+tool,listStarted,List started {0},Lijst begonnen op {0}
+tool,m_nomatch,This sentence does not open any list in your QR code. Check your typing first: one different word makes a different sentence.,Deze zin opent geen lijst in je QR-code. Controleer eerst wat je typte: één ander woord geeft een andere zin.
+tool,startNew,Start a new list with this sentence,Met deze zin een nieuwe lijst beginnen
+tool,startNote,"Starting a new list removes nothing. Older lists stay in your QR code, still locked, and open again with their own sentence.","Een nieuwe lijst beginnen verwijdert niets. Oudere lijsten blijven in je QR-code, nog steeds op slot, en gaan open met hun eigen zin."
+tool,m_twice,"Type the new sentence again in the second box, then press the button once more.",Typ de nieuwe zin nog eens in het tweede vak en druk dan opnieuw op de knop.
+tool,m_again,Enter your sentence and press Next.,Typ je zin en druk op Volgende.
+tool,myKeys,My keys ({0}),Mijn sleutels ({0})
+tool,newKey,New key,Nieuwe sleutel
+tool,madeOn,made {0},gemaakt op {0}
+tool,stillOld,still on the old sentence,nog op de oude zin
+tool,changedOn,changed {0},gewijzigd op {0}
+tool,toChange,To change,Te wijzigen
+tool,changed,Changed,Gewijzigd
+tool,keysNote,Keys in the first group are made again from your sentence each time and are never stored. Your list keeps only their names and settings.,Sleutels in de eerste groep worden elke keer opnieuw uit je zin gemaakt en nooit opgeslagen. Je lijst bevat alleen hun namen en instellingen.
+tool,pendB,"{0} of {1} keys still to change. Change each one at its account, then mark it here.",Nog {0} van {1} sleutels te wijzigen. Wijzig elke sleutel bij zijn account en vink hem hier af.
+tool,pendNote,Keep your old sentence in mind until every key is changed. Your old list is still in your QR code and opens with the old sentence.,Onthoud je oude zin tot elke sleutel gewijzigd is. Je oude lijst zit nog in je QR-code en gaat open met de oude zin.
+tool,activeTag,Current key,Huidige sleutel
+tool,histT,History,Geschiedenis
+tool,active,Current,Huidig
+tool,del,Delete,Verwijderen
+tool,histNote,Tap a date to show that key again. The current key cannot be deleted.,Tik op een datum om die sleutel weer te tonen. De huidige sleutel kan niet worden verwijderd.
+tool,sw1,Sign in with your old key,Meld je aan met je oude sleutel
+tool,sw2,Set your new key there,Stel daar je nieuwe sleutel in
+tool,sw3,Tell your list it is done,Vertel je lijst dat het klaar is
+tool,swOldL,Your old sentence,Je oude zin
+tool,swShow,Show my old key,Mijn oude sleutel tonen
+tool,swOldNote,Made from your old sentence.,Gemaakt uit je oude zin.
+tool,swNote,The tool cannot see your account. The mark is removed only when you confirm.,Het hulpmiddel kan je account niet zien. De markering verdwijnt pas als jij bevestigt.
+tool,swDone,I changed it,Ik heb hem gewijzigd
+tool,m_oldNo,That sentence does not open an older list in your QR code.,Die zin opent geen oudere lijst in je QR-code.
+tool,m_marked,Marked as changed.,Gemarkeerd als gewijzigd.
+tool,swDisk,"For a drive, add the new key while the drive is unlocked, then remove the old one. Choose Already encrypted below to get both commands.",Voeg bij een schijf de nieuwe sleutel toe terwijl de schijf ontgrendeld is en verwijder daarna de oude. Kies hieronder Al versleuteld om beide opdrachten te krijgen.
+tool,tCheckT,Check this copy,Deze kopie controleren
+tool,tCheckD,Runs the method's 12 published test values inside this copy.,Voert de 12 gepubliceerde testwaarden van de methode uit in deze kopie.
+tool,tCheckB,Run the check,Controle uitvoeren
+tool,m_checking,Checking {0} of 12,Controleren: {0} van 12
+tool,m_checkOk,12 of 12 test values passed.,12 van 12 testwaarden geslaagd.
+tool,m_checkBad,Only {0} of 12 test values passed. Do not use this copy.,Slechts {0} van 12 testwaarden geslaagd. Gebruik deze kopie niet.
+tool,saveT,Export my list,Mijn lijst exporteren
+tool,tNewT,New sentence,Nieuwe zin
+tool,tNewD,"Change your sentence, or start again if you forgot it. Nothing is removed: older lists stay in your QR code, still locked.","Wijzig je zin, of begin opnieuw als je hem vergeten bent. Er wordt niets verwijderd: oudere lijsten blijven in je QR-code, nog steeds op slot."
+tool,tNewB,Use a new sentence,Een nieuwe zin gebruiken
+tool,tFoot,None of these send anything. Your sentence and your keys never leave this device.,Niets hiervan verstuurt iets. Je zin en je sleutels verlaten dit apparaat nooit.
+tool,saveD,"One QR code holds your locked list. Next time, scan it and type your sentence.",Eén QR-code bevat je vergrendelde lijst. Scan hem de volgende keer en typ je zin.
+tool,hintL,List label or hint,Naam of geheugensteun van de lijst
+tool,hintWarn,Anyone who has the QR code can read this label. Do not use words from your sentence.,"Iedereen die de QR-code heeft, kan deze naam lezen. Gebruik geen woorden uit je zin."
+tool,m_saveNone,There is no list to export yet. Make a key first.,Er is nog geen lijst om te exporteren. Maak eerst een sleutel.
+tool,m_five,"Your sentence is too short to protect an exported list. Make it at least 5 words or 20 letters, then export.",Je zin is te kort om een geëxporteerde lijst te beschermen. Maak hem minstens 5 woorden of 20 letters en exporteer dan.
+tool,m_hintWord,The label repeats a word from your sentence. Choose different words.,De naam herhaalt een woord uit je zin. Kies andere woorden.
+tool,m_loaded,Locked lists found: {0}. Type a list’s sentence to open it.,Vergrendelde lijsten gevonden: {0}. Typ de zin van een lijst om hem te openen.
+tool,m_loadNone,No new list was found in it.,Er is geen nieuwe lijst in gevonden.
+tool,m_loadBad,That is not a 1keygen code or keys file.,Dat is geen 1keygen-code of sleutelbestand.
+tool,nsD,"Use this if someone may know your sentence, or you want a better one. Nothing is removed.","Gebruik dit als iemand je zin misschien kent, of als je een betere wilt. Er wordt niets verwijderd."
+tool,ns0L,Your current sentence,Je huidige zin
+tool,ns1L,Your new sentence,Je nieuwe zin
+tool,ns2L,Your new sentence again,Je nieuwe zin nog eens
+tool,nsNextT,What happens next,Wat er daarna gebeurt
+tool,nsN1,"Your key names are copied into a new list, locked with the new sentence.","De namen van je sleutels worden gekopieerd naar een nieuwe lijst, vergrendeld met de nieuwe zin."
+tool,nsN2,Each key is marked until you change it at its account.,Elke sleutel blijft gemarkeerd tot je hem bij zijn account wijzigt.
+tool,nsN3,Your old list stays in your QR code. It opens with your old sentence.,Je oude lijst blijft in je QR-code. Hij gaat open met je oude zin.
+tool,nsForgotT,Forgot your current sentence?,Je huidige zin vergeten?
+tool,nsForgotD,"Close this, type a new sentence on the first screen and choose Start a new list. Your old list stays, still locked, in case you remember.","Sluit dit, typ een nieuwe zin op het eerste scherm en kies Een nieuwe lijst beginnen. Je oude lijst blijft, nog steeds op slot, voor het geval je het je herinnert."
+tool,nsDo,Make my new list,Mijn nieuwe lijst maken
+tool,m_nsNoList,Open your list first: type your current sentence on the first screen and make at least one key.,Open eerst je lijst: typ je huidige zin op het eerste scherm en maak minstens één sleutel.
+tool,m_nsCur,That is not the sentence you opened this list with.,Dat is niet de zin waarmee je deze lijst hebt geopend.
+tool,m_nsSame,The new sentence is the same as the current one.,De nieuwe zin is dezelfde als de huidige.
+tool,m_nsFive,Make the new sentence at least 5 words or 20 letters.,Maak de nieuwe zin minstens 5 woorden of 20 letters.
+tool,m_nsDone,Your new list is ready. Change each marked key at its account.,Je nieuwe lijst is klaar. Wijzig elke gemarkeerde sleutel bij zijn account.
+tool,m_nsExists,That sentence already opens a list in your QR code.,Die zin opent al een lijst in je QR-code.
+tool,c_stored,A key I was given,Een sleutel die ik kreeg
+tool,c_stored_d,"Recovery codes, a bank PIN, a Wi-Fi password","Herstelcodes, een pincode van de bank, een wifi-wachtwoord"
+tool,q3_stored,Add a recovery key or a key you were given,Voeg een herstelsleutel toe of een sleutel die je kreeg
+tool,mk_stored,Add to my list,Aan mijn lijst toevoegen
+tool,r_stored,Your stored key,Je bewaarde sleutel
+tool,stTitleL,Title,Titel
+tool,stTitleP,e.g. home wifi,bijv. wifi thuis
+tool,stKeyL,The key,De sleutel
+tool,stKeyN,Typed or pasted by you. The tool does not make or change it.,Door jou getypt of geplakt. Het hulpmiddel maakt of wijzigt hem niet.
+tool,stWarn,"This key is stored, not made. It is kept inside your list, locked with your sentence. It exists only in the QR code you export: if you lose that, this key is gone. Export your list after adding it.","Deze sleutel wordt bewaard, niet gemaakt. Hij zit in je lijst, vergrendeld met je zin. Hij bestaat alleen in de QR-code die je exporteert: raak je die kwijt, dan is deze sleutel weg. Exporteer je lijst nadat je hem hebt toegevoegd."
+tool,m_stTitle,Give the key a title.,Geef de sleutel een titel.
+tool,m_stKey,Type or paste the key.,Typ of plak de sleutel.
+tool,m_stVer,"The key number must be a whole number, 1 or more.","Het sleutelnummer moet een geheel getal zijn, 1 of meer."
+tool,i_stored,Stored in your list exactly as you typed it. It does not depend on your sentence.,Bewaard in je lijst precies zoals je hem typte. Hij hangt niet af van je zin.
+tool,addedOn,added {0},toegevoegd op {0}
+tool,grpMade,"Keys we regenerate, never stored","Sleutels die we opnieuw maken, nooit opgeslagen"
+tool,grpStored,Recovery keys and keys you were given,Herstelsleutels en sleutels die je kreeg
+tool,unsavedStored,"Keys you added are not exported yet. Export your list, or they are lost when you close this page.","Sleutels die je toevoegde zijn nog niet geëxporteerd. Exporteer je lijst, anders gaan ze verloren als je deze pagina sluit."
+tool,symNote,Tap a symbol to add or remove it.,Tik op een symbool om het toe te voegen of te verwijderen.
+tool,m_symNone,"Choose at least one symbol, or turn symbols off.","Kies minstens één symbool, of zet symbolen uit."
+tool,grpNote,Shown in groups of four for easy reading. The gaps are not part of the key.,Getoond in groepjes van vier om makkelijk te lezen. De spaties horen niet bij de sleutel.
+tool,replB,Regenerate,Opnieuw maken
+tool,replQ,"Make a new key? Use this when the key leaked, expired or must be changed. You will then change it at the account.",Een nieuwe sleutel maken? Gebruik dit als de sleutel gelekt of verlopen is of gewijzigd moet worden. Daarna wijzig je hem bij het account.
+tool,replDo,Make a new key,Een nieuwe sleutel maken
+tool,cancel,Cancel,Annuleren
+tool,archT,Archived keys ({0}),Gearchiveerde sleutels ({0})
+tool,archDel,Delete all archived,Alle gearchiveerde verwijderen
+tool,archDelSure,Press again to delete all archived keys,Druk nog eens om alle gearchiveerde sleutels te verwijderen
+tool,selGo,Select,Selecteren
+tool,selCount,{0} of {1} chosen,{0} van {1} gekozen
+tool,selAll,Choose all,Alles kiezen
+tool,selNote,Deleting removes a name and its history from your list.,Verwijderen haalt een naam en zijn geschiedenis uit je lijst.
+tool,selDo,Delete,Verwijderen
+tool,selSure,Sure? Delete {0},Zeker? {0} verwijderen
+tool,m_selDone,Deleted from your list: {0}.,Uit je lijst verwijderd: {0}.
+tool,m_hintNeed,Give this list a label or a hint before you export.,Geef deze lijst een naam of geheugensteun voordat je exporteert.
+tool,modIf,Modify key settings if refused,Instellingen aanpassen als hij geweigerd wordt
+tool,saveLong,Export my list,Mijn lijst exporteren
+tool,myKeysB,My keys,Mijn sleutels
+tool,stUnsaved,Not exported yet,Nog niet geëxporteerd
+tool,stSaved,Exported. Keep it somewhere safe.,Geëxporteerd. Bewaar hem op een veilige plek.
+tool,stCopy,Your exported list is up to date.,Je geëxporteerde lijst is bijgewerkt.
+tool,haveCopy,Open my QR code,Mijn QR-code openen
+tool,saveKey,Add to keys list,Aan sleutellijst toevoegen
+tool,m_kept,Added to your list: {0}.,Aan je lijst toegevoegd: {0}.
+tool,stChanged,Changes not exported yet,Wijzigingen nog niet geëxporteerd
+tool,langA,Language,Taal
+tool,pmodeL,Pattern style,Patroonstijl
+tool,pEasy,Easy,Eenvoudig
+tool,pComplex,Complex,Complex
+tool,pmodeN,"Easy: neighbouring dots only, and lines never cross. Complex: any move the phone allows.","Eenvoudig: alleen aangrenzende punten, en lijnen kruisen nooit. Complex: elke beweging die de telefoon toelaat."
+tool,fileSaved,exported {0},geëxporteerd op {0}
+tool,m_savedSame,Exported to {0}.,Geëxporteerd naar {0}.
+tool,m_savedDl,"Exported as {0} in your downloads. If an older file with this name is there, keep this new one.","Geëxporteerd als {0} in je downloads. Staat daar een ouder bestand met deze naam, bewaar dan dit nieuwe."
+tool,selShow,Show,Tonen
+tool,m_showSkip,{0} of the chosen keys are still to be changed. Open them one at a time.,{0} van de gekozen sleutels moeten nog gewijzigd worden. Open ze één voor één.
+tool,rowSet,Settings,Instellingen
+tool,rowNew,Regenerate,Opnieuw maken
+tool,rowDel,Delete,Verwijderen
+tool,rowDelSure,Delete it?,Verwijderen?
+tool,rowMore,History and details,Geschiedenis en details
+tool,rowShow,Show or hide this key,Deze sleutel tonen of verbergen
+tool,rowMaking,Making your key…,Je sleutel wordt gemaakt…
+tool,m_newV,A new key was made for {0}. Now change it at the account. The old key is in its history.,Er is een nieuwe sleutel gemaakt voor {0}. Wijzig hem nu bij het account. De oude sleutel staat in de geschiedenis.
+tool,pasteLink,I have it as text,Ik heb hem als tekst
+tool,pasteL,Paste your text code or link,Plak je tekstcode of link
+tool,pasteDo,Open,Openen
+tool,m_codeLine,Line {0} of the text code has a mistake. Check that line and try again.,Regel {0} van de tekstcode bevat een fout. Controleer die regel en probeer het opnieuw.
+tool,m_codeCut,This code is incomplete or was changed. Scan it or copy it again.,Deze code is onvolledig of gewijzigd. Scan of kopieer hem opnieuw.
+tool,m_oldBrowser,This browser is too old to open this list. Use a current browser.,Deze browser is te oud om deze lijst te openen. Gebruik een actuele browser.
+tool,svNext,Generate my QR code,Mijn QR-code maken
+tool,svPrint,Print,Afdrukken
+tool,svText,Copy as text,Als tekst kopiëren
+tool,svFile,Export as a keys file (for the offline tool),Exporteren als sleutelbestand (voor het offline hulpmiddel)
+tool,svInfo,"This QR code holds your locked lists ({0}). Point a phone camera at it, or choose the exported file under “Open my QR code”.","Deze QR-code bevat je vergrendelde lijsten ({0}). Richt een telefooncamera erop, of kies het geëxporteerde bestand onder ‘Mijn QR-code openen’."
+tool,svBig,The QR code exceeds the supported limit.,De QR-code overschrijdt de ondersteunde limiet.
+tool,m_svImg,Exported as {0} in your downloads.,Geëxporteerd als {0} in je downloads.
+tool,m_svText,"Text code copied. Paste it somewhere you keep, such as a note or an email to yourself.","Tekstcode gekopieerd. Plak hem ergens waar je hem bewaart, zoals een notitie of een e-mail aan jezelf."
+tool,m_svNoCopy,This browser did not allow copying. Use Export as file instead.,Deze browser stond kopiëren niet toe. Gebruik in plaats daarvan Exporteren als bestand.
+tool,svPaper,a printed page,een afgedrukte pagina
+tool,svTextName,a text code,een tekstcode
+tool,svAlt,Your code as a QR code,Je code als QR-code
+tool,pgTitle,My 1keygen code,Mijn 1keygen-code
+tool,pg1,"Point a phone camera at this QR code, or open this file at 1keygen.com.","Richt een telefooncamera op deze QR-code, of open dit bestand op 1keygen.com."
+tool,pg2,Then type your sentence. Without your sentence this page is useless to anyone.,Typ daarna je zin. Zonder je zin heeft niemand iets aan deze pagina.
+tool,pgDate,Exported {0},Geëxporteerd op {0}
+tool,pgLists,Lists: {0},Lijsten: {0}
+tool,pgFoot,A public tool from AMADSYS,Een openbaar hulpmiddel van AMADSYS
+tool,svExport,Export as file,Exporteren als bestand
+tool,svMore,Other ways to keep it,Andere manieren om hem te bewaren
+tool,svWhy,Why?,Waarom?
+tool,svTip,"One QR code holds about 2,100 characters of locked data, and recovery keys take most of it. This list is larger. Export it as a file instead: a file has no size limit and opens the same way, under “Open my QR code”.","Eén QR-code bevat ongeveer 2.100 tekens aan vergrendelde gegevens, en herstelsleutels nemen het meeste in. Deze lijst is groter. Exporteer hem in plaats daarvan als bestand: een bestand heeft geen limiet en gaat op dezelfde manier open, onder ‘Mijn QR-code openen’."
+tool,svOnly,This QR code holds this list only ({0}). Your lists together exceed one QR code: open each list and export its own.,Deze QR-code bevat alleen deze lijst ({0}). Je lijsten samen passen niet in één QR-code: open elke lijst en exporteer zijn eigen code.
+tool,savedOn,exported {0},geëxporteerd op {0}
+tool,regen,Regenerate,Opnieuw maken
+tool,picsAdd,Three pictures · optional,Drie plaatjes · optioneel
+tool,picsChange,Change,Wijzigen
+tool,picsOff,Remove,Verwijderen
+tool,picsEye,Show or hide my pictures,Mijn plaatjes tonen of verbergen
+tool,pics_who,Who,Wie
+tool,pics_what,What,Wat
+tool,pics_where,Where,Waar
+tool,picsQ_who,Who?,Wie?
+tool,picsQ_what,What?,Wat?
+tool,picsQ_where,Where?,Waar?
+tool,picsSubNew,"An optional extra beside your sentence. Tap the same three pictures, in the same order, every time. They are never stored.","Een optioneel extraatje naast je zin. Tik elke keer dezelfde drie plaatjes aan, in dezelfde volgorde. Ze worden nooit opgeslagen."
+tool,picsSubOpen,This list uses three pictures after your sentence. Tap them in order.,Deze lijst gebruikt drie plaatjes na je zin. Tik ze op volgorde aan.
+tool,picsMove,"The pictures change places every time, so look for the picture, not where it sits.","De plaatjes wisselen elke keer van plek, dus zoek het plaatje, niet de plek."
+tool,picsWarn,"Make a little story of them, such as “the falcon flies a kite on the mountain”. If you forget them, the keys made with them cannot be made again. Nobody can recover them, including us.","Maak er een klein verhaaltje van, zoals ‘de valk vliegert op de berg’. Vergeet je ze, dan kunnen de sleutels die ermee gemaakt zijn niet opnieuw gemaakt worden. Niemand kan ze terughalen, ook wij niet."
+tool,m_picsSet,"Three pictures chosen. Press the eye to see them, then Next.","Drie plaatjes gekozen. Druk op het oog om ze te zien, daarna op Volgende."
+tool,m_nomatchPics,"This sentence with these pictures does not open any list here. Check the sentence and the pictures, or start a new list.","Deze zin met deze plaatjes opent hier geen lijst. Controleer de zin en de plaatjes, of begin een nieuwe lijst."
+tool,hintPics,three pictures,drie plaatjes
+tool,picsEnter,Tap my three pictures,Mijn drie plaatjes aantikken
+tool,hintPh,"e.g. Work, Family","bijv. Werk, Familie"
+tool,svNote,Locked with your sentence. A forgotten sentence cannot be recovered by anyone.,Vergrendeld met je zin. Een vergeten zin kan door niemand worden teruggehaald.
+tool,rowUndo,Undo,Ongedaan maken
+tool,m_undone,Back to the previous key for {0}.,Terug naar de vorige sleutel voor {0}.
+tool,s1w,"If you forget your sentence, nobody can recover it, including us.","Als je je zin vergeet, kan niemand hem terughalen, ook wij niet."
+tool,helpMark,?,?
+tool,part1,Type sentence,Zin typen
+tool,part2,Add keys,Sleutels toevoegen
+tool,part3,Export list,Lijst exporteren
+tool,inclN,Keys included: {0},Sleutels inbegrepen: {0}
+tool,inclLists,Locked lists included: {0},Vergrendelde lijsten inbegrepen: {0}
+tool,inclMade,Made from your sentence: only the name is included,Gemaakt uit je zin: alleen de naam is inbegrepen
+tool,inclKept,"Keys you were given: included, locked","Sleutels die je kreeg: inbegrepen, vergrendeld"
+tool,inclOther,Other locked lists exported with it: {0},Andere vergrendelde lijsten die mee worden geëxporteerd: {0}
+tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Deze vertaling is door AI gemaakt en kan hier en daar correcties nodig hebben. Je kunt via het taalmenu naar Engels overschakelen.
+landing,cand,Release candidate for review. Not the public release yet.,Kandidaatversie ter beoordeling. Nog niet de openbare versie.
+landing,navHow,How it works,Hoe het werkt
+landing,navCheck,Check it yourself,Controleer het zelf
+landing,themeAria,Switch between light and dark,Wisselen tussen licht en donker
+landing,langA,Language,Taal
+landing,h1a,One sentence.,Eén zin.
+landing,h1b,Every key.,Elke sleutel.
+landing,lead,"Remember one sentence. Open this site on any device, at any time, and get any password, PIN or recovery key back.","Onthoud één zin. Open deze site op elk apparaat, op elk moment, en krijg elk wachtwoord, elke pincode of herstelsleutel terug."
+landing,open,Open the tool,Hulpmiddel openen
+landing,facts,Sends nothing. No account. Nothing to install.,Verstuurt niets. Geen account. Niets te installeren.
+landing,demoCap,Example,Voorbeeld
+landing,demoSen,Your sentence,Je zin
+landing,demoName,PIN for: bank card,Pincode voor: bankpas
+landing,demoNote,The same sentence and name always give the same PIN.,Dezelfde zin en naam geven altijd dezelfde pincode.
+landing,howT,How it works,Hoe het werkt
+landing,howS,"Three steps, and no account.","Drie stappen, en geen account."
+landing,s1T,Type your sentence,Typ je zin
+landing,s1,"A small private memory, in your own language. It never leaves your device.","Een kleine privéherinnering, in je eigen taal. Hij verlaat je apparaat nooit."
+landing,s2T,Add the keys you need,Voeg de sleutels toe die je nodig hebt
+landing,s2,"A password, a PIN, a phone pattern, a vault key or a disk key. Name each after the thing itself. The same sentence and name always make the same key.","Een wachtwoord, een pincode, een telefoonpatroon, een kluissleutel of een schijfsleutel. Noem elke sleutel naar het ding zelf. Dezelfde zin en naam maken altijd dezelfde sleutel."
+landing,s3T,Export one QR code,Exporteer één QR-code
+landing,s3,"It holds your list of names and any recovery keys you were given, locked with your sentence. Next time, scan it and type your sentence.","Die bevat je lijst met namen en de herstelsleutels die je kreeg, vergrendeld met je zin. Scan hem de volgende keer en typ je zin."
+landing,halfT,One half you remember. The other you can leave anywhere.,De ene helft onthoud je. De andere kun je overal laten liggen.
+landing,halfS,Nothing is kept by this site.,Deze site bewaart niets.
+landing,half1K,Your half,Jouw helft
+landing,half1T,Your sentence,Je zin
+landing,half1,"Only in your head. It is never written down, never stored and never sent. It makes your passwords and PINs again every time, the same on every device.","Alleen in je hoofd. Hij wordt nooit opgeschreven, nooit opgeslagen en nooit verstuurd. Hij maakt je wachtwoorden en pincodes elke keer opnieuw, hetzelfde op elk apparaat."
+landing,half2K,The other half,De andere helft
+landing,half2T,Your QR code,Je QR-code
+landing,half2,"One image that holds your list of names and any recovery keys you were given, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.","Eén afbeelding met je lijst met namen en de herstelsleutels die je kreeg, vergrendeld met je zin. Druk hem af, bewaar het bestand of mail hem naar jezelf: zonder je zin heeft niemand er iets aan. Scan hem met een telefooncamera om hem te openen."
+landing,picsT,Optional: three pictures.,Optioneel: drie plaatjes.
+landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and never stored.","Tik wie, wat en waar aan, in je eigen volgorde, als extraatje naast de zin. Makkelijk te onthouden, in elke taal hetzelfde en nooit opgeslagen."
+landing,famT,Sound familiar?,Klinkt dit bekend?
+landing,famS,The situations 1keygen is for.,De situaties waar 1keygen voor is.
+landing,f1T,“I forgot it again.”,‘Ik ben het weer vergeten.’
+landing,f1,"No reset emails. Type your sentence and the site’s name, and the same password comes back.","Geen herstelmails. Typ je zin en de naam van de site, en hetzelfde wachtwoord komt terug."
+landing,f2T,“I use one password everywhere.”,‘Ik gebruik overal één wachtwoord.’
+landing,f2,"Every site gets its own strong password, and you still remember only one thing.","Elke site krijgt zijn eigen sterke wachtwoord, en jij onthoudt nog steeds maar één ding."
+landing,f3T,“My phone died.”,‘Mijn telefoon is kapot.’
+landing,f3,"Recovery codes and other keys you were given are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.","Herstelcodes en andere sleutels die je kreeg zitten vergrendeld in één afbeelding die je kunt afdrukken. Scan hem met een willekeurige telefoon, typ je zin, en ze zijn terug."
+landing,f4T,“The site makes me change it.”,‘De site dwingt me het te wijzigen.’
+landing,f4,Press Regenerate and you have a new one. Your list remembers which one is current.,Druk op Opnieuw maken en je hebt een nieuwe. Je lijst onthoudt welke de huidige is.
+landing,f5T,“I already have a password manager.”,‘Ik heb al een wachtwoordmanager.’
+landing,f5,"Good. Use 1keygen for the keys it cannot keep: your phone’s PIN, your computer’s login, your disk’s recovery key and the manager’s own master password.","Mooi. Gebruik 1keygen voor de sleutels die hij niet kan bewaren: de pincode van je telefoon, de aanmelding van je computer, de herstelsleutel van je schijf en het hoofdwachtwoord van de manager zelf."
+landing,f6T,"“Work, family and me.”","‘Werk, gezin en ik.’"
+landing,f6,Keep separate lists. Each one has its own sentence and its own keys.,Houd aparte lijsten bij. Elke lijst heeft zijn eigen zin en zijn eigen sleutels.
+landing,knowT,Know this before you start,Weet dit voordat je begint
+landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.","Als je je zin vergeet, is elke sleutel die ermee gemaakt is verloren. Niemand kan hem terughalen, ook wij niet."
+landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.","Wie je zin te weten komt, kan al je sleutels maken. Typ hem nooit in een chat, een e-mail of een notitie."
+landing,k3,Use a different sentence for disks than for passwords.,Gebruik voor schijven een andere zin dan voor wachtwoorden.
+landing,chkT,Check it yourself,Controleer het zelf
+landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.","Het hulpmiddel is één leesbaar bestand. Het werkt helemaal zonder internet, en je kunt controleren of de kopie die je kreeg de kopie is die wij hebben gepubliceerd."
+landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 van het bestand van het hulpmiddel (1keygen.html)
+landing,c1,Download the tool file (1keygen.html).,Download het bestand van het hulpmiddel (1keygen.html).
+landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,Bereken de SHA-256 van het gedownloade bestand en vergelijk die met de vingerafdruk hierboven.
+landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",Kies in het hulpmiddel onder Hulpmiddelen ‘Deze kopie controleren’: het maakt 12 openbare testsleutels en vergelijkt ze.
+landing,later,The offline version and the written method will be published on GitHub with the public release.,De offline versie en de beschreven methode worden bij de openbare versie op GitHub gepubliceerd.
+landing,by,A public tool from,Een openbaar hulpmiddel van
+landing,method,"Method 1.0. The same inputs always give the same key, on any device.","Methode 1.0. Dezelfde invoer geeft altijd dezelfde sleutel, op elk apparaat."
+landing,vid1T,"Why 1keygen, in 30 seconds","Waarom 1keygen, in 30 seconden"
+landing,vid2T,"Watch it used, step by step · 90 seconds","Bekijk het gebruik, stap voor stap · 90 seconden"
+landing,vidPlay,Play the video,Video afspelen
+landing,vidOpen,Watch on YouTube,Bekijken op YouTube
+landing,priv,No cookies and no tracking script in the tool.,Geen cookies en geen trackingscript in de tool.
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,Deze vertaling is door AI gemaakt en kan hier en daar correcties nodig hebben. Je kunt via het taalmenu naar Engels overschakelen.

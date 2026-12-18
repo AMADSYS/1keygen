@@ -1,0 +1,395 @@
+﻿where,key,English,ja
+tool,tag,Strong keys from one sentence only you know. Works offline. Sends nothing.,あなただけが知るひとつの文から、強い鍵を作ります。オフラインで動作。何も送信しません。
+tool,show,Show what I type,入力内容を表示
+tool,again,Type it again (when you create a new key),もう一度入力（新しい鍵を作るとき）
+tool,s1n,"Write it in your own language. Only letters and numbers count: capitals, spaces and punctuation make no difference.",あなた自身の言語で書いてください。数えるのは文字と数字だけです。大文字小文字、スペース、句読点は影響しません。
+tool,s1b,"First time: generate one key here and on a second device, and check that they match. Keyboards can differ.",初回は、ここと別の端末でひとつ鍵を生成し、一致することを確かめてください。キーボードによって違うことがあります。
+tool,s2,What do you need?,何が必要ですか？
+tool,c_password,Password,パスワード
+tool,c_password_d,"Email, websites and apps",メール、ウェブサイト、アプリ
+tool,c_pin,PIN,PIN
+tool,c_pin_d,"Bank, card or phone code",銀行、カード、スマートフォンの暗証番号
+tool,c_pattern,Pattern,パターン
+tool,c_pattern_d,Swipe lock for a phone,スマートフォンのなぞるロック
+tool,c_vault,Vault,保管庫
+tool,c_vault_d,Password manager master key,パスワードマネージャーのマスターキー
+tool,c_disk,Disk,ディスク
+tool,c_disk_d,BitLocker recovery key,BitLocker 回復キー
+tool,c_dev,Developer,開発者
+tool,c_dev_d,Hex or Base64 secret,Hex または Base64 の秘密値
+tool,n_password,Website or app name,ウェブサイトまたはアプリの名前
+tool,n_vault,Password manager name,パスワードマネージャーの名前
+tool,n_pin,What the PIN is for,PIN の用途
+tool,n_pattern,Which phone,どのスマートフォンか
+tool,n_dev,System or service name,システムまたはサービスの名前
+tool,p_password,e.g. gmail,例: gmail
+tool,p_vault,e.g. keepass,例: keepass
+tool,p_pin,e.g. bank card,例: 銀行カード
+tool,p_pattern,e.g. my phone,例: 自分のスマホ
+tool,p_dev,e.g. api server,例: api サーバー
+tool,len,Number of characters (8 to 256),文字数（8〜256）
+tool,sym,Add symbols (for sites that demand them),記号を追加（記号が必須のサイト用）
+tool,digitsL,Number of digits,桁数
+tool,dotsL,Number of dots,点の数
+tool,fmt,Format,形式
+tool,bytes,Key size in bytes (16 to 256),鍵のサイズ（バイト、16〜256）
+tool,diskWarn,"Use a different sentence for disks than for passwords. If an app ever leaks a password, an attacker can use it to guess that sentence offline.",ディスクにはパスワードとは別の文を使ってください。アプリからパスワードが漏れた場合、攻撃者はそれを使ってその文をオフラインで推測できます。
+tool,devType,Drive type,ドライブの種類
+tool,internal,Internal,内蔵
+tool,external,External,外付け
+tool,machine,Computer name,コンピューター名
+tool,letter,Drive letter,ドライブ文字
+tool,label,Drive label,ドライブラベル
+tool,hintInt,"Use the letter the drive has now. If Windows changes the letter later, keep typing the original one here.",ドライブに今付いている文字を使ってください。あとで Windows が文字を変えても、ここには元の文字を入力し続けてください。
+tool,hintExt,"Drive label is the name shown for the drive in File Explorer. Type it the same way every time, even if you rename the drive later.",ドライブラベルは、エクスプローラーに表示されるドライブの名前です。あとでドライブ名を変えても、毎回同じように入力してください。
+tool,go,Generate,生成
+tool,r_password,Your password,あなたのパスワード
+tool,r_vault,Your vault key,あなたの保管庫の鍵
+tool,r_pin,Your PIN,あなたの PIN
+tool,r_pattern,Your pattern,あなたのパターン
+tool,r_dev,Your key,あなたの鍵
+tool,r_disk,Your BitLocker recovery key,あなたの BitLocker 回復キー
+tool,patNote,"Start at the dot with the dark ring and follow the numbers. Dots are numbered 1 to 9, left to right, top to bottom.",濃い輪のある点から始め、番号の順にたどります。点には左から右、上から下へ 1〜9 の番号が付いています。
+tool,ariaPat,Phone pattern,スマートフォンのパターン
+tool,replay,Show the pattern again,パターンをもう一度表示
+tool,copy,Copy,コピー
+tool,copied,Copied,コピーしました
+tool,copyNA,Copy not available here,ここではコピーできません
+tool,copyBlocked,Copy blocked by browser,ブラウザーがコピーをブロックしました
+tool,cmdTitle,Commands to run in PowerShell (as Administrator),PowerShell で実行するコマンド（管理者として）
+tool,cLetter,Drive letter in Windows now,現在の Windows でのドライブ文字
+tool,cState,Drive is now,ドライブの現在の状態
+tool,notEnc,Not encrypted,暗号化されていない
+tool,enc,Already encrypted,すでに暗号化済み
+tool,cSpace,Encrypt,暗号化する範囲
+tool,whole,Whole drive (slower),ドライブ全体（遅い）
+tool,used,Used space only (faster),使用領域のみ（速い）
+tool,cOs,This is the drive Windows runs from,これは Windows が起動するドライブです
+tool,cWarn,"The drive must be unlocked before you run these commands: you can open it in File Explorer, or it is the Windows drive you are signed in to. A locked drive rejects them. Step 0 checks this. If the drive is locked and you have no key or password for it, nothing can open it.",これらのコマンドを実行する前に、ドライブのロックが解除されている必要があります。エクスプローラーで開ける状態、またはサインイン中の Windows ドライブです。ロックされたドライブはコマンドを拒否します。ステップ 0 でこれを確認します。ドライブがロックされていて鍵もパスワードもない場合、開く方法はありません。
+tool,cCopy,Copy commands,コマンドをコピー
+tool,cNote,"The commands contain no secret. PowerShell asks for the key when they run, so it stays out of the command history. Before your first drive, generate the same key on a second device and compare by eye.",コマンドに秘密は含まれません。PowerShell は実行時に鍵を尋ねるので、鍵はコマンド履歴に残りません。最初のドライブの前に、別の端末で同じ鍵を生成し、目で見比べてください。
+tool,cNoLetter,Enter the drive letter to see the commands.,コマンドを表示するにはドライブ文字を入力してください。
+tool,foot3,A public tool from,公開ツール。提供:
+tool,m_noSentence,Enter your secret sentence in step 1.,ステップ 1 で秘密の文を入力してください。
+tool,m_differ,The two sentence entries differ.,2 回入力した文が一致しません。
+tool,m_machine,Enter the computer name (run: hostname).,コンピューター名を入力してください（実行: hostname）。
+tool,m_letter,Enter the drive letter (one letter).,ドライブ文字を入力してください（1 文字）。
+tool,m_label,Enter the drive label.,ドライブラベルを入力してください。
+tool,m_ver,The key number must be 1 or higher.,鍵番号は 1 以上にしてください。
+tool,m_name,"Enter a name, so each key is different.",鍵ごとに違うものになるよう、名前を入力してください。
+tool,m_range,Enter a number from {0} to {1}.,{0} から {1} の数を入力してください。
+tool,m_weak,"Your sentence is short: {0} words, {1} letters. Make it at least 5 words or 20 letters. Press Next again to use it as it is.",文が短めです: {0} 語、{1} 文字。5 語以上または 20 文字以上にしてください。このまま使うには、もう一度「次へ」を押します。
+tool,m_error,Error: {0},エラー: {0}
+tool,i_res,Result: {0} characters. ,結果: {0} 文字。 
+tool,i_resHy,Result: {0} characters with hyphens. ,結果: ハイフン付きで {0} 文字。 
+tool,i_bits,Strength about {0} bits.,強度は約 {0} ビット。
+tool,i_max,Strength about {0} bits (the most this method gives).,強度は約 {0} ビット（この方式の上限）。
+tool,i_pat, Patterns are the weakest lock. Prefer a 6-digit PIN if the phone allows it., パターンは最も弱いロックです。端末が対応していれば 6 桁の PIN をおすすめします。
+tool,i_pin," Fine where wrong guesses are limited, such as a card or phone.", カードやスマートフォンのように、間違えられる回数が限られる場面なら十分です。
+tool,i_short, Short: use 16 or more where the system allows., 短めです。システムが許すなら 16 以上にしてください。
+tool,i_disk,"48 digits, the format Windows expects for a BitLocker recovery key.",48 桁。Windows が BitLocker 回復キーに求める形式です。
+tool,h1,One sentence. Every key.,ひとつの文。すべての鍵。
+tool,sub,"Remember one sentence. Get any password or PIN back, on any device, whenever you need it.",覚えるのはひとつの文だけ。どのパスワードも PIN も、どの端末でも、必要なときに取り戻せます。
+tool,back,Back,戻る
+tool,next,Next,次へ
+tool,sentenceL,Your secret sentence,あなたの秘密の文
+tool,confirmLink,Type it again to be sure,念のためもう一度入力
+tool,offline,Works offline. Sends nothing.,オフラインで動作。何も送信しません。
+tool,ask2,What do you need a key for?,何のための鍵が必要ですか？
+tool,q3_password,What is this password for?,このパスワードは何用ですか？
+tool,q3_pin,What is this PIN for?,この PIN は何用ですか？
+tool,q3_pattern,Which phone is this pattern for?,このパターンはどのスマートフォン用ですか？
+tool,q3_vault,Which password manager is it for?,どのパスワードマネージャー用ですか？
+tool,q3_dev,Which system is this key for?,この鍵はどのシステム用ですか？
+tool,q3_disk,Which drive do you want to protect?,どのドライブを保護しますか？
+tool,mk_password,Generate my key,鍵を生成
+tool,mk_pin,Generate my key,鍵を生成
+tool,mk_pattern,Generate my key,鍵を生成
+tool,mk_vault,Generate my key,鍵を生成
+tool,mk_dev,Generate my key,鍵を生成
+tool,mk_disk,Generate my key,鍵を生成
+tool,more,More options,その他のオプション
+tool,verTag,Older key,以前の鍵
+tool,another,Make another key,別の鍵を作る
+tool,expired,"For your safety, the key and the sentence were cleared after 10 minutes.",安全のため、鍵と文は 10 分後に消去されました。
+tool,themeAria,Switch between light and dark,ライトとダークを切り替え
+tool,showAria,Show or hide what I type,入力内容の表示と非表示
+tool,loading,Making your key,鍵を作成中
+tool,nameHint,"Use the name written on the thing itself: the site’s address, the app’s name, the phone’s model.",そのもの自体に書かれている名前を使ってください。サイトのアドレス、アプリの名前、スマートフォンの機種名など。
+tool,copyShort,Copy,コピー
+tool,p_machine,e.g. vivobook,例: vivobook
+tool,p_label,e.g. backup1,例: backup1
+tool,cSpaceNote,"Used space only suits a new or empty drive. If the drive held private files before, choose Whole drive, so files you deleted earlier are protected too.",使用領域のみは、新品または空のドライブ向けです。以前に個人的なファイルが入っていたドライブでは「ドライブ全体」を選び、過去に削除したファイルも保護してください。
+tool,howT,How to make a sentence you will not forget,忘れない文の作り方
+tool,how1,Think of a small private memory that nobody else knows.,ほかの誰も知らない、小さな個人的な思い出を思い浮かべます。
+tool,how2,"Write it as one sentence of five words or more (or at least 20 letters), with details: a colour, a place, a number.",それを 5 語以上（または 20 文字以上）のひとつの文にします。色、場所、数字などの細部を入れてください。
+tool,how3,"Do not use a saying, a verse, a song line, or anything you have posted online.",ことわざ、聖句、歌詞、ネットに投稿したことのある言葉は使わないでください。
+tool,exL,Example only. Make your own:,これは例です。自分の文を作ってください:
+tool,ex,my red bike fell near grandma's gate in summer,夏に祖母の家の門のそばで赤い自転車がたおれた
+tool,m_example,"That is the example sentence, and everyone can see it. Make your own.",それは例文で、誰でも見られます。自分の文を作ってください。
+tool,toolsT,Tools,ツール
+tool,opening,Opening your list,リストを開いています
+tool,hintsT,{0} lists in your QR code,QR コードに {0} 件のリスト
+tool,hintsT1,1 list in your QR code,QR コードに 1 件のリスト
+tool,listStarted,List started {0},リスト開始日 {0}
+tool,m_nomatch,This sentence does not open any list in your QR code. Check your typing first: one different word makes a different sentence.,この文では QR コード内のどのリストも開けません。まず入力を確認してください。1 語違えば別の文になります。
+tool,startNew,Start a new list with this sentence,この文で新しいリストを始める
+tool,startNote,"Starting a new list removes nothing. Older lists stay in your QR code, still locked, and open again with their own sentence.",新しいリストを始めても何も削除されません。以前のリストはロックされたまま QR コードに残り、それぞれの文で開きます。
+tool,m_twice,"Type the new sentence again in the second box, then press the button once more.",2 つ目の欄に新しい文をもう一度入力し、ボタンをもう一度押してください。
+tool,m_again,Enter your sentence and press Next.,文を入力して「次へ」を押してください。
+tool,myKeys,My keys ({0}),自分の鍵（{0}）
+tool,newKey,New key,新しい鍵
+tool,madeOn,made {0},作成 {0}
+tool,stillOld,still on the old sentence,まだ古い文のまま
+tool,changedOn,changed {0},変更 {0}
+tool,toChange,To change,要変更
+tool,changed,Changed,変更済み
+tool,keysNote,Keys in the first group are made again from your sentence each time and are never stored. Your list keeps only their names and settings.,最初のグループの鍵は、毎回あなたの文から作り直され、保存されることはありません。リストに入るのは名前と設定だけです。
+tool,pendB,"{0} of {1} keys still to change. Change each one at its account, then mark it here.",{1} 件中 {0} 件の鍵がまだ未変更です。それぞれのアカウントで変更してから、ここで印を付けてください。
+tool,pendNote,Keep your old sentence in mind until every key is changed. Your old list is still in your QR code and opens with the old sentence.,すべての鍵を変更するまで、古い文を覚えておいてください。古いリストは QR コードに残っていて、古い文で開きます。
+tool,activeTag,Current key,現在の鍵
+tool,histT,History,履歴
+tool,active,Current,現在
+tool,del,Delete,削除
+tool,histNote,Tap a date to show that key again. The current key cannot be deleted.,日付をタップすると、その鍵をもう一度表示します。現在の鍵は削除できません。
+tool,sw1,Sign in with your old key,古い鍵でサインインする
+tool,sw2,Set your new key there,そこで新しい鍵を設定する
+tool,sw3,Tell your list it is done,完了したことをリストに伝える
+tool,swOldL,Your old sentence,あなたの古い文
+tool,swShow,Show my old key,古い鍵を表示
+tool,swOldNote,Made from your old sentence.,古い文から作られています。
+tool,swNote,The tool cannot see your account. The mark is removed only when you confirm.,このツールはあなたのアカウントを見られません。印は、あなたが確認したときだけ外れます。
+tool,swDone,I changed it,変更しました
+tool,m_oldNo,That sentence does not open an older list in your QR code.,その文では QR コード内の以前のリストを開けません。
+tool,m_marked,Marked as changed.,変更済みとして印を付けました。
+tool,swDisk,"For a drive, add the new key while the drive is unlocked, then remove the old one. Choose Already encrypted below to get both commands.",ドライブの場合は、ロック解除中に新しい鍵を追加してから古い鍵を削除します。下で「すでに暗号化済み」を選ぶと、両方のコマンドが表示されます。
+tool,tCheckT,Check this copy,このコピーを検証
+tool,tCheckD,Runs the method's 12 published test values inside this copy.,この方式の公開テスト値 12 個を、このコピーの中で実行します。
+tool,tCheckB,Run the check,検証を実行
+tool,m_checking,Checking {0} of 12,検証中 {0} / 12
+tool,m_checkOk,12 of 12 test values passed.,テスト値 12 個中 12 個が合格しました。
+tool,m_checkBad,Only {0} of 12 test values passed. Do not use this copy.,テスト値 12 個中 {0} 個しか合格しませんでした。このコピーは使わないでください。
+tool,saveT,Export my list,リストを書き出す
+tool,tNewT,New sentence,新しい文
+tool,tNewD,"Change your sentence, or start again if you forgot it. Nothing is removed: older lists stay in your QR code, still locked.",文を変更するか、忘れた場合は最初からやり直します。何も削除されません。以前のリストはロックされたまま QR コードに残ります。
+tool,tNewB,Use a new sentence,新しい文を使う
+tool,tFoot,None of these send anything. Your sentence and your keys never leave this device.,これらはどれも何も送信しません。あなたの文と鍵がこの端末の外に出ることはありません。
+tool,saveD,"One QR code holds your locked list. Next time, scan it and type your sentence.",ひとつの QR コードに、ロックされたリストが入ります。次回はそれを読み取り、文を入力してください。
+tool,hintL,List label or hint,リストの名前またはヒント
+tool,hintWarn,Anyone who has the QR code can read this label. Do not use words from your sentence.,QR コードを持つ人は誰でもこの名前を読めます。文に含まれる言葉は使わないでください。
+tool,m_saveNone,There is no list to export yet. Make a key first.,書き出すリストがまだありません。先に鍵を作ってください。
+tool,m_five,"Your sentence is too short to protect an exported list. Make it at least 5 words or 20 letters, then export.",文が短すぎて、書き出したリストを守れません。5 語以上または 20 文字以上にしてから書き出してください。
+tool,m_hintWord,The label repeats a word from your sentence. Choose different words.,名前に文の言葉が含まれています。別の言葉を選んでください。
+tool,m_loaded,Locked lists found: {0}. Type a list’s sentence to open it.,ロックされたリストが見つかりました: {0} 件。開くには、そのリストの文を入力してください。
+tool,m_loadNone,No new list was found in it.,新しいリストは見つかりませんでした。
+tool,m_loadBad,That is not a 1keygen code or keys file.,それは 1keygen のコードでも鍵ファイルでもありません。
+tool,nsD,"Use this if someone may know your sentence, or you want a better one. Nothing is removed.",誰かに文を知られたかもしれないとき、またはより良い文にしたいときに使います。何も削除されません。
+tool,ns0L,Your current sentence,現在の文
+tool,ns1L,Your new sentence,新しい文
+tool,ns2L,Your new sentence again,新しい文をもう一度
+tool,nsNextT,What happens next,このあと起こること
+tool,nsN1,"Your key names are copied into a new list, locked with the new sentence.",鍵の名前が、新しい文でロックされた新しいリストにコピーされます。
+tool,nsN2,Each key is marked until you change it at its account.,各鍵には、アカウントで変更するまで印が付きます。
+tool,nsN3,Your old list stays in your QR code. It opens with your old sentence.,古いリストは QR コードに残ります。古い文で開きます。
+tool,nsForgotT,Forgot your current sentence?,現在の文を忘れましたか？
+tool,nsForgotD,"Close this, type a new sentence on the first screen and choose Start a new list. Your old list stays, still locked, in case you remember.",これを閉じ、最初の画面で新しい文を入力して「新しいリストを始める」を選びます。古いリストは、思い出したときのためにロックされたまま残ります。
+tool,nsDo,Make my new list,新しいリストを作る
+tool,m_nsNoList,Open your list first: type your current sentence on the first screen and make at least one key.,先にリストを開いてください。最初の画面で現在の文を入力し、鍵を 1 つ以上作ります。
+tool,m_nsCur,That is not the sentence you opened this list with.,それは、このリストを開いたときの文ではありません。
+tool,m_nsSame,The new sentence is the same as the current one.,新しい文が現在の文と同じです。
+tool,m_nsFive,Make the new sentence at least 5 words or 20 letters.,新しい文は 5 語以上または 20 文字以上にしてください。
+tool,m_nsDone,Your new list is ready. Change each marked key at its account.,新しいリストの準備ができました。印の付いた鍵を、それぞれのアカウントで変更してください。
+tool,m_nsExists,That sentence already opens a list in your QR code.,その文は、すでに QR コード内のリストを開きます。
+tool,c_stored,A key I was given,受け取った鍵
+tool,c_stored_d,"Recovery codes, a bank PIN, a Wi-Fi password",回復コード、銀行の暗証番号、Wi-Fi のパスワード
+tool,q3_stored,Add a recovery key or a key you were given,回復キーまたは受け取った鍵を追加
+tool,mk_stored,Add to my list,リストに追加
+tool,r_stored,Your stored key,保管している鍵
+tool,stTitleL,Title,タイトル
+tool,stTitleP,e.g. home wifi,例: 自宅の wifi
+tool,stKeyL,The key,鍵
+tool,stKeyN,Typed or pasted by you. The tool does not make or change it.,あなたが入力または貼り付けたものです。ツールが作ったり変えたりすることはありません。
+tool,stWarn,"This key is stored, not made. It is kept inside your list, locked with your sentence. It exists only in the QR code you export: if you lose that, this key is gone. Export your list after adding it.",この鍵は生成されたものではなく、保管されるものです。あなたの文でロックされて、リストの中に入ります。存在するのは、書き出した QR コードの中だけです。それを失うと、この鍵も失われます。追加したら、リストを書き出してください。
+tool,m_stTitle,Give the key a title.,鍵にタイトルを付けてください。
+tool,m_stKey,Type or paste the key.,鍵を入力または貼り付けてください。
+tool,m_stVer,"The key number must be a whole number, 1 or more.",鍵番号は 1 以上の整数にしてください。
+tool,i_stored,Stored in your list exactly as you typed it. It does not depend on your sentence.,入力したとおりにリストに保管されています。あなたの文には依存しません。
+tool,addedOn,added {0},追加 {0}
+tool,grpMade,"Keys we regenerate, never stored",毎回作り直す鍵（保存しません）
+tool,grpStored,Recovery keys and keys you were given,回復キーと受け取った鍵
+tool,unsavedStored,"Keys you added are not exported yet. Export your list, or they are lost when you close this page.",追加した鍵はまだ書き出されていません。リストを書き出さないと、このページを閉じたときに失われます。
+tool,symNote,Tap a symbol to add or remove it.,記号をタップして追加または削除します。
+tool,m_symNone,"Choose at least one symbol, or turn symbols off.",記号を 1 つ以上選ぶか、記号をオフにしてください。
+tool,grpNote,Shown in groups of four for easy reading. The gaps are not part of the key.,読みやすいように 4 文字ずつ区切って表示しています。空白は鍵の一部ではありません。
+tool,replB,Regenerate,再生成
+tool,replQ,"Make a new key? Use this when the key leaked, expired or must be changed. You will then change it at the account.",新しい鍵を作りますか？ 鍵が漏れた、期限が切れた、変更が必要なときに使います。そのあと、アカウント側で変更します。
+tool,replDo,Make a new key,新しい鍵を作る
+tool,cancel,Cancel,キャンセル
+tool,archT,Archived keys ({0}),アーカイブした鍵（{0}）
+tool,archDel,Delete all archived,アーカイブをすべて削除
+tool,archDelSure,Press again to delete all archived keys,もう一度押すと、アーカイブした鍵をすべて削除します
+tool,selGo,Select,選択
+tool,selCount,{0} of {1} chosen,{1} 件中 {0} 件を選択
+tool,selAll,Choose all,すべて選ぶ
+tool,selNote,Deleting removes a name and its history from your list.,削除すると、名前とその履歴がリストから消えます。
+tool,selDo,Delete,削除
+tool,selSure,Sure? Delete {0},本当に？ {0} 件を削除
+tool,m_selDone,Deleted from your list: {0}.,リストから削除しました: {0}。
+tool,m_hintNeed,Give this list a label or a hint before you export.,書き出す前に、このリストに名前かヒントを付けてください。
+tool,modIf,Modify key settings if refused,拒否されたら鍵の設定を変更
+tool,saveLong,Export my list,リストを書き出す
+tool,myKeysB,My keys,自分の鍵
+tool,stUnsaved,Not exported yet,まだ書き出していません
+tool,stSaved,Exported. Keep it somewhere safe.,書き出しました。安全な場所に保管してください。
+tool,stCopy,Your exported list is up to date.,書き出したリストは最新です。
+tool,haveCopy,Open my QR code,自分の QR コードを開く
+tool,saveKey,Add to keys list,鍵リストに追加
+tool,m_kept,Added to your list: {0}.,リストに追加しました: {0}。
+tool,stChanged,Changes not exported yet,変更がまだ書き出されていません
+tool,langA,Language,言語
+tool,pmodeL,Pattern style,パターンの種類
+tool,pEasy,Easy,かんたん
+tool,pComplex,Complex,複雑
+tool,pmodeN,"Easy: neighbouring dots only, and lines never cross. Complex: any move the phone allows.",かんたん: 隣り合う点だけを使い、線は交差しません。複雑: 端末が許すあらゆる動き。
+tool,fileSaved,exported {0},書き出し {0}
+tool,m_savedSame,Exported to {0}.,{0} に書き出しました。
+tool,m_savedDl,"Exported as {0} in your downloads. If an older file with this name is there, keep this new one.",ダウンロードに {0} として書き出しました。同じ名前の古いファイルがある場合は、この新しいほうを残してください。
+tool,selShow,Show,表示
+tool,m_showSkip,{0} of the chosen keys are still to be changed. Open them one at a time.,選んだ鍵のうち {0} 件はまだ変更が必要です。1 件ずつ開いてください。
+tool,rowSet,Settings,設定
+tool,rowNew,Regenerate,再生成
+tool,rowDel,Delete,削除
+tool,rowDelSure,Delete it?,削除しますか？
+tool,rowMore,History and details,履歴と詳細
+tool,rowShow,Show or hide this key,この鍵の表示と非表示
+tool,rowMaking,Making your key…,鍵を作成中…
+tool,m_newV,A new key was made for {0}. Now change it at the account. The old key is in its history.,{0} の新しい鍵を作りました。アカウント側で変更してください。古い鍵は履歴にあります。
+tool,pasteLink,I have it as text,テキストで持っています
+tool,pasteL,Paste your text code or link,テキストコードまたはリンクを貼り付け
+tool,pasteDo,Open,開く
+tool,m_codeLine,Line {0} of the text code has a mistake. Check that line and try again.,テキストコードの {0} 行目に誤りがあります。その行を確認して、もう一度試してください。
+tool,m_codeCut,This code is incomplete or was changed. Scan it or copy it again.,このコードは不完全か、変更されています。もう一度読み取るかコピーしてください。
+tool,m_oldBrowser,This browser is too old to open this list. Use a current browser.,このブラウザーは古すぎて、このリストを開けません。新しいブラウザーを使ってください。
+tool,svNext,Generate my QR code,QR コードを生成
+tool,svPrint,Print,印刷
+tool,svText,Copy as text,テキストとしてコピー
+tool,svFile,Export as a keys file (for the offline tool),鍵ファイルとして書き出す（オフライン版ツール用）
+tool,svInfo,"This QR code holds your locked lists ({0}). Point a phone camera at it, or choose the exported file under “Open my QR code”.",この QR コードには、ロックされたリスト（{0}）が入っています。スマートフォンのカメラを向けるか、書き出したファイルを「自分の QR コードを開く」で選んでください。
+tool,svBig,The QR code exceeds the supported limit.,QR コードが対応上限を超えています。
+tool,m_svImg,Exported as {0} in your downloads.,ダウンロードに {0} として書き出しました。
+tool,m_svText,"Text code copied. Paste it somewhere you keep, such as a note or an email to yourself.",テキストコードをコピーしました。メモや自分宛てのメールなど、保管しておく場所に貼り付けてください。
+tool,m_svNoCopy,This browser did not allow copying. Use Export as file instead.,このブラウザーではコピーできませんでした。代わりに「ファイルとして書き出す」を使ってください。
+tool,svPaper,a printed page,印刷したページ
+tool,svTextName,a text code,テキストコード
+tool,svAlt,Your code as a QR code,QR コードにしたあなたのコード
+tool,pgTitle,My 1keygen code,自分の 1keygen コード
+tool,pg1,"Point a phone camera at this QR code, or open this file at 1keygen.com.",スマートフォンのカメラをこの QR コードに向けるか、このファイルを 1keygen.com で開いてください。
+tool,pg2,Then type your sentence. Without your sentence this page is useless to anyone.,そのあと、あなたの文を入力します。文がなければ、このページは誰の役にも立ちません。
+tool,pgDate,Exported {0},書き出し日 {0}
+tool,pgLists,Lists: {0},リスト: {0}
+tool,pgFoot,A public tool from AMADSYS,AMADSYS の公開ツール
+tool,svExport,Export as file,ファイルとして書き出す
+tool,svMore,Other ways to keep it,ほかの保管方法
+tool,svWhy,Why?,なぜ？
+tool,svTip,"One QR code holds about 2,100 characters of locked data, and recovery keys take most of it. This list is larger. Export it as a file instead: a file has no size limit and opens the same way, under “Open my QR code”.","QR コード 1 つに入るロック済みデータは約 2,100 文字で、その大半を回復キーが占めます。このリストはそれより大きいので、ファイルとして書き出してください。ファイルにはサイズの上限がなく、「自分の QR コードを開く」から同じように開けます。"
+tool,svOnly,This QR code holds this list only ({0}). Your lists together exceed one QR code: open each list and export its own.,この QR コードには、このリスト（{0}）だけが入っています。すべてのリストを合わせると QR コード 1 つに収まりません。リストごとに開いて、それぞれ書き出してください。
+tool,savedOn,exported {0},書き出し {0}
+tool,regen,Regenerate,再生成
+tool,picsAdd,Three pictures · optional,3 つの絵 · 任意
+tool,picsChange,Change,変更
+tool,picsOff,Remove,外す
+tool,picsEye,Show or hide my pictures,自分の絵の表示と非表示
+tool,pics_who,Who,だれ
+tool,pics_what,What,なに
+tool,pics_where,Where,どこ
+tool,picsQ_who,Who?,だれ？
+tool,picsQ_what,What?,なに？
+tool,picsQ_where,Where?,どこ？
+tool,picsSubNew,"An optional extra beside your sentence. Tap the same three pictures, in the same order, every time. They are never stored.",文に添える任意の追加要素です。毎回、同じ 3 つの絵を同じ順番でタップします。絵が保存されることはありません。
+tool,picsSubOpen,This list uses three pictures after your sentence. Tap them in order.,このリストは、文のあとに 3 つの絵を使います。順番にタップしてください。
+tool,picsMove,"The pictures change places every time, so look for the picture, not where it sits.",絵の位置は毎回変わります。場所ではなく、絵そのものを探してください。
+tool,picsWarn,"Make a little story of them, such as “the falcon flies a kite on the mountain”. If you forget them, the keys made with them cannot be made again. Nobody can recover them, including us.",「ハヤブサが山で凧をあげる」のように、小さな物語にしておきましょう。絵を忘れると、それを使って作った鍵は二度と作れません。私たちを含め、誰にも復元できません。
+tool,m_picsSet,"Three pictures chosen. Press the eye to see them, then Next.",3 つの絵を選びました。目のボタンで確認してから「次へ」を押してください。
+tool,m_nomatchPics,"This sentence with these pictures does not open any list here. Check the sentence and the pictures, or start a new list.",この文とこれらの絵では、ここにあるどのリストも開けません。文と絵を確認するか、新しいリストを始めてください。
+tool,hintPics,three pictures,3 つの絵
+tool,picsEnter,Tap my three pictures,自分の 3 つの絵をタップ
+tool,hintPh,"e.g. Work, Family",例: 仕事、家族
+tool,svNote,Locked with your sentence. A forgotten sentence cannot be recovered by anyone.,あなたの文でロックされています。忘れた文は誰にも復元できません。
+tool,rowUndo,Undo,元に戻す
+tool,m_undone,Back to the previous key for {0}.,{0} をひとつ前の鍵に戻しました。
+tool,s1w,"If you forget your sentence, nobody can recover it, including us.",文を忘れると、私たちを含め、誰にも復元できません。
+tool,helpMark,?,?
+tool,part1,Type sentence,文を入力
+tool,part2,Add keys,鍵を追加
+tool,part3,Export list,リストを書き出す
+tool,inclN,Keys included: {0},含まれる鍵: {0}
+tool,inclLists,Locked lists included: {0},含まれるロック済みリスト: {0}
+tool,inclMade,Made from your sentence: only the name is included,文から作る鍵: 名前だけが入ります
+tool,inclKept,"Keys you were given: included, locked",受け取った鍵: ロックされて入ります
+tool,inclOther,Other locked lists exported with it: {0},一緒に書き出される他のロック済みリスト: {0}
+tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,この翻訳は AI が作成したもので、修正が必要な箇所があるかもしれません。言語メニューから英語に切り替えられます。
+landing,cand,Release candidate for review. Not the public release yet.,レビュー用のリリース候補版です。まだ公開版ではありません。
+landing,navHow,How it works,しくみ
+landing,navCheck,Check it yourself,自分で確かめる
+landing,themeAria,Switch between light and dark,ライトとダークを切り替え
+landing,langA,Language,言語
+landing,h1a,One sentence.,ひとつの文。
+landing,h1b,Every key.,すべての鍵。
+landing,lead,"Remember one sentence. Open this site on any device, at any time, and get any password, PIN or recovery key back.",覚えるのはひとつの文だけ。いつでも、どの端末でもこのサイトを開けば、どのパスワードも PIN も回復キーも取り戻せます。
+landing,open,Open the tool,ツールを開く
+landing,facts,Sends nothing. No account. Nothing to install.,何も送信しません。アカウント不要。インストール不要。
+landing,demoCap,Example,例
+landing,demoSen,Your sentence,あなたの文
+landing,demoName,PIN for: bank card,PIN の用途: 銀行カード
+landing,demoNote,The same sentence and name always give the same PIN.,同じ文と同じ名前からは、いつも同じ PIN ができます。
+landing,howT,How it works,しくみ
+landing,howS,"Three steps, and no account.",3 つのステップ。アカウントは不要です。
+landing,s1T,Type your sentence,文を入力する
+landing,s1,"A small private memory, in your own language. It never leaves your device.",あなた自身の言語で書いた、小さな個人的な思い出。端末の外に出ることはありません。
+landing,s2T,Add the keys you need,必要な鍵を追加する
+landing,s2,"A password, a PIN, a phone pattern, a vault key or a disk key. Name each after the thing itself. The same sentence and name always make the same key.",パスワード、PIN、スマートフォンのパターン、保管庫の鍵、ディスクの鍵。それぞれに、そのもの自体の名前を付けます。同じ文と同じ名前からは、いつも同じ鍵ができます。
+landing,s3T,Export one QR code,QR コードをひとつ書き出す
+landing,s3,"It holds your list of names and any recovery keys you were given, locked with your sentence. Next time, scan it and type your sentence.",名前のリストと、受け取った回復キーが、あなたの文でロックされて入ります。次回はそれを読み取り、文を入力してください。
+landing,halfT,One half you remember. The other you can leave anywhere.,半分は覚えておく。もう半分はどこに置いてもいい。
+landing,halfS,Nothing is kept by this site.,このサイトは何も保持しません。
+landing,half1K,Your half,あなたの半分
+landing,half1T,Your sentence,あなたの文
+landing,half1,"Only in your head. It is never written down, never stored and never sent. It makes your passwords and PINs again every time, the same on every device.",頭の中だけにあります。書き留められることも、保存されることも、送信されることもありません。毎回パスワードと PIN を作り直し、どの端末でも同じ結果になります。
+landing,half2K,The other half,もう半分
+landing,half2T,Your QR code,あなたの QR コード
+landing,half2,"One image that holds your list of names and any recovery keys you were given, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.",名前のリストと受け取った回復キーを、あなたの文でロックして収めた 1 枚の画像です。印刷しても、ファイルを保管しても、自分宛てにメールしてもかまいません。文がなければ、誰の役にも立ちません。開くには、スマートフォンのカメラで読み取ります。
+landing,picsT,Optional: three pictures.,任意: 3 つの絵。
+landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and never stored.",「だれ」「なに」「どこ」を自分の順番でタップし、文に添えます。覚えやすく、どの言語でも同じで、保存されることはありません。
+landing,famT,Sound familiar?,心当たりはありませんか？
+landing,famS,The situations 1keygen is for.,1keygen が役立つ場面です。
+landing,f1T,“I forgot it again.”,「また忘れた。」
+landing,f1,"No reset emails. Type your sentence and the site’s name, and the same password comes back.",再設定メールは不要です。文とサイトの名前を入力すれば、同じパスワードが戻ってきます。
+landing,f2T,“I use one password everywhere.”,「どこでも同じパスワードを使っている。」
+landing,f2,"Every site gets its own strong password, and you still remember only one thing.",サイトごとに別々の強いパスワードになり、それでも覚えるのはひとつだけです。
+landing,f3T,“My phone died.”,「スマホが壊れた。」
+landing,f3,"Recovery codes and other keys you were given are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.",回復コードや受け取ったほかの鍵は、印刷できる 1 枚の画像の中にロックされて入っています。どのスマートフォンででも読み取り、文を入力すれば戻ってきます。
+landing,f4T,“The site makes me change it.”,「サイトに変更を求められる。」
+landing,f4,Press Regenerate and you have a new one. Your list remembers which one is current.,「再生成」を押せば新しいものができます。どれが現在のものかは、リストが覚えています。
+landing,f5T,“I already have a password manager.”,「もうパスワードマネージャーを使っている。」
+landing,f5,"Good. Use 1keygen for the keys it cannot keep: your phone’s PIN, your computer’s login, your disk’s recovery key and the manager’s own master password.",それで結構です。1keygen は、マネージャーに預けられない鍵に使ってください。スマートフォンの PIN、パソコンのログイン、ディスクの回復キー、そしてマネージャー自身のマスターパスワードです。
+landing,f6T,"“Work, family and me.”",「仕事、家族、そして自分。」
+landing,f6,Keep separate lists. Each one has its own sentence and its own keys.,リストを分けましょう。リストごとに、別の文と別の鍵を持てます。
+landing,knowT,Know this before you start,始める前に知っておくこと
+landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",文を忘れると、そこから作ったすべての鍵が失われます。私たちを含め、誰にも復元できません。
+landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.",あなたの文を知った人は、あなたの鍵をすべて作れます。チャット、メール、メモには決して入力しないでください。
+landing,k3,Use a different sentence for disks than for passwords.,ディスクにはパスワードとは別の文を使ってください。
+landing,chkT,Check it yourself,自分で確かめる
+landing,chkS,"The tool is one readable file. It works with no internet at all, and you can check that the copy you received is the one we published.",このツールは、中身を読める 1 つのファイルです。インターネットなしで動作し、受け取ったコピーが私たちの公開したものと同じかどうかを確かめられます。
+landing,fpL,SHA-256 of the tool file (1keygen.html),ツールファイル（1keygen.html）の SHA-256
+landing,c1,Download the tool file (1keygen.html).,ツールファイル（1keygen.html）をダウンロードします。
+landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,ダウンロードしたファイルの SHA-256 を計算し、上のフィンガープリントと比べます。
+landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",ツール内の「ツール」で「このコピーを検証」を選びます。公開テスト用の鍵を 12 個作り、照合します。
+landing,later,The offline version and the written method will be published on GitHub with the public release.,オフライン版と方式の説明書は、公開版と同時に GitHub で公開します。
+landing,by,A public tool from,公開ツール。提供:
+landing,method,"Method 1.0. The same inputs always give the same key, on any device.",方式 1.0。同じ入力からは、どの端末でもいつも同じ鍵ができます。
+landing,vid1T,"Why 1keygen, in 30 seconds",なぜ 1keygen か、30 秒で
+landing,vid2T,"Watch it used, step by step · 90 seconds",使い方を順を追って見る · 90 秒
+landing,vidPlay,Play the video,動画を再生
+landing,vidOpen,Watch on YouTube,YouTube で見る
+landing,priv,No cookies and no tracking script in the tool.,ツールには Cookie も追跡スクリプトもありません。
+landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,この翻訳は AI が作成したもので、修正が必要な箇所があるかもしれません。言語メニューから英語に切り替えられます。
