@@ -1,300 +1,124 @@
 ﻿where,key,English,th
-tool,tag,Strong keys from one sentence only you know. Works offline. Sends nothing.,กุญแจที่แข็งแรงจากประโยคเดียวที่มีแต่คุณรู้ ใช้งานได้แบบออฟไลน์ ไม่ส่งข้อมูลใด ๆ
 tool,show,Show what I type,แสดงสิ่งที่ฉันพิมพ์
-tool,again,Type it again (when you create a new key),พิมพ์อีกครั้ง (เมื่อสร้างกุญแจใหม่)
-tool,s1n,"Write it in your own language. Only letters and numbers count: capitals, spaces and punctuation make no difference.",เขียนเป็นภาษาของคุณเอง นับเฉพาะตัวอักษรและตัวเลขเท่านั้น ตัวพิมพ์ใหญ่ ช่องว่าง และเครื่องหมายวรรคตอนไม่มีผล
 tool,s1b,"First time: generate one key here and on a second device, and check that they match. Keyboards can differ.",ครั้งแรก: สร้างกุญแจหนึ่งดอกที่นี่และบนอุปกรณ์เครื่องที่สอง แล้วตรวจว่าตรงกัน แป้นพิมพ์อาจต่างกันได้
 tool,s2,What do you need?,คุณต้องการอะไร
 tool,c_password,Password,รหัสผ่าน
-tool,c_password_d,"Email, websites and apps",อีเมล เว็บไซต์ และแอป
 tool,c_pin,PIN,PIN
-tool,c_pin_d,"Bank, card or phone code",รหัสธนาคาร บัตร หรือโทรศัพท์
 tool,c_pattern,Pattern,รูปแบบ
-tool,c_pattern_d,Swipe lock for a phone,การล็อกแบบลากนิ้วของโทรศัพท์
-tool,c_vault,Vault,ตู้นิรภัย
-tool,c_vault_d,Password manager master key,กุญแจหลักของตัวจัดการรหัสผ่าน
-tool,c_disk,Disk,ดิสก์
-tool,c_disk_d,BitLocker recovery key,คีย์กู้คืน BitLocker
-tool,c_dev,Developer,นักพัฒนา
-tool,c_dev_d,Hex or Base64 secret,ข้อมูลลับแบบ Hex หรือ Base64
-tool,n_password,Website or app name,ชื่อเว็บไซต์หรือแอป
-tool,n_vault,Password manager name,ชื่อตัวจัดการรหัสผ่าน
-tool,n_pin,What the PIN is for,PIN นี้ใช้กับอะไร
-tool,n_pattern,Which phone,โทรศัพท์เครื่องไหน
-tool,n_dev,System or service name,ชื่อระบบหรือบริการ
 tool,p_password,e.g. gmail,เช่น gmail
-tool,p_vault,e.g. keepass,เช่น keepass
 tool,p_pin,e.g. bank card,เช่น บัตรธนาคาร
 tool,p_pattern,e.g. my phone,เช่น โทรศัพท์ของฉัน
-tool,p_dev,e.g. api server,เช่น เซิร์ฟเวอร์ api
-tool,len,Number of characters (8 to 256),จำนวนอักขระ (8 ถึง 256)
-tool,sym,Add symbols (for sites that demand them),เพิ่มสัญลักษณ์ (สำหรับเว็บไซต์ที่บังคับ)
+tool,c_bitlocker,BitLocker key,กุญแจ BitLocker
+tool,p_bitlocker,e.g. laptop disk C,เช่น ดิสก์ C ของแล็ปท็อป
+tool,blOld,"If your disk still uses the old key, change it in Windows first, then export.",หากดิสก์ยังใช้กุญแจเก่า ให้เปลี่ยนใน Windows ก่อน แล้วจึงส่งออก
+tool,blFaqT,How do I use a BitLocker key?,ฉันจะใช้กุญแจ BitLocker อย่างไร
+tool,blH1,Before you start,ก่อนเริ่ม
+tool,blB1,Open Windows PowerShell as administrator. Keep the recovery key that Windows gave you: do not remove it.,เปิด Windows PowerShell แบบผู้ดูแลระบบ เก็บกุญแจกู้คืนที่ Windows ให้คุณไว้ อย่าลบทิ้ง
+tool,blH2,Add the key,เพิ่มกุญแจ
+tool,blB2,"Copy the key from 1keygen, then run these two lines. The first one waits for you to paste the key.",คัดลอกกุญแจจาก 1keygen แล้วรันสองบรรทัดนี้ บรรทัดแรกจะรอให้คุณวางกุญแจ
+tool,blH3,Test that it unlocks,ทดสอบว่าปลดล็อกได้
+tool,blB3,"Lock the drive and open it again with the key. If it opens, the key works.",ล็อกไดรฟ์แล้วเปิดอีกครั้งด้วยกุญแจ ถ้าเปิดได้ แสดงว่ากุญแจใช้ได้
+tool,blH4,Change it later,เปลี่ยนภายหลัง
+tool,blB4,"Generate the new key with Replace, add it in Windows, test it, then remove the old 1keygen key with the lines below. Then export your keys.",สร้างกุญแจใหม่ด้วย แทนที่ เพิ่มใน Windows ทดสอบ แล้วลบกุญแจ 1keygen เก่าด้วยบรรทัดด้านล่าง จากนั้นส่งออกกุญแจของคุณ
+tool,blH5,Three things,สามข้อ
+tool,blB5,"Paste the key when you are asked; never type it into the command. Never copy a key ID by hand. ""Protection Off"" shows until encryption is on.",วางกุญแจเมื่อถูกถาม อย่าพิมพ์ลงในคำสั่ง อย่าคัดลอกรหัสกุญแจด้วยมือ “Protection Off” จะแสดงจนกว่าจะเปิดการเข้ารหัส
+tool,blH6,Which disks,ดิสก์ไหนบ้าง
+tool,blB6,These lines are for a data drive (E: in the example; use your own drive letter). Other cases are not described here yet.,บรรทัดเหล่านี้ใช้กับไดรฟ์ข้อมูล (ตัวอย่างคือ E: ให้ใช้อักษรไดรฟ์ของคุณ) กรณีอื่นยังไม่ได้อธิบายที่นี่
+tool,blH7,Keep in mind,โปรดจำไว้
+tool,blB7,Whoever has your sentence has your disk key.,ใครมีประโยคของคุณ ก็มีกุญแจดิสก์ของคุณ
+tool,len,Key length (8 to 256),ความยาว (8 ถึง 256)
+tool,sym,Add symbols,เพิ่มสัญลักษณ์
 tool,digitsL,Number of digits,จำนวนหลัก
 tool,dotsL,Number of dots,จำนวนจุด
-tool,fmt,Format,รูปแบบ
-tool,bytes,Key size in bytes (16 to 256),ขนาดกุญแจเป็นไบต์ (16 ถึง 256)
-tool,diskWarn,"Use a different sentence for disks than for passwords. If an app ever leaks a password, an attacker can use it to guess that sentence offline.",ใช้ประโยคสำหรับดิสก์ที่ต่างจากประโยคสำหรับรหัสผ่าน หากแอปใดทำรหัสผ่านรั่ว ผู้โจมตีอาจใช้มันเดาประโยคนั้นแบบออฟไลน์ได้
-tool,devType,Drive type,ประเภทไดรฟ์
-tool,internal,Internal,ภายใน
-tool,external,External,ภายนอก
-tool,machine,Computer name,ชื่อคอมพิวเตอร์
-tool,letter,Drive letter,อักษรไดรฟ์
 tool,label,Drive label,ชื่อไดรฟ์
-tool,hintInt,"Use the letter the drive has now. If Windows changes the letter later, keep typing the original one here.",ใช้อักษรที่ไดรฟ์มีอยู่ตอนนี้ หาก Windows เปลี่ยนอักษรในภายหลัง ให้พิมพ์อักษรเดิมที่นี่ต่อไป
-tool,hintExt,"Drive label is the name shown for the drive in File Explorer. Type it the same way every time, even if you rename the drive later.",ชื่อไดรฟ์คือชื่อที่ File Explorer แสดงสำหรับไดรฟ์นั้น พิมพ์ให้เหมือนเดิมทุกครั้ง แม้คุณจะเปลี่ยนชื่อไดรฟ์ในภายหลัง
 tool,go,Generate,สร้าง
 tool,r_password,Your password,รหัสผ่านของคุณ
-tool,r_vault,Your vault key,กุญแจตู้นิรภัยของคุณ
 tool,r_pin,Your PIN,PIN ของคุณ
-tool,r_pattern,Your pattern,รูปแบบของคุณ
-tool,r_dev,Your key,กุญแจของคุณ
-tool,r_disk,Your BitLocker recovery key,คีย์กู้คืน BitLocker ของคุณ
-tool,patNote,"Start at the dot with the dark ring and follow the numbers. Dots are numbered 1 to 9, left to right, top to bottom.",เริ่มที่จุดซึ่งมีวงแหวนสีเข้ม แล้วไล่ตามตัวเลข จุดมีหมายเลข 1 ถึง 9 จากซ้ายไปขวา บนลงล่าง
 tool,ariaPat,Phone pattern,รูปแบบปลดล็อกโทรศัพท์
-tool,replay,Show the pattern again,แสดงรูปแบบอีกครั้ง
 tool,copy,Copy,คัดลอก
 tool,copied,Copied,คัดลอกแล้ว
 tool,copyNA,Copy not available here,คัดลอกที่นี่ไม่ได้
 tool,copyBlocked,Copy blocked by browser,เบราว์เซอร์บล็อกการคัดลอก
-tool,cmdTitle,Commands to run in PowerShell (as Administrator),คำสั่งสำหรับรันใน PowerShell (ในฐานะผู้ดูแลระบบ)
-tool,cLetter,Drive letter in Windows now,อักษรไดรฟ์ใน Windows ตอนนี้
-tool,cState,Drive is now,ตอนนี้ไดรฟ์
-tool,notEnc,Not encrypted,ยังไม่เข้ารหัส
-tool,enc,Already encrypted,เข้ารหัสแล้ว
-tool,cSpace,Encrypt,เข้ารหัส
-tool,whole,Whole drive (slower),ทั้งไดรฟ์ (ช้ากว่า)
-tool,used,Used space only (faster),เฉพาะพื้นที่ที่ใช้ (เร็วกว่า)
-tool,cOs,This is the drive Windows runs from,นี่คือไดรฟ์ที่ Windows ทำงานอยู่
-tool,cWarn,"The drive must be unlocked before you run these commands: you can open it in File Explorer, or it is the Windows drive you are signed in to. A locked drive rejects them. Step 0 checks this. If the drive is locked and you have no key or password for it, nothing can open it.",ต้องปลดล็อกไดรฟ์ก่อนรันคำสั่งเหล่านี้ คือคุณเปิดมันใน File Explorer ได้ หรือเป็นไดรฟ์ Windows ที่คุณลงชื่อเข้าใช้อยู่ ไดรฟ์ที่ล็อกอยู่จะปฏิเสธคำสั่ง ขั้นตอน 0 ตรวจสอบเรื่องนี้ หากไดรฟ์ล็อกอยู่และคุณไม่มีกุญแจหรือรหัสผ่านของมัน ก็ไม่มีอะไรเปิดมันได้
-tool,cCopy,Copy commands,คัดลอกคำสั่ง
-tool,cNote,"The commands contain no secret. PowerShell asks for the key when they run, so it stays out of the command history. Before your first drive, generate the same key on a second device and compare by eye.",คำสั่งไม่มีข้อมูลลับ PowerShell จะถามกุญแจตอนรัน จึงไม่ค้างอยู่ในประวัติคำสั่ง ก่อนทำไดรฟ์แรก ให้สร้างกุญแจเดียวกันบนอุปกรณ์เครื่องที่สองแล้วเทียบด้วยตา
-tool,cNoLetter,Enter the drive letter to see the commands.,ใส่อักษรไดรฟ์เพื่อดูคำสั่ง
 tool,foot3,A public tool from,เครื่องมือสาธารณะจาก
-tool,m_noSentence,Enter your secret sentence in step 1.,ใส่ประโยคลับของคุณในขั้นตอนที่ 1
-tool,m_differ,The two sentence entries differ.,ประโยคที่พิมพ์สองครั้งไม่ตรงกัน
-tool,m_machine,Enter the computer name (run: hostname).,ใส่ชื่อคอมพิวเตอร์ (รัน: hostname)
-tool,m_letter,Enter the drive letter (one letter).,ใส่อักษรไดรฟ์ (หนึ่งตัวอักษร)
-tool,m_label,Enter the drive label.,ใส่ชื่อไดรฟ์
-tool,m_ver,The key number must be 1 or higher.,หมายเลขกุญแจต้องเป็น 1 ขึ้นไป
-tool,m_name,"Enter a name, so each key is different.",ใส่ชื่อ เพื่อให้กุญแจแต่ละดอกต่างกัน
+tool,m_name,Enter a name.,ใส่ชื่อ
 tool,m_range,Enter a number from {0} to {1}.,ใส่ตัวเลขตั้งแต่ {0} ถึง {1}
-tool,m_weak,"Your sentence is short: {0} words, {1} letters. Make it at least 5 words or 20 letters. Press Next again to use it as it is.",ประโยคของคุณสั้น: {0} คำ {1} ตัวอักษร ทำให้ยาวอย่างน้อย 5 คำหรือ 20 ตัวอักษร กด ถัดไป อีกครั้งเพื่อใช้ตามนี้
 tool,m_error,Error: {0},ข้อผิดพลาด: {0}
-tool,i_res,Result: {0} characters. ,ผลลัพธ์: {0} อักขระ 
-tool,i_resHy,Result: {0} characters with hyphens. ,ผลลัพธ์: {0} อักขระพร้อมขีดกลาง 
-tool,i_bits,Strength about {0} bits.,ความแข็งแรงประมาณ {0} บิต
-tool,i_max,Strength about {0} bits (the most this method gives).,ความแข็งแรงประมาณ {0} บิต (สูงสุดที่วิธีนี้ให้ได้)
-tool,i_pat, Patterns are the weakest lock. Prefer a 6-digit PIN if the phone allows it., รูปแบบเป็นการล็อกที่อ่อนที่สุด ควรใช้ PIN 6 หลักหากโทรศัพท์รองรับ
-tool,i_pin," Fine where wrong guesses are limited, such as a card or phone.", ใช้ได้ดีในที่ที่จำกัดการเดาผิด เช่น บัตรหรือโทรศัพท์
-tool,i_short, Short: use 16 or more where the system allows., สั้น: ใช้ 16 ขึ้นไปหากระบบรองรับ
-tool,i_disk,"48 digits, the format Windows expects for a BitLocker recovery key.",48 หลัก ตามรูปแบบที่ Windows ต้องการสำหรับคีย์กู้คืน BitLocker
-tool,h1,One sentence. Every key.,ประโยคเดียว กุญแจทุกดอก
-tool,sub,"Remember one sentence. Get any password or PIN back, on any device, whenever you need it.",จำประโยคเดียว แล้วเอารหัสผ่านหรือ PIN ใดก็ได้กลับมา บนอุปกรณ์ใดก็ได้ เมื่อไรก็ตามที่ต้องการ
-tool,back,Back,ย้อนกลับ
-tool,next,Next,ถัดไป
+tool,create,Create keys,สร้างกุญแจ
+tool,openList,Open your keys,เปิดกุญแจของฉัน
+tool,closeOver,Close and start over,ปิดและเริ่มใหม่
 tool,sentenceL,Your secret sentence,ประโยคลับของคุณ
 tool,confirmLink,Type it again to be sure,พิมพ์อีกครั้งเพื่อความแน่ใจ
 tool,offline,Works offline. Sends nothing.,ใช้งานได้แบบออฟไลน์ ไม่ส่งข้อมูลใด ๆ
-tool,ask2,What do you need a key for?,คุณต้องการกุญแจสำหรับอะไร
-tool,q3_password,What is this password for?,รหัสผ่านนี้ใช้กับอะไร
-tool,q3_pin,What is this PIN for?,PIN นี้ใช้กับอะไร
-tool,q3_pattern,Which phone is this pattern for?,รูปแบบนี้สำหรับโทรศัพท์เครื่องไหน
-tool,q3_vault,Which password manager is it for?,สำหรับตัวจัดการรหัสผ่านตัวไหน
-tool,q3_dev,Which system is this key for?,กุญแจนี้สำหรับระบบใด
-tool,q3_disk,Which drive do you want to protect?,คุณต้องการปกป้องไดรฟ์ไหน
-tool,mk_password,Generate my key,สร้างกุญแจของฉัน
-tool,mk_pin,Generate my key,สร้างกุญแจของฉัน
-tool,mk_pattern,Generate my key,สร้างกุญแจของฉัน
-tool,mk_vault,Generate my key,สร้างกุญแจของฉัน
-tool,mk_dev,Generate my key,สร้างกุญแจของฉัน
-tool,mk_disk,Generate my key,สร้างกุญแจของฉัน
-tool,more,More options,ตัวเลือกเพิ่มเติม
-tool,verTag,Older key,กุญแจเก่า
-tool,another,Make another key,สร้างกุญแจอีกดอก
-tool,expired,"For your safety, the key and the sentence were cleared after 10 minutes.",เพื่อความปลอดภัยของคุณ กุญแจและประโยคถูกล้างหลังผ่านไป 10 นาที
 tool,themeAria,Switch between light and dark,สลับระหว่างสว่างและมืด
 tool,showAria,Show or hide what I type,แสดงหรือซ่อนสิ่งที่ฉันพิมพ์
-tool,loading,Making your key,กำลังสร้างกุญแจของคุณ
-tool,nameHint,"Use the name written on the thing itself: the site’s address, the app’s name, the phone’s model.",ใช้ชื่อที่เขียนอยู่บนสิ่งนั้นเอง: ที่อยู่เว็บไซต์ ชื่อแอป รุ่นของโทรศัพท์
+tool,loading,Generating your key,กำลังสร้างกุญแจ
 tool,copyShort,Copy,คัดลอก
-tool,p_machine,e.g. vivobook,เช่น vivobook
-tool,p_label,e.g. backup1,เช่น backup1
-tool,cSpaceNote,"Used space only suits a new or empty drive. If the drive held private files before, choose Whole drive, so files you deleted earlier are protected too.",เฉพาะพื้นที่ที่ใช้เหมาะกับไดรฟ์ใหม่หรือไดรฟ์ว่าง หากไดรฟ์เคยมีไฟล์ส่วนตัว ให้เลือก ทั้งไดรฟ์ เพื่อให้ไฟล์ที่ลบไปก่อนหน้าได้รับการปกป้องด้วย
-tool,howT,How to make a sentence you will not forget,วิธีสร้างประโยคที่คุณจะไม่ลืม
-tool,how1,Think of a small private memory that nobody else knows.,นึกถึงความทรงจำส่วนตัวเล็ก ๆ ที่ไม่มีใครอื่นรู้
-tool,how2,"Write it as one sentence of five words or more (or at least 20 letters), with details: a colour, a place, a number.",เขียนเป็นหนึ่งประโยคที่มีห้าคำขึ้นไป (หรืออย่างน้อย 20 ตัวอักษร) พร้อมรายละเอียด: สี สถานที่ ตัวเลข
-tool,how3,"Do not use a saying, a verse, a song line, or anything you have posted online.",อย่าใช้สุภาษิต บทสวด เนื้อเพลง หรือสิ่งใดที่คุณเคยโพสต์ออนไลน์
+tool,howT,Choosing a strong sentence,การเลือกประโยคที่แข็งแรง
+tool,how1,Use at least 4 different words and 12 letters.,ใช้อย่างน้อย 20 ตัวอักษร หรือ 4 คำที่ต่างกันและ 12 ตัวอักษรหากเว้นวรรคระหว่างคำ
+tool,how2,"Choose a private memory, not a quote, a proverb, or anything posted online.",เลือกความทรงจำส่วนตัว ไม่ใช่คำคม สุภาษิต หรือสิ่งที่โพสต์ออนไลน์
+tool,how3,"Write it in your own language. Spaces, symbols, punctuation and capital letters don't matter.",เขียนเป็นภาษาของคุณ การเว้นวรรค สัญลักษณ์ และเครื่องหมายวรรคตอนไม่มีผล
 tool,exL,Example only. Make your own:,ตัวอย่างเท่านั้น สร้างของคุณเอง:
 tool,ex,my red bike fell near grandma's gate in summer,จักรยานสีแดงของฉันล้มใกล้ประตูบ้านยายตอนหน้าร้อน
-tool,m_example,"That is the example sentence, and everyone can see it. Make your own.",นั่นคือประโยคตัวอย่าง และทุกคนเห็นได้ สร้างของคุณเอง
-tool,toolsT,Tools,เครื่องมือ
-tool,opening,Opening your list,กำลังเปิดรายการของคุณ
-tool,hintsT,{0} lists in your QR code,{0} รายการในคิวอาร์โค้ดของคุณ
-tool,hintsT1,1 list in your QR code,1 รายการในคิวอาร์โค้ดของคุณ
-tool,listStarted,List started {0},เริ่มรายการเมื่อ {0}
-tool,m_nomatch,This sentence does not open any list in your QR code. Check your typing first: one different word makes a different sentence.,ประโยคนี้เปิดรายการใดในคิวอาร์โค้ดของคุณไม่ได้ ตรวจการพิมพ์ก่อน: ต่างกันคำเดียวก็กลายเป็นอีกประโยค
-tool,startNew,Start a new list with this sentence,เริ่มรายการใหม่ด้วยประโยคนี้
-tool,startNote,"Starting a new list removes nothing. Older lists stay in your QR code, still locked, and open again with their own sentence.",การเริ่มรายการใหม่ไม่ลบสิ่งใด รายการเก่ายังอยู่ในคิวอาร์โค้ดของคุณ ยังล็อกอยู่ และเปิดได้ด้วยประโยคของมันเอง
-tool,m_twice,"Type the new sentence again in the second box, then press the button once more.",พิมพ์ประโยคใหม่อีกครั้งในช่องที่สอง แล้วกดปุ่มอีกครั้ง
-tool,m_again,Enter your sentence and press Next.,ใส่ประโยคของคุณแล้วกด ถัดไป
-tool,myKeys,My keys ({0}),กุญแจของฉัน ({0})
-tool,newKey,New key,กุญแจใหม่
-tool,madeOn,made {0},สร้างเมื่อ {0}
-tool,stillOld,still on the old sentence,ยังใช้ประโยคเก่า
-tool,changedOn,changed {0},เปลี่ยนเมื่อ {0}
-tool,toChange,To change,ต้องเปลี่ยน
-tool,changed,Changed,เปลี่ยนแล้ว
-tool,keysNote,Keys in the first group are made again from your sentence each time and are never stored. Your list keeps only their names and settings.,กุญแจในกลุ่มแรกถูกสร้างใหม่จากประโยคของคุณทุกครั้งและไม่เคยถูกเก็บ รายการของคุณมีเพียงชื่อและการตั้งค่าของมัน
-tool,pendB,"{0} of {1} keys still to change. Change each one at its account, then mark it here.",ยังเหลือ {0} จาก {1} ดอกที่ต้องเปลี่ยน เปลี่ยนแต่ละดอกที่บัญชีของมัน แล้วทำเครื่องหมายที่นี่
-tool,pendNote,Keep your old sentence in mind until every key is changed. Your old list is still in your QR code and opens with the old sentence.,จำประโยคเก่าไว้จนกว่าจะเปลี่ยนกุญแจครบ รายการเก่ายังอยู่ในคิวอาร์โค้ดของคุณและเปิดได้ด้วยประโยคเก่า
-tool,activeTag,Current key,กุญแจปัจจุบัน
-tool,histT,History,ประวัติ
-tool,active,Current,ปัจจุบัน
+tool,m_example,That is the example sentence. Make your own.,นั่นคือประโยคตัวอย่าง เขียนประโยคของคุณเอง
+tool,opening,Opening your keys,กำลังเปิดกุญแจของคุณ
+tool,m_nomatch1,Sentence doesn't match. Please check your spelling and try again.,ประโยคไม่ตรงกัน ตรวจการสะกดแล้วลองอีกครั้ง
+tool,m_nomatch3,"This sentence doesn't match. 1keygen never stores sentences, and no one can recover them. Close this window and try again later.",ประโยคนี้ไม่ตรงกัน ประโยคไม่เคยถูกเก็บและกู้คืนไม่ได้ ปิดหน้าต่างนี้แล้วลองใหม่ภายหลัง
+tool,m_nomatchPics1,Sentence or pictures don't match. Please check them and try again.,ประโยคหรือภาพไม่ตรงกัน ตรวจดูแล้วลองอีกครั้ง
+tool,m_nomatchPics3,"This sentence or these pictures don't match. 1keygen never stores sentences or pictures, and no one can recover them. Close this window and try again later.",ประโยคหรือภาพเหล่านี้ไม่ตรงกัน ประโยคและภาพไม่เคยถูกเก็บและกู้คืนไม่ได้ ปิดหน้าต่างนี้แล้วลองใหม่ภายหลัง
+tool,m_again,Enter your sentence to continue.,ป้อนประโยคเพื่อทำต่อ
 tool,del,Delete,ลบ
-tool,histNote,Tap a date to show that key again. The current key cannot be deleted.,แตะวันที่เพื่อแสดงกุญแจดอกนั้นอีกครั้ง ลบกุญแจปัจจุบันไม่ได้
-tool,sw1,Sign in with your old key,ลงชื่อเข้าใช้ด้วยกุญแจเก่า
-tool,sw2,Set your new key there,ตั้งกุญแจใหม่ของคุณที่นั่น
-tool,sw3,Tell your list it is done,บอกรายการของคุณว่าเสร็จแล้ว
-tool,swOldL,Your old sentence,ประโยคเก่าของคุณ
-tool,swShow,Show my old key,แสดงกุญแจเก่าของฉัน
-tool,swOldNote,Made from your old sentence.,สร้างจากประโยคเก่าของคุณ
-tool,swNote,The tool cannot see your account. The mark is removed only when you confirm.,เครื่องมือมองไม่เห็นบัญชีของคุณ เครื่องหมายจะถูกเอาออกเมื่อคุณยืนยันเท่านั้น
-tool,swDone,I changed it,ฉันเปลี่ยนแล้ว
-tool,m_oldNo,That sentence does not open an older list in your QR code.,ประโยคนั้นเปิดรายการเก่าในคิวอาร์โค้ดของคุณไม่ได้
-tool,m_marked,Marked as changed.,ทำเครื่องหมายว่าเปลี่ยนแล้ว
-tool,swDisk,"For a drive, add the new key while the drive is unlocked, then remove the old one. Choose Already encrypted below to get both commands.",สำหรับไดรฟ์ ให้เพิ่มกุญแจใหม่ขณะที่ไดรฟ์ปลดล็อกอยู่ แล้วจึงเอากุญแจเก่าออก เลือก เข้ารหัสแล้ว ด้านล่างเพื่อรับทั้งสองคำสั่ง
 tool,tCheckT,Check this copy,ตรวจสอบสำเนานี้
-tool,tCheckD,Runs the method's 12 published test values inside this copy.,รันค่าทดสอบ 12 ค่าที่เผยแพร่ของวิธีนี้ภายในสำเนานี้
-tool,tCheckB,Run the check,เริ่มตรวจสอบ
-tool,m_checking,Checking {0} of 12,กำลังตรวจ {0} จาก 12
-tool,m_checkOk,12 of 12 test values passed.,ค่าทดสอบผ่าน 12 จาก 12
-tool,m_checkBad,Only {0} of 12 test values passed. Do not use this copy.,ค่าทดสอบผ่านเพียง {0} จาก 12 อย่าใช้สำเนานี้
-tool,saveT,Export my list,ส่งออกรายการของฉัน
-tool,tNewT,New sentence,ประโยคใหม่
-tool,tNewD,"Change your sentence, or start again if you forgot it. Nothing is removed: older lists stay in your QR code, still locked.",เปลี่ยนประโยคของคุณ หรือเริ่มใหม่หากลืม ไม่มีสิ่งใดถูกลบ: รายการเก่ายังอยู่ในคิวอาร์โค้ดของคุณ ยังล็อกอยู่
-tool,tNewB,Use a new sentence,ใช้ประโยคใหม่
-tool,tFoot,None of these send anything. Your sentence and your keys never leave this device.,ไม่มีข้อใดในนี้ส่งข้อมูลออกไป ประโยคและกุญแจของคุณไม่เคยออกจากอุปกรณ์นี้
-tool,saveD,"One QR code holds your locked list. Next time, scan it and type your sentence.",คิวอาร์โค้ดเดียวเก็บรายการที่ล็อกของคุณ ครั้งหน้าให้สแกนแล้วพิมพ์ประโยคของคุณ
-tool,hintL,List label or hint,ชื่อหรือคำใบ้ของรายการ
-tool,hintWarn,Anyone who has the QR code can read this label. Do not use words from your sentence.,ใครก็ตามที่มีคิวอาร์โค้ดจะอ่านชื่อนี้ได้ อย่าใช้คำจากประโยคของคุณ
-tool,m_saveNone,There is no list to export yet. Make a key first.,ยังไม่มีรายการให้ส่งออก สร้างกุญแจก่อน
-tool,m_five,"Your sentence is too short to protect an exported list. Make it at least 5 words or 20 letters, then export.",ประโยคของคุณสั้นเกินกว่าจะปกป้องรายการที่ส่งออก ทำให้ยาวอย่างน้อย 5 คำหรือ 20 ตัวอักษร แล้วจึงส่งออก
-tool,m_hintWord,The label repeats a word from your sentence. Choose different words.,ชื่อนี้ซ้ำกับคำในประโยคของคุณ เลือกคำอื่น
-tool,m_loaded,Locked lists found: {0}. Type a list’s sentence to open it.,พบรายการที่ล็อก: {0} พิมพ์ประโยคของรายการเพื่อเปิด
-tool,m_loadNone,No new list was found in it.,ไม่พบรายการใหม่ในนั้น
-tool,m_loadBad,That is not a 1keygen code or keys file.,นั่นไม่ใช่โค้ด 1keygen หรือไฟล์กุญแจ
-tool,nsD,"Use this if someone may know your sentence, or you want a better one. Nothing is removed.",ใช้เมื่ออาจมีคนรู้ประโยคของคุณ หรือคุณอยากได้ประโยคที่ดีกว่า ไม่มีสิ่งใดถูกลบ
-tool,ns0L,Your current sentence,ประโยคปัจจุบันของคุณ
-tool,ns1L,Your new sentence,ประโยคใหม่ของคุณ
-tool,ns2L,Your new sentence again,ประโยคใหม่ของคุณอีกครั้ง
-tool,nsNextT,What happens next,สิ่งที่จะเกิดขึ้นต่อไป
-tool,nsN1,"Your key names are copied into a new list, locked with the new sentence.",ชื่อกุญแจของคุณจะถูกคัดลอกไปยังรายการใหม่ที่ล็อกด้วยประโยคใหม่
-tool,nsN2,Each key is marked until you change it at its account.,กุญแจแต่ละดอกจะถูกทำเครื่องหมายไว้จนกว่าคุณจะเปลี่ยนมันที่บัญชี
-tool,nsN3,Your old list stays in your QR code. It opens with your old sentence.,รายการเก่ายังอยู่ในคิวอาร์โค้ดของคุณ เปิดได้ด้วยประโยคเก่า
-tool,nsForgotT,Forgot your current sentence?,ลืมประโยคปัจจุบันหรือ
-tool,nsForgotD,"Close this, type a new sentence on the first screen and choose Start a new list. Your old list stays, still locked, in case you remember.",ปิดหน้านี้ พิมพ์ประโยคใหม่ในหน้าจอแรก แล้วเลือก เริ่มรายการใหม่ รายการเก่ายังอยู่ ยังล็อกอยู่ เผื่อคุณนึกออก
-tool,nsDo,Make my new list,สร้างรายการใหม่ของฉัน
-tool,m_nsNoList,Open your list first: type your current sentence on the first screen and make at least one key.,เปิดรายการของคุณก่อน: พิมพ์ประโยคปัจจุบันในหน้าจอแรกและสร้างกุญแจอย่างน้อยหนึ่งดอก
-tool,m_nsCur,That is not the sentence you opened this list with.,นั่นไม่ใช่ประโยคที่คุณใช้เปิดรายการนี้
-tool,m_nsSame,The new sentence is the same as the current one.,ประโยคใหม่เหมือนกับประโยคปัจจุบัน
-tool,m_nsFive,Make the new sentence at least 5 words or 20 letters.,ทำให้ประโยคใหม่ยาวอย่างน้อย 5 คำหรือ 20 ตัวอักษร
-tool,m_nsDone,Your new list is ready. Change each marked key at its account.,รายการใหม่ของคุณพร้อมแล้ว เปลี่ยนกุญแจที่ทำเครื่องหมายไว้แต่ละดอกที่บัญชีของมัน
-tool,m_nsExists,That sentence already opens a list in your QR code.,ประโยคนั้นเปิดรายการหนึ่งในคิวอาร์โค้ดของคุณอยู่แล้ว
-tool,c_stored,A key I was given,กุญแจที่ฉันได้รับมา
-tool,c_stored_d,"Recovery codes, a bank PIN, a Wi-Fi password",รหัสกู้คืน PIN ธนาคาร รหัสผ่าน Wi-Fi
-tool,q3_stored,Add a recovery key or a key you were given,เพิ่มคีย์กู้คืนหรือกุญแจที่คุณได้รับมา
-tool,mk_stored,Add to my list,เพิ่มลงในรายการของฉัน
-tool,r_stored,Your stored key,กุญแจที่คุณเก็บไว้
-tool,stTitleL,Title,ชื่อเรื่อง
-tool,stTitleP,e.g. home wifi,เช่น wifi บ้าน
+tool,aboutProd,Product,ผลิตภัณฑ์
+tool,aboutVer,Version,เวอร์ชัน
+tool,aboutMeth,Method,วิธีการ
+tool,aboutVerify,"To verify this copy is genuine, match its code with the one on 1keygen.com.",เพื่อตรวจว่าสำเนานี้ของแท้ ให้เทียบโค้ดของมันกับโค้ดบน 1keygen.com
+tool,licB,Licences,สัญญาอนุญาต
+tool,tCheckD,Checks that this copy makes keys exactly as published.,ตรวจว่าสำเนานี้สร้างกุญแจตรงตามที่เผยแพร่
+tool,m_checking,Checking…,กำลังตรวจสอบ…
+tool,m_checkOk,All test values passed.,ค่าทดสอบทั้งหมดผ่าน
+tool,m_checkBad,Some test values failed. Do not use this copy.,ค่าทดสอบบางค่าไม่ผ่าน อย่าใช้สำเนานี้
+tool,saveT,Export my keys,ส่งออกกุญแจของฉัน
+tool,tFoot,1keygen sends nothing. Your sentence and keys never leave this device.,ไม่ส่งข้อมูลใด ๆ ประโยคและกุญแจของคุณไม่เคยออกจากอุปกรณ์นี้
+tool,m_saveNone,Add a key first.,เพิ่มกุญแจก่อน
+tool,m_five,"Your sentence is too short to protect an exported list. Use at least 4 different words and 12 letters, then export.",ประโยคของคุณสั้นเกินกว่าจะปกป้องรายการที่ส่งออก ใช้อย่างน้อย 20 ตัวอักษร แล้วจึงส่งออก
+tool,m_loadNone,No 1keygen keys were found in it.,ไม่พบรายการใหม่ในนั้น
+tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,ตรวจสอบว่าเป็นโค้ด QR 1keygen หรือไฟล์กุญแจของคุณ
+tool,mk_stored,Add key,เพิ่มกุญแจ
 tool,stKeyL,The key,กุญแจ
-tool,stKeyN,Typed or pasted by you. The tool does not make or change it.,คุณพิมพ์หรือวางเอง เครื่องมือไม่ได้สร้างหรือเปลี่ยนแปลงมัน
-tool,stWarn,"This key is stored, not made. It is kept inside your list, locked with your sentence. It exists only in the QR code you export: if you lose that, this key is gone. Export your list after adding it.",กุญแจนี้ถูกเก็บไว้ ไม่ได้ถูกสร้าง มันอยู่ในรายการของคุณ ล็อกด้วยประโยคของคุณ มันมีอยู่เฉพาะในคิวอาร์โค้ดที่คุณส่งออก หากทำหาย กุญแจนี้ก็หายไปด้วย ส่งออกรายการของคุณหลังจากเพิ่มมัน
-tool,m_stTitle,Give the key a title.,ตั้งชื่อเรื่องให้กุญแจ
 tool,m_stKey,Type or paste the key.,พิมพ์หรือวางกุญแจ
-tool,m_stVer,"The key number must be a whole number, 1 or more.",หมายเลขกุญแจต้องเป็นจำนวนเต็ม 1 ขึ้นไป
-tool,i_stored,Stored in your list exactly as you typed it. It does not depend on your sentence.,เก็บไว้ในรายการของคุณตรงตามที่คุณพิมพ์ ไม่ขึ้นกับประโยคของคุณ
-tool,addedOn,added {0},เพิ่มเมื่อ {0}
-tool,grpMade,"Keys we regenerate, never stored",กุญแจที่เราสร้างใหม่ ไม่เคยถูกเก็บ
-tool,grpStored,Recovery keys and keys you were given,คีย์กู้คืนและกุญแจที่คุณได้รับมา
-tool,unsavedStored,"Keys you added are not exported yet. Export your list, or they are lost when you close this page.",กุญแจที่คุณเพิ่มยังไม่ได้ส่งออก ส่งออกรายการของคุณ มิฉะนั้นจะหายเมื่อปิดหน้านี้
-tool,symNote,Tap a symbol to add or remove it.,แตะสัญลักษณ์เพื่อเพิ่มหรือเอาออก
-tool,m_symNone,"Choose at least one symbol, or turn symbols off.",เลือกอย่างน้อยหนึ่งสัญลักษณ์ หรือปิดการใช้สัญลักษณ์
-tool,grpNote,Shown in groups of four for easy reading. The gaps are not part of the key.,แสดงเป็นกลุ่มละสี่ตัวเพื่อให้อ่านง่าย ช่องว่างไม่ใช่ส่วนหนึ่งของกุญแจ
-tool,replB,Regenerate,สร้างใหม่
-tool,replQ,"Make a new key? Use this when the key leaked, expired or must be changed. You will then change it at the account.",สร้างกุญแจใหม่หรือไม่ ใช้เมื่อกุญแจรั่ว หมดอายุ หรือต้องเปลี่ยน จากนั้นคุณจะไปเปลี่ยนที่บัญชี
-tool,replDo,Make a new key,สร้างกุญแจใหม่
-tool,cancel,Cancel,ยกเลิก
-tool,archT,Archived keys ({0}),กุญแจที่เก็บถาวร ({0})
-tool,archDel,Delete all archived,ลบที่เก็บถาวรทั้งหมด
-tool,archDelSure,Press again to delete all archived keys,กดอีกครั้งเพื่อลบกุญแจที่เก็บถาวรทั้งหมด
-tool,selGo,Select,เลือก
-tool,selCount,{0} of {1} chosen,เลือกแล้ว {0} จาก {1}
-tool,selAll,Choose all,เลือกทั้งหมด
-tool,selNote,Deleting removes a name and its history from your list.,การลบจะเอาชื่อและประวัติของมันออกจากรายการของคุณ
-tool,selDo,Delete,ลบ
-tool,selSure,Sure? Delete {0},แน่ใจหรือไม่ ลบ {0}
-tool,m_selDone,Deleted from your list: {0}.,ลบออกจากรายการของคุณแล้ว: {0}
-tool,m_hintNeed,Give this list a label or a hint before you export.,ตั้งชื่อหรือคำใบ้ให้รายการนี้ก่อนส่งออก
-tool,modIf,Modify key settings if refused,แก้การตั้งค่ากุญแจหากถูกปฏิเสธ
-tool,saveLong,Export my list,ส่งออกรายการของฉัน
+tool,m_symNone,Choose at least one symbol.,เลือกสัญลักษณ์อย่างน้อยหนึ่งตัว
+tool,saveLong,Export my keys,ส่งออกกุญแจของฉัน
 tool,myKeysB,My keys,กุญแจของฉัน
-tool,stUnsaved,Not exported yet,ยังไม่ได้ส่งออก
-tool,stSaved,Exported. Keep it somewhere safe.,ส่งออกแล้ว เก็บไว้ในที่ปลอดภัย
-tool,stCopy,Your exported list is up to date.,รายการที่คุณส่งออกเป็นปัจจุบันแล้ว
-tool,haveCopy,Open my QR code,เปิดคิวอาร์โค้ดของฉัน
-tool,saveKey,Add to keys list,เพิ่มลงในรายการกุญแจ
-tool,m_kept,Added to your list: {0}.,เพิ่มลงในรายการของคุณแล้ว: {0}
-tool,stChanged,Changes not exported yet,การเปลี่ยนแปลงยังไม่ได้ส่งออก
+tool,stUnsaved,You haven't exported your keys yet,คุณยังไม่ได้ส่งออกกุญแจ
+tool,stSaved,You exported your keys,คุณส่งออกกุญแจแล้ว
+tool,stCopy,Your keys are up to date,กุญแจของคุณเป็นปัจจุบัน
+tool,haveCopy,Open file,เปิดไฟล์
+tool,m_kept,You added {0} to your keys.,คุณเพิ่ม {0} ในกุญแจของคุณแล้ว
+tool,stChanged,You have changes not exported,คุณมีการเปลี่ยนแปลงที่ยังไม่ได้ส่งออก
 tool,langA,Language,ภาษา
 tool,pmodeL,Pattern style,ลักษณะรูปแบบ
 tool,pEasy,Easy,ง่าย
 tool,pComplex,Complex,ซับซ้อน
-tool,pmodeN,"Easy: neighbouring dots only, and lines never cross. Complex: any move the phone allows.",ง่าย: เฉพาะจุดที่อยู่ติดกัน และเส้นไม่ตัดกัน ซับซ้อน: ทุกการลากที่โทรศัพท์ยอมให้ทำ
 tool,fileSaved,exported {0},ส่งออกเมื่อ {0}
 tool,m_savedSame,Exported to {0}.,ส่งออกไปที่ {0} แล้ว
-tool,m_savedDl,"Exported as {0} in your downloads. If an older file with this name is there, keep this new one.",ส่งออกเป็น {0} ในโฟลเดอร์ดาวน์โหลดของคุณ หากมีไฟล์เก่าชื่อเดียวกัน ให้เก็บไฟล์ใหม่นี้
-tool,selShow,Show,แสดง
-tool,m_showSkip,{0} of the chosen keys are still to be changed. Open them one at a time.,{0} ดอกจากที่เลือกยังต้องเปลี่ยน เปิดทีละดอก
-tool,rowSet,Settings,การตั้งค่า
-tool,rowNew,Regenerate,สร้างใหม่
-tool,rowDel,Delete,ลบ
-tool,rowDelSure,Delete it?,ลบหรือไม่
-tool,rowMore,History and details,ประวัติและรายละเอียด
+tool,m_savedDl,Exported as {0} in your downloads.,ส่งออกเป็น {0} ในโฟลเดอร์ดาวน์โหลด
 tool,rowShow,Show or hide this key,แสดงหรือซ่อนกุญแจนี้
-tool,rowMaking,Making your key…,กำลังสร้างกุญแจของคุณ…
-tool,m_newV,A new key was made for {0}. Now change it at the account. The old key is in its history.,สร้างกุญแจใหม่ให้ {0} แล้ว ตอนนี้ไปเปลี่ยนที่บัญชี กุญแจเก่าอยู่ในประวัติของมัน
-tool,pasteLink,I have it as text,ฉันมีเป็นข้อความ
-tool,pasteL,Paste your text code or link,วางโค้ดข้อความหรือลิงก์ของคุณ
-tool,pasteDo,Open,เปิด
-tool,m_codeLine,Line {0} of the text code has a mistake. Check that line and try again.,บรรทัดที่ {0} ของโค้ดข้อความมีข้อผิดพลาด ตรวจบรรทัดนั้นแล้วลองอีกครั้ง
+tool,rowMaking,Generating your key…,กำลังสร้างกุญแจ…
 tool,m_codeCut,This code is incomplete or was changed. Scan it or copy it again.,โค้ดนี้ไม่ครบหรือถูกเปลี่ยน สแกนหรือคัดลอกใหม่
-tool,m_oldBrowser,This browser is too old to open this list. Use a current browser.,เบราว์เซอร์นี้เก่าเกินกว่าจะเปิดรายการนี้ ใช้เบราว์เซอร์รุ่นปัจจุบัน
-tool,svNext,Generate my QR code,สร้างคิวอาร์โค้ดของฉัน
-tool,svPrint,Print,พิมพ์
-tool,svText,Copy as text,คัดลอกเป็นข้อความ
-tool,svFile,Export as a keys file (for the offline tool),ส่งออกเป็นไฟล์กุญแจ (สำหรับเครื่องมือออฟไลน์)
-tool,svInfo,"This QR code holds your locked lists ({0}). Point a phone camera at it, or choose the exported file under “Open my QR code”.",คิวอาร์โค้ดนี้เก็บรายการที่ล็อกของคุณ ({0}) หันกล้องโทรศัพท์ไปที่มัน หรือเลือกไฟล์ที่ส่งออกใน “เปิดคิวอาร์โค้ดของฉัน”
-tool,svBig,The QR code exceeds the supported limit.,คิวอาร์โค้ดเกินขีดจำกัดที่รองรับ
+tool,m_oldBrowser,This browser is too old. Use a current one.,เบราว์เซอร์นี้เก่าเกินไป ใช้เวอร์ชันปัจจุบัน
+tool,svPrint,Print QR code,พิมพ์รหัส QR
 tool,m_svImg,Exported as {0} in your downloads.,ส่งออกเป็น {0} ในโฟลเดอร์ดาวน์โหลดของคุณ
-tool,m_svText,"Text code copied. Paste it somewhere you keep, such as a note or an email to yourself.",คัดลอกโค้ดข้อความแล้ว วางไว้ในที่ที่คุณเก็บไว้ เช่น โน้ตหรืออีเมลถึงตัวเอง
-tool,m_svNoCopy,This browser did not allow copying. Use Export as file instead.,เบราว์เซอร์นี้ไม่อนุญาตให้คัดลอก ใช้ ส่งออกเป็นไฟล์ แทน
 tool,svPaper,a printed page,หน้าที่พิมพ์
-tool,svTextName,a text code,โค้ดข้อความ
 tool,svAlt,Your code as a QR code,โค้ดของคุณในรูปคิวอาร์โค้ด
 tool,pgTitle,My 1keygen code,โค้ด 1keygen ของฉัน
 tool,pg1,"Point a phone camera at this QR code, or open this file at 1keygen.com.",หันกล้องโทรศัพท์ไปที่คิวอาร์โค้ดนี้ หรือเปิดไฟล์นี้ที่ 1keygen.com
 tool,pg2,Then type your sentence. Without your sentence this page is useless to anyone.,จากนั้นพิมพ์ประโยคของคุณ หากไม่มีประโยคของคุณ หน้านี้ไม่มีประโยชน์กับใครเลย
 tool,pgDate,Exported {0},ส่งออกเมื่อ {0}
-tool,pgLists,Lists: {0},รายการ: {0}
+tool,pgLists,{0},{0}
 tool,pgFoot,A public tool from AMADSYS,เครื่องมือสาธารณะจาก AMADSYS
 tool,svExport,Export as file,ส่งออกเป็นไฟล์
-tool,svMore,Other ways to keep it,วิธีอื่นในการเก็บรักษา
-tool,svWhy,Why?,ทำไม
-tool,svTip,"One QR code holds about 2,100 characters of locked data, and recovery keys take most of it. This list is larger. Export it as a file instead: a file has no size limit and opens the same way, under “Open my QR code”.","คิวอาร์โค้ดหนึ่งอันเก็บข้อมูลที่ล็อกได้ราว 2,100 อักขระ และคีย์กู้คืนใช้พื้นที่ส่วนใหญ่ รายการนี้ใหญ่กว่านั้น ให้ส่งออกเป็นไฟล์แทน: ไฟล์ไม่จำกัดขนาดและเปิดได้ด้วยวิธีเดียวกัน ใน “เปิดคิวอาร์โค้ดของฉัน”"
-tool,svOnly,This QR code holds this list only ({0}). Your lists together exceed one QR code: open each list and export its own.,คิวอาร์โค้ดนี้เก็บเฉพาะรายการนี้ ({0}) รายการทั้งหมดของคุณรวมกันเกินหนึ่งคิวอาร์โค้ด: เปิดแต่ละรายการแล้วส่งออกของมันเอง
+tool,svImgL,Download as image,ดาวน์โหลดเป็นภาพ
 tool,savedOn,exported {0},ส่งออกเมื่อ {0}
-tool,regen,Regenerate,สร้างใหม่
 tool,picsAdd,Three pictures · optional,สามภาพ · ไม่บังคับ
 tool,picsChange,Change,เปลี่ยน
 tool,picsOff,Remove,เอาออก
@@ -305,61 +129,166 @@ tool,pics_where,Where,ที่ไหน
 tool,picsQ_who,Who?,ใคร
 tool,picsQ_what,What?,อะไร
 tool,picsQ_where,Where?,ที่ไหน
-tool,picsSubNew,"An optional extra beside your sentence. Tap the same three pictures, in the same order, every time. They are never stored.",ส่วนเสริมที่ไม่บังคับ ใช้คู่กับประโยคของคุณ แตะสามภาพเดิม ตามลำดับเดิม ทุกครั้ง ภาพไม่เคยถูกเก็บ
-tool,picsSubOpen,This list uses three pictures after your sentence. Tap them in order.,รายการนี้ใช้สามภาพต่อจากประโยคของคุณ แตะตามลำดับ
+tool,picsSubNew,"Optional. Pick an animal, a thing and a place you will remember.",ไม่บังคับ เลือกสัตว์ สิ่งของ และสถานที่ที่คุณจะจำได้
+tool,picsSubOpen,"Pick your animal, thing and place.",เลือกสัตว์ สิ่งของ และสถานที่ของคุณ
 tool,picsMove,"The pictures change places every time, so look for the picture, not where it sits.",ภาพสลับตำแหน่งทุกครั้ง จึงให้มองหาภาพ ไม่ใช่ตำแหน่ง
-tool,picsWarn,"Make a little story of them, such as “the falcon flies a kite on the mountain”. If you forget them, the keys made with them cannot be made again. Nobody can recover them, including us.",แต่งเป็นเรื่องสั้น ๆ เช่น “เหยี่ยวเล่นว่าวบนภูเขา” หากคุณลืมภาพ กุญแจที่สร้างด้วยภาพเหล่านั้นจะสร้างซ้ำไม่ได้ ไม่มีใครกู้คืนได้ รวมถึงเราด้วย
-tool,m_picsSet,"Three pictures chosen. Press the eye to see them, then Next.",เลือกสามภาพแล้ว กดรูปดวงตาเพื่อดู แล้วกด ถัดไป
-tool,m_nomatchPics,"This sentence with these pictures does not open any list here. Check the sentence and the pictures, or start a new list.",ประโยคนี้กับภาพเหล่านี้เปิดรายการใดที่นี่ไม่ได้ ตรวจประโยคและภาพ หรือเริ่มรายการใหม่
+tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places on screen.",ไม่มีใครกู้รูปของคุณได้ จำรูปเอง ไม่ใช่ตำแหน่งบนจอ
+tool,m_picsSet,You added 3 pictures.,คุณเพิ่ม 3 รูปแล้ว
 tool,hintPics,three pictures,สามภาพ
 tool,picsEnter,Tap my three pictures,แตะสามภาพของฉัน
-tool,hintPh,"e.g. Work, Family",เช่น งาน ครอบครัว
-tool,svNote,Locked with your sentence. A forgotten sentence cannot be recovered by anyone.,ล็อกด้วยประโยคของคุณ ประโยคที่ลืมแล้วไม่มีใครกู้คืนได้
-tool,rowUndo,Undo,เลิกทำ
-tool,m_undone,Back to the previous key for {0}.,กลับไปใช้กุญแจก่อนหน้าของ {0} แล้ว
-tool,s1w,"If you forget your sentence, nobody can recover it, including us.",หากคุณลืมประโยคของคุณ ไม่มีใครกู้คืนได้ รวมถึงเราด้วย
+tool,svNote,Locked with your sentence.,ล็อกด้วยประโยคของคุณ
+tool,s1w,Remember your sentence: only you know it.,จำประโยคของคุณ: มีแต่คุณที่รู้
 tool,helpMark,?,?
 tool,part1,Type sentence,พิมพ์ประโยค
 tool,part2,Add keys,เพิ่มกุญแจ
-tool,part3,Export list,ส่งออกรายการ
-tool,inclN,Keys included: {0},กุญแจที่รวมอยู่: {0}
-tool,inclLists,Locked lists included: {0},รายการที่ล็อกซึ่งรวมอยู่: {0}
-tool,inclMade,Made from your sentence: only the name is included,สร้างจากประโยคของคุณ: รวมเฉพาะชื่อ
-tool,inclKept,"Keys you were given: included, locked",กุญแจที่คุณได้รับมา: รวมอยู่และล็อกไว้
-tool,inclOther,Other locked lists exported with it: {0},รายการที่ล็อกอื่นซึ่งส่งออกไปด้วย: {0}
-tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,คำแปลนี้จัดทำโดย AI และอาจต้องแก้ไขในบางจุด คุณสลับเป็นภาษาอังกฤษได้จากเมนูภาษา
+tool,part3,Export keys,ส่งออกกุญแจ
+tool,inclMade,Generated: names and settings only,สร้าง: เฉพาะชื่อและการตั้งค่า
+tool,inclKept,"Stored: included, locked",เก็บไว้: รวมอยู่ ล็อกแล้ว
+tool,aiNote,Machine translation. You can switch to English at the top.,แปลด้วยเครื่อง เปลี่ยนเป็นภาษาอังกฤษได้ที่ด้านบน
+tool,store,Store,เก็บ
+tool,addT,Add a key,เพิ่มกุญแจ
+tool,typeL,Type,ประเภท
+tool,t_recovery,Recovery key,กุญแจกู้คืน
+tool,t_other,Custom key,กุญแจกำหนดเอง
+tool,p_recovery,e.g. laptop disk,เช่น ดิสก์โน้ตบุ๊ก
+tool,p_other,e.g. home wifi,เช่น ไวไฟบ้าน
+tool,nameL,What is it for?,ใช้กับอะไร?
+tool,drawL,Draw your pattern,วาดรูปแบบของคุณ
+tool,redo,Regenerate,สร้างใหม่
+tool,whereRec,Where do I find my recovery key?,ฉันจะหากุญแจกู้คืนได้ที่ไหน
+tool,whereRecD,"Enter the recovery key exactly as it was shown when you set up protection (for a disk, account, or 2FA/authenticator app). Check your saved backups or FAQ if you don’t have it handy.",ป้อนกุญแจกู้คืนให้ตรงตามที่แสดงตอนตั้งค่าการป้องกัน (สำหรับดิสก์ บัญชี หรือแอปยืนยันตัวตนสองขั้น) หากไม่มีอยู่ใกล้มือ ให้ดูข้อมูลสำรองที่บันทึกไว้หรือคำถามที่พบบ่อย
+tool,fSto,{0} Stored,เก็บไว้ {0}
+tool,fGen,{0} Generated,สร้าง {0}
+tool,genNewT,Generate new key,สร้างกุญแจใหม่
+tool,stoNewT,Store new key,เก็บกุญแจใหม่
+tool,newOf,New {0},ใหม่: {0}
+tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.",คุณมีกุญแจชื่อนี้อยู่แล้ว หากต้องการเปลี่ยน ใช้ แทนที่ ในกุญแจของฉัน
+tool,m_pinDigits,A PIN has digits only.,PIN มีเฉพาะตัวเลข
+tool,m_patMin,Connect at least 4 dots.,เชื่อมอย่างน้อย 4 จุด
+tool,svLeft,"Removed, not included: {0}",นำออกแล้ว ไม่รวม: {0}
+tool,svPrinted,"Yes, printed",ใช่ พิมพ์แล้ว
+tool,m_printAsk,Did it print?,พิมพ์ออกมาแล้วหรือไม่
+tool,rmv,Remove,นำออก
+tool,repl,Replace,แทนที่
+tool,spaceLeft,QR code space left: {0}%,พื้นที่ที่เหลือในคิวอาร์โค้ด: {0}%
+tool,spaceOver,Too many keys for one QR code. Export them as a file.,กุญแจมากเกินไปสำหรับรหัส QR เดียว ส่งออกเป็นไฟล์
+tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,กุญแจยาวได้สูงสุด 500 ตัวอักษร ตรวจว่าของคุณครบ
+tool,curOf,Current {0} {1},{1} ปัจจุบันของ {0}
+tool,m_replaced,Replaced: {0}.,แทนที่แล้ว: {0}
+tool,rq1,"Accounts & 2FA / authenticator apps: check the backup codes you saved when enabling 2FA, your password manager notes, or your account security settings (some services show one-time codes only once).",บัญชีและการยืนยันสองขั้น / แอปยืนยันตัวตน: ดูรหัสสำรองที่บันทึกไว้ตอนเปิดการยืนยันสองขั้น บันทึกในโปรแกรมจัดการรหัสผ่าน หรือการตั้งค่าความปลอดภัยของบัญชี (บางบริการแสดงรหัสใช้ครั้งเดียวเพียงครั้งเดียว)
+tool,rq2,"Windows (BitLocker): open Manage BitLocker → Back up your recovery key, or check your Microsoft account or a printed or saved file.",Windows (BitLocker): เปิด จัดการ BitLocker → สำรองกุญแจกู้คืน หรือดูในบัญชี Microsoft หรือไฟล์ที่พิมพ์หรือบันทึกไว้
+tool,rq3,"macOS (FileVault): usually shown once when FileVault is turned on (or tied to your Apple ID / iCloud recovery option, if you chose it).",macOS (FileVault): มักแสดงเพียงครั้งเดียวตอนเปิด FileVault (หรือผูกกับ Apple ID / ตัวเลือกกู้คืนผ่าน iCloud หากคุณเลือกไว้)
+tool,rq4,"Other apps and services: look for the recovery key, code or file the app gave you when you set it up. You may have saved it, printed it or emailed it to yourself.",แอปและบริการอื่น: มองหากุญแจ รหัส หรือไฟล์กู้คืนที่แอปให้ไว้ตอนตั้งค่า คุณอาจบันทึก พิมพ์ หรือส่งเข้าอีเมลของตัวเองไว้
+tool,mMode,Mode,โหมด
+tool,mAbout,About,เกี่ยวกับ
+tool,closeA,Close,ปิด
+tool,nwSent,Type your secret sentence.,พิมพ์ประโยคลับของคุณ
+tool,nwShort,Use at least 4 different words and 12 letters.,ใช้อย่างน้อย 20 ตัวอักษร หรือ 4 คำที่ต่างกันและ 12 ตัวอักษรหากเว้นวรรคระหว่างคำ
+tool,nwAgain,Type the sentence again to confirm it.,พิมพ์ประโยคอีกครั้งเพื่อยืนยัน
+tool,nwDiffer,The two sentences don't match.,สองประโยคไม่ตรงกัน
+tool,nwPics,"Choose all three pictures, or none.",เลือกทั้งสามภาพ หรือไม่เลือกเลย
+tool,nwPicsOpen,This code needs your three pictures.,โค้ดนี้ต้องใช้สามภาพของคุณ
+tool,stepNeed1,Type your sentence first.,พิมพ์ประโยคของคุณก่อน
+tool,cancelT,Cancel,ยกเลิก
+tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,คุณยังไม่ได้ส่งออกกุญแจ ส่งออกเพื่อให้ปลอดภัย
+tool,uwExport,Export my keys,ส่งออกกุญแจของฉัน
+tool,uwLeave,Leave without saving,ออกโดยไม่บันทึก
+tool,g1Tap,You haven't added this key. Tap again to discard it.,คุณยังไม่ได้เพิ่มกุญแจนี้ แตะอีกครั้งเพื่อทิ้ง
+tool,g1Back,You haven't added this key. Go back again to discard it.,คุณยังไม่ได้เพิ่มกุญแจนี้ ย้อนกลับอีกครั้งเพื่อทิ้ง
+tool,lockA,Lock,ล็อก
+tool,stepsA,Steps,ขั้นตอน
+tool,faqH,Questions,คำถาม
+tool,faqSafeT,Keeping your keys safe,เก็บรายการของคุณให้ปลอดภัย
+tool,faqSafe1,"Use a long, personal sentence. Never write it down, type it anywhere else or share it.",ใช้ประโยคยาวที่เป็นส่วนตัว อย่าจดไว้ อย่าพิมพ์ที่อื่น และอย่าแบ่งปัน
+tool,faqSafe2,"Keep your QR code or keys file somewhere safe, such as printed at home or on a USB stick. Never post it or send it openly.",เก็บคิวอาร์โค้ดหรือไฟล์กุญแจไว้ในที่ปลอดภัย เช่น พิมพ์เก็บที่บ้านหรือในแฟลชไดรฟ์ USB อย่าโพสต์หรือส่งแบบเปิดเผย
+tool,faqSafe3,"Your sentence and your code together open everything. If you lose either one, nobody can recover it, including us.",ประโยคและโค้ดของคุณรวมกันเปิดได้ทุกอย่าง หากคุณทำอย่างใดอย่างหนึ่งหาย ไม่มีใครกู้คืนได้ รวมถึงเราด้วย
+tool,faqSeenT,My sentence may have been seen,ประโยคของฉันอาจถูกเห็นแล้ว
+tool,faqSeen1,Start new keys with a new sentence.,เริ่มรายการใหม่ด้วยประโยคใหม่
+tool,faqSeen2,"For each site, generate a new key and change the password there.",สำหรับแต่ละเว็บไซต์ ให้สร้างกุญแจใหม่และเปลี่ยนรหัสผ่านที่นั่น
+tool,faqSeen3,"Add your stored keys again, and change them where you can.",เพิ่มกุญแจที่เก็บไว้ของคุณอีกครั้ง และเปลี่ยนเท่าที่ทำได้
+tool,faqSeen4,"When you are done, destroy the old QR code and every copy of it.",เมื่อเสร็จแล้ว ให้ทำลายคิวอาร์โค้ดเก่าและสำเนาทุกชุด
+tool,faqSeen5,"Why every site? Anyone who knows your sentence can generate your keys without your QR code, just by guessing names like “gmail”. Destroying the QR code isn't enough: only changing the password at each site makes the old key useless.",ทำไมต้องทุกเว็บ? ใครที่รู้ประโยคของคุณสร้างกุญแจของคุณได้โดยไม่ต้องมีรหัส QR แค่เดาชื่ออย่าง “gmail” การทำลายรหัส QR ไม่พอ ต้องเปลี่ยนรหัสผ่านในทุกเว็บเท่านั้นกุญแจเก่าจึงใช้ไม่ได้
+tool,faqCodeT,How do I get this copy's code?,ฉันจะหาโค้ดของสำเนานี้ได้อย่างไร
+tool,faqCode1,"This is for the copy you downloaded. Its code must match the one on 1keygen.com. In the folder that holds the file, run:",ส่วนนี้ใช้กับสำเนาที่คุณดาวน์โหลด โค้ดของมันต้องตรงกับโค้ดบน 1keygen.com ในโฟลเดอร์ที่เก็บไฟล์ ให้รัน:
+tool,faqCodeW,Windows,Windows
+tool,faqCodeM,Mac or Linux,Mac หรือ Linux
+tool,picsTitle,Three pictures,สามภาพ
+tool,picsShowA,Show pictures,แสดงภาพ
+tool,picsHideA,Hide pictures,ซ่อนภาพ
+tool,doneT,Done,เสร็จ
+tool,showL,Show,แสดง
+tool,stSavedL,Keep the QR code or file somewhere safe.,เก็บรหัส QR หรือไฟล์ไว้ในที่ปลอดภัย
+tool,myKeys,My keys,กุญแจของฉัน
+tool,moreOpt,More options,ตัวเลือกเพิ่มเติม
+tool,verL,Key number,หมายเลขกุญแจ
+tool,noL,No. {0},หมายเลข {0}
+tool,m_verRange,Choose a key number from 1 to 9999.,เลือกหมายเลขกุญแจตั้งแต่ 1 ถึง 9999
+tool,noFileL,I don't use a QR code or file,ฉันไม่ใช้รหัส QR หรือไฟล์
+tool,optChars,{0} characters,{0} ตัวอักษร
+tool,optSyms,symbols {0},สัญลักษณ์ {0}
+tool,optDigits,{0} digits,{0} หลัก
+tool,optDots,{0} dots,{0} จุด
+tool,verFmt,{0} (candidate {1} · revision {2} · {3}),{0} (รุ่นทดสอบ {1} · ฉบับแก้ {2} · {3})
+tool,nfRemind,"To get this key again, type:",หากต้องการกุญแจนี้อีกครั้ง ให้พิมพ์:
+tool,aboutLink,About 1keygen,เกี่ยวกับ 1keygen
+tool,h1a,One sentence,ประโยคเดียว
+tool,h1b,generates every key!,สร้างกุญแจได้ทุกดอก!
+tool,verNewL,New key number,หมายเลขกุญแจใหม่
+tool,m_verUsed,This key number is already used. Choose another.,หมายเลขกุญแจนี้ถูกใช้แล้ว เลือกหมายเลขอื่น
+tool,sAdv,"For stronger protection, add another word or choose three pictures.",เพื่อการป้องกันที่ดีขึ้น เพิ่มอีกหนึ่งคำหรือเลือกรูปภาพสามรูป
+tool,easyL,Key number that's easy to remember,หมายเลขกุญแจที่จำง่าย
+tool,perY,Year,ปี
+tool,perM,Month,เดือน
+tool,perQ,Quarter,ไตรมาส
+tool,verHT,What is the key number?,หมายเลขกุญแจคืออะไร
+tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.",หากคุณส่งออกกุญแจ ปล่อยไว้ตามเดิม 1keygen จะจำให้ และแนะนำหมายเลขถัดไปเมื่อคุณแทนที่กุญแจ
+tool,verH2,"If you don't export, remember it with the key's name.",หากคุณไม่ส่งออก ให้จำไว้พร้อมกับชื่อกุญแจ
+tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.",คุณนำกุญแจชื่อนี้ออกแล้ว หากต้องการนำกลับมา แตะ เลิกทำ ในกุญแจของฉัน
+tool,oldK,Old key,กุญแจเก่า
+tool,untilX,until your next export,จนถึงการส่งออกครั้งถัดไป
+tool,undo,Undo,เลิกทำ
+tool,rmL,Removed at your next export,จะถูกนำออกเมื่อส่งออกครั้งถัดไป
+tool,copyKeysL,Keys in this copy ({0}),กุญแจในสำเนานี้ ({0})
+tool,lkT,Your keys are locked,กุญแจของคุณถูกล็อก
+tool,lkAuto,Locked after 5 minutes without use.,ล็อกหลังไม่ได้ใช้งาน 5 นาที
+tool,lkOn,Exported on {0}.,ส่งออกเมื่อ {0}
+tool,lkWarn,You haven't exported these keys yet. Don't close this page.,คุณยังไม่ได้ส่งออกกุญแจเหล่านี้ อย่าปิดหน้านี้
+tool,lockL,Type your sentence,พิมพ์ประโยคของคุณ
+tool,folY,Follows your pattern: year {0}.,ตามรูปแบบของคุณ: ปี {0}
+tool,folM,Follows your pattern: {0}.,ตามรูปแบบของคุณ: {0}
+tool,folQ,Follows your pattern: quarter {0} of {1}.,ตามรูปแบบของคุณ: ไตรมาส {0} ปี {1}
 landing,cand,Release candidate for review. Not the public release yet.,รุ่นทดสอบก่อนเผยแพร่ สำหรับตรวจทาน ยังไม่ใช่รุ่นสาธารณะ
 landing,navHow,How it works,วิธีการทำงาน
 landing,navCheck,Use it offline,ใช้งานแบบออฟไลน์
 landing,themeAria,Switch between light and dark,สลับระหว่างสว่างและมืด
 landing,langA,Language,ภาษา
-landing,h1a,One sentence.,ประโยคเดียว
-landing,h1b,Every key.,กุญแจทุกดอก
+landing,h1a,One sentence,ประโยคเดียว
+landing,h1b,generates every key!,สร้างกุญแจได้ทุกดอก!
 landing,lead,"Remember one sentence. Open this site on any device, at any time, and get any password, PIN or recovery key back.",จำประโยคเดียว เปิดเว็บไซต์นี้บนอุปกรณ์ใดก็ได้ เมื่อไรก็ได้ แล้วเอารหัสผ่าน PIN หรือคีย์กู้คืนใดก็ได้กลับมา
 landing,open,Open the tool,เปิดเครื่องมือ
 landing,facts,Sends nothing. No account. Nothing to install.,ไม่ส่งข้อมูลใด ๆ ไม่ต้องมีบัญชี ไม่ต้องติดตั้ง
 landing,demoCap,Example,ตัวอย่าง
 landing,demoSen,Your sentence,ประโยคของคุณ
 landing,demoName,PIN for: bank card,PIN สำหรับ: บัตรธนาคาร
-landing,demoNote,The same sentence and name always give the same PIN.,ประโยคเดิมและชื่อเดิมให้ PIN เดิมเสมอ
+landing,demoNote,"The same sentence, name and key number always give the same PIN.",ประโยคเดิม ชื่อเดิม และหมายเลขกุญแจเดิมให้ PIN เดิมเสมอ
 landing,howT,How it works,วิธีการทำงาน
 landing,howS,"Three steps, and no account.",สามขั้นตอน และไม่ต้องมีบัญชี
 landing,s1T,Type your sentence,พิมพ์ประโยคของคุณ
 landing,s1,"A small private memory, in your own language. It never leaves your device.",ความทรงจำส่วนตัวเล็ก ๆ ในภาษาของคุณเอง มันไม่เคยออกจากอุปกรณ์ของคุณ
 landing,s2T,Add the keys you need,เพิ่มกุญแจที่คุณต้องการ
-landing,s2,"A password, a PIN, a phone pattern, a vault key or a disk key. Name each after the thing itself. The same sentence and name always make the same key.",รหัสผ่าน PIN รูปแบบปลดล็อกโทรศัพท์ กุญแจตู้นิรภัย หรือกุญแจดิสก์ ตั้งชื่อแต่ละดอกตามสิ่งนั้นเอง ประโยคเดิมและชื่อเดิมสร้างกุญแจเดิมเสมอ
+landing,s2,"A password, a PIN or a phone pattern: generate a new one, or store the one you have. Name each after the thing itself. The same sentence, name and key number always generate the same key.",รหัสผ่าน PIN หรือรูปแบบปลดล็อกโทรศัพท์: สร้างใหม่ หรือเก็บอันที่คุณมีอยู่ ตั้งชื่อกุญแจแต่ละดอกตามสิ่งนั้นเอง ประโยคเดิม ชื่อเดิม และหมายเลขกุญแจเดิมจะสร้างกุญแจดอกเดิมเสมอ
 landing,s3T,Export one QR code,ส่งออกคิวอาร์โค้ดเดียว
-landing,s3,"It holds your list of names and any recovery keys you were given, locked with your sentence. Next time, scan it and type your sentence.",มันเก็บรายการชื่อของคุณและคีย์กู้คืนที่คุณได้รับมา ล็อกด้วยประโยคของคุณ ครั้งหน้าให้สแกนแล้วพิมพ์ประโยคของคุณ
+landing,s3,"It holds your keys, locked with your sentence: the names of your generated keys and the keys you stored. Next time, scan it and type your sentence.",เก็บรายการของคุณที่ล็อกด้วยประโยคของคุณ: ชื่อของกุญแจที่สร้างและกุญแจที่คุณเก็บไว้ ครั้งหน้าให้สแกนแล้วพิมพ์ประโยคของคุณ
 landing,halfT,One half you remember. The other you can leave anywhere.,ครึ่งหนึ่งคุณจำไว้ อีกครึ่งคุณวางไว้ที่ไหนก็ได้
 landing,halfS,Nothing is kept by this site.,เว็บไซต์นี้ไม่เก็บสิ่งใดไว้
 landing,half1K,Your half,ครึ่งของคุณ
 landing,half1T,Your sentence,ประโยคของคุณ
-landing,half1,"Only in your head. It is never written down, never stored and never sent. It makes your passwords and PINs again every time, the same on every device.",อยู่ในหัวคุณเท่านั้น ไม่เคยถูกจด ไม่เคยถูกเก็บ และไม่เคยถูกส่ง มันสร้างรหัสผ่านและ PIN ของคุณขึ้นใหม่ทุกครั้ง เหมือนกันบนทุกอุปกรณ์
+landing,half1,Keep your sentence in your mind; don’t write it down anywhere; 1keygen never stores or sends it. Your sentence generates your keys every time.,อยู่ในหัวคุณเท่านั้น ไม่เคยถูกจด ไม่เคยถูกเก็บ และไม่เคยถูกส่ง มันสร้างรหัสผ่านและ PIN ของคุณขึ้นใหม่ทุกครั้ง เหมือนกันบนทุกอุปกรณ์
 landing,half2K,The other half,อีกครึ่งหนึ่ง
 landing,half2T,Your QR code,คิวอาร์โค้ดของคุณ
-landing,half2,"One image that holds your list of names and any recovery keys you were given, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.",ภาพเดียวที่เก็บรายการชื่อของคุณและคีย์กู้คืนที่คุณได้รับมา ล็อกด้วยประโยคของคุณ พิมพ์ออกมา เก็บไฟล์ไว้ หรือส่งอีเมลถึงตัวเอง: หากไม่มีประโยคของคุณ มันไม่มีประโยชน์กับใครเลย สแกนด้วยกล้องโทรศัพท์เพื่อเปิด
+landing,half2,"One image that holds your key names and the keys you stored, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.",ภาพเดียวที่เก็บรายการชื่อและกุญแจที่คุณเก็บไว้ ล็อกด้วยประโยคของคุณ พิมพ์ออกมา เก็บไฟล์ไว้ หรือส่งอีเมลถึงตัวเอง: ถ้าไม่มีประโยคของคุณ ภาพนี้ก็ไม่มีประโยชน์กับใคร สแกนด้วยกล้องโทรศัพท์เพื่อเปิด
 landing,picsT,Optional: three pictures.,ไม่บังคับ: สามภาพ
-landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and never stored.",แตะ ใคร อะไร และที่ไหน ตามลำดับของคุณเอง เป็นส่วนเสริมคู่กับประโยค จำง่าย เหมือนกันในทุกภาษา และไม่เคยถูกเก็บ
+landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and 1keygen never stores them.",แตะ ใคร อะไร และที่ไหน ตามลำดับของคุณเอง เป็นส่วนเสริมคู่กับประโยค จำง่าย เหมือนกันในทุกภาษา และไม่เคยถูกเก็บ
 landing,famT,Sound familiar?,ฟังดูคุ้นไหม
 landing,famS,The situations 1keygen is for.,สถานการณ์ที่ 1keygen สร้างมาเพื่อช่วย
 landing,f1T,“I forgot it again.”,“ฉันลืมอีกแล้ว”
@@ -367,30 +296,102 @@ landing,f1,"No reset emails. Type your sentence and the site’s name, and the s
 landing,f2T,“I use one password everywhere.”,“ฉันใช้รหัสผ่านเดียวทุกที่”
 landing,f2,"Every site gets its own strong password, and you still remember only one thing.",ทุกเว็บไซต์ได้รหัสผ่านที่แข็งแรงของตัวเอง และคุณยังจำเพียงสิ่งเดียว
 landing,f3T,“My phone died.”,“โทรศัพท์ฉันพัง”
-landing,f3,"Recovery codes and other keys you were given are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.",รหัสกู้คืนและกุญแจอื่นที่คุณได้รับมาถูกเก็บแบบล็อกไว้ในภาพเดียวที่พิมพ์ได้ สแกนด้วยโทรศัพท์เครื่องใดก็ได้ พิมพ์ประโยคของคุณ แล้วทุกอย่างก็กลับมา
+landing,f3,"Recovery codes and other keys you store are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.",รหัสกู้คืนและกุญแจอื่น ๆ ที่คุณเก็บไว้จะถูกล็อกอยู่ในภาพเดียวที่พิมพ์ได้ สแกนด้วยโทรศัพท์เครื่องใดก็ได้ พิมพ์ประโยคของคุณ แล้วทุกอย่างก็กลับมา
 landing,f4T,“The site makes me change it.”,“เว็บไซต์บังคับให้ฉันเปลี่ยน”
-landing,f4,Press Regenerate and you have a new one. Your list remembers which one is current.,กด สร้างใหม่ แล้วคุณก็ได้อันใหม่ รายการของคุณจำไว้ว่าอันไหนเป็นปัจจุบัน
+landing,f4,Press Replace to generate a new one. Your export keeps only the keys in use.,กด แทนที่ เพื่อสร้างอันใหม่ สิ่งที่ส่งออกเก็บเฉพาะกุญแจที่ใช้งานอยู่
 landing,f5T,“I already have a password manager.”,“ฉันมีตัวจัดการรหัสผ่านอยู่แล้ว”
 landing,f5,"Good. Use 1keygen for the keys it cannot keep: your phone’s PIN, your computer’s login, your disk’s recovery key and the manager’s own master password.",ดีแล้ว ใช้ 1keygen กับกุญแจที่มันเก็บไม่ได้: PIN ของโทรศัพท์ การเข้าสู่ระบบคอมพิวเตอร์ คีย์กู้คืนของดิสก์ และรหัสผ่านหลักของตัวจัดการเอง
 landing,f6T,"“Work, family and me.”",“งาน ครอบครัว และตัวฉัน”
-landing,f6,Keep separate lists. Each one has its own sentence and its own keys.,แยกรายการกัน แต่ละรายการมีประโยคและกุญแจของตัวเอง
+landing,f6,Each person uses their own sentence. Each sentence gives its own keys and its own export.,แต่ละคนใช้ประโยคของตัวเอง แต่ละประโยคให้กุญแจและการส่งออกของตัวเอง
 landing,knowT,Know this before you start,ควรรู้เรื่องนี้ก่อนเริ่ม
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",หากคุณลืมประโยค กุญแจทุกดอกที่สร้างจากมันจะหายไป ไม่มีใครกู้คืนได้ รวมถึงเราด้วย
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.",ใครก็ตามที่รู้ประโยคของคุณสร้างกุญแจของคุณได้ทุกดอก อย่าพิมพ์มันลงในแชต อีเมล หรือโน้ต
-landing,k3,Use a different sentence for disks than for passwords.,ใช้ประโยคสำหรับดิสก์ที่ต่างจากประโยคสำหรับรหัสผ่าน
+landing,k3,A stored key lives only in your exported code. Export again after every change.,กุญแจที่เก็บไว้มีอยู่เฉพาะในโค้ดที่คุณส่งออก ส่งออกใหม่ทุกครั้งหลังมีการเปลี่ยนแปลง
 landing,chkT,Use it offline,ใช้งานแบบออฟไลน์
 landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.",1keygen เป็นไฟล์ขนาดเล็กเพียงไฟล์เดียว ดาวน์โหลดครั้งเดียวก็ใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต บนอุปกรณ์ใดก็ได้
 landing,dlBtn,Download from GitHub,ดาวน์โหลดจาก GitHub
+landing,nums,{0} downloads · {1} stars on GitHub,ดาวน์โหลด {0} ครั้ง · {1} ดาวบน GitHub
 landing,verT,Verify your copy,ตรวจสอบสำเนาของคุณ
 landing,fpL,SHA-256 of the tool file (1keygen.html),SHA-256 ของไฟล์เครื่องมือ (1keygen.html)
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,คำนวณ SHA-256 ของไฟล์ที่ดาวน์โหลด แล้วเทียบกับลายนิ้วมือด้านบน
-landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",ในเมนู เครื่องมือ ภายในเครื่องมือ เลือก “ตรวจสอบสำเนานี้”: มันสร้างกุญแจทดสอบสาธารณะ 12 ดอกแล้วเปรียบเทียบ
+landing,c3,"In the tool, open About and choose “Check this copy”: it makes the 14 public test keys and compares them.",ในเครื่องมือ เปิด เกี่ยวกับ แล้วเลือก “ตรวจสอบสำเนานี้” ระบบจะสร้างกุญแจทดสอบสาธารณะ 14 ดอกและเปรียบเทียบกัน
 landing,later,Ideas and corrections are welcome there too.,ยินดีรับข้อเสนอแนะและคำแก้ไขที่นั่นเช่นกัน
 landing,by,A public tool from,เครื่องมือสาธารณะจาก
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.",วิธี 1.0 ข้อมูลนำเข้าเดิมให้กุญแจเดิมเสมอ บนทุกอุปกรณ์
-landing,vid1T,"Why 1keygen, in 30 seconds",ทำไมต้อง 1keygen ใน 30 วินาที
-landing,vid2T,"Watch it used, step by step · 90 seconds",ดูวิธีใช้ทีละขั้นตอน · 90 วินาที
+landing,vid1T,"Why 1keygen, in 35 seconds",ทำไมต้อง 1keygen ใน 35 วินาที
+landing,vid2T,Two ways to use it · 85 seconds,สองวิธีในการใช้ · 85 วินาที
 landing,vidPlay,Play the video,เล่นวิดีโอ
 landing,vidOpen,Watch on YouTube,ดูบน YouTube
 landing,priv,No cookies and no tracking script in the tool.,เครื่องมือนี้ไม่มีคุกกี้และไม่มีสคริปต์ติดตาม
 landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,คำแปลนี้จัดทำโดย AI และอาจต้องแก้ไขในบางจุด คุณสลับเป็นภาษาอังกฤษได้จากเมนูภาษา ยินดีรับคำแก้ไขบน GitHub
+landing,faqH,Questions,คำถาม
+landing,faqSafeT,Keeping your keys safe,เก็บรายการของคุณให้ปลอดภัย
+landing,faqSafe1,"Use a long, personal sentence. Never write it down, type it anywhere else or share it.",ใช้ประโยคยาวที่เป็นส่วนตัว อย่าจดไว้ อย่าพิมพ์ที่อื่น และอย่าแบ่งปัน
+landing,faqSafe2,"Keep your QR code or keys file somewhere safe, such as printed at home or on a USB stick. Never post it or send it openly.",เก็บคิวอาร์โค้ดหรือไฟล์กุญแจไว้ในที่ปลอดภัย เช่น พิมพ์เก็บที่บ้านหรือในแฟลชไดรฟ์ USB อย่าโพสต์หรือส่งแบบเปิดเผย
+landing,faqSafe3,"Your sentence and your code together open everything. If you lose either one, nobody can recover it, including us.",ประโยคและโค้ดของคุณรวมกันเปิดได้ทุกอย่าง หากคุณทำอย่างใดอย่างหนึ่งหาย ไม่มีใครกู้คืนได้ รวมถึงเราด้วย
+landing,faqSeenT,My sentence may have been seen,ประโยคของฉันอาจถูกเห็นแล้ว
+landing,faqSeen1,Start new keys with a new sentence.,เริ่มรายการใหม่ด้วยประโยคใหม่
+landing,faqSeen2,"For each site, generate a new key and change the password there.",สำหรับแต่ละเว็บไซต์ ให้สร้างกุญแจใหม่และเปลี่ยนรหัสผ่านที่นั่น
+landing,faqSeen3,"Add your stored keys again, and change them where you can.",เพิ่มกุญแจที่เก็บไว้ของคุณอีกครั้ง และเปลี่ยนเท่าที่ทำได้
+landing,faqSeen4,"When you are done, destroy the old QR code and every copy of it.",เมื่อเสร็จแล้ว ให้ทำลายคิวอาร์โค้ดเก่าและสำเนาทุกชุด
+landing,faqSeen5,"Why every site? Anyone who knows your sentence can generate your keys without your QR code, just by guessing names like “gmail”. Destroying the QR code isn't enough: only changing the password at each site makes the old key useless.",ทำไมต้องทุกเว็บ? ใครที่รู้ประโยคของคุณสร้างกุญแจของคุณได้โดยไม่ต้องมีรหัส QR แค่เดาชื่ออย่าง “gmail” การทำลายรหัส QR ไม่พอ ต้องเปลี่ยนรหัสผ่านในทุกเว็บเท่านั้นกุญแจเก่าจึงใช้ไม่ได้
+landing,faqCodeT,How do I get this copy's code?,ฉันจะหาโค้ดของสำเนานี้ได้อย่างไร
+landing,faqCode1,"This is for the copy you downloaded. Its code must match the one on 1keygen.com. In the folder that holds the file, run:",ส่วนนี้ใช้กับสำเนาที่คุณดาวน์โหลด โค้ดของมันต้องตรงกับโค้ดบน 1keygen.com ในโฟลเดอร์ที่เก็บไฟล์ ให้รัน:
+landing,faqCodeW,Windows,Windows
+landing,faqCodeM,Mac or Linux,Mac หรือ Linux
+landing,blFaqT,How do I use a BitLocker key?,ฉันจะใช้กุญแจ BitLocker อย่างไร
+landing,blH1,Before you start,ก่อนเริ่ม
+landing,blH2,Add the key,เพิ่มกุญแจ
+landing,blH3,Test that it unlocks,ทดสอบว่าปลดล็อกได้
+landing,blH4,Change it later,เปลี่ยนภายหลัง
+landing,blH5,Three things,สามข้อ
+landing,blH6,Which disks,ดิสก์ไหนบ้าง
+landing,blH7,Keep in mind,โปรดจำไว้
+landing,blB1,Open Windows PowerShell as administrator. Keep the recovery key that Windows gave you: do not remove it.,เปิด Windows PowerShell แบบผู้ดูแลระบบ เก็บกุญแจกู้คืนที่ Windows ให้คุณไว้ อย่าลบทิ้ง
+landing,blB2,"Copy the key from 1keygen, then run these two lines. The first one waits for you to paste the key.",คัดลอกกุญแจจาก 1keygen แล้วรันสองบรรทัดนี้ บรรทัดแรกจะรอให้คุณวางกุญแจ
+landing,blB3,"Lock the drive and open it again with the key. If it opens, the key works.",ล็อกไดรฟ์แล้วเปิดอีกครั้งด้วยกุญแจ ถ้าเปิดได้ แสดงว่ากุญแจใช้ได้
+landing,blB4,"Generate the new key with Replace, add it in Windows, test it, then remove the old 1keygen key with the lines below. Then export your keys.",สร้างกุญแจใหม่ด้วย แทนที่ เพิ่มใน Windows ทดสอบ แล้วลบกุญแจ 1keygen เก่าด้วยบรรทัดด้านล่าง จากนั้นส่งออกกุญแจของคุณ
+landing,blB5,"Paste the key when you are asked; never type it into the command. Never copy a key ID by hand. ""Protection Off"" shows until encryption is on.",วางกุญแจเมื่อถูกถาม อย่าพิมพ์ลงในคำสั่ง อย่าคัดลอกรหัสกุญแจด้วยมือ “Protection Off” จะแสดงจนกว่าจะเปิดการเข้ารหัส
+landing,blB6,These lines are for a data drive (E: in the example; use your own drive letter). Other cases are not described here yet.,บรรทัดเหล่านี้ใช้กับไดรฟ์ข้อมูล (ตัวอย่างคือ E: ให้ใช้อักษรไดรฟ์ของคุณ) กรณีอื่นยังไม่ได้อธิบายที่นี่
+landing,blB7,Whoever has your sentence has your disk key.,ใครมีประโยคของคุณ ก็มีกุญแจดิสก์ของคุณ
+landing,whereRec,Where do I find my recovery key?,ฉันจะหากุญแจกู้คืนได้ที่ไหน
+landing,whereRecD,"Enter the recovery key exactly as it was shown when you set up protection (for a disk, account, or 2FA/authenticator app). Check your saved backups or FAQ if you don’t have it handy.",ป้อนกุญแจกู้คืนให้ตรงตามที่แสดงตอนตั้งค่าการป้องกัน (สำหรับดิสก์ บัญชี หรือแอปยืนยันตัวตนสองขั้น) หากไม่มีอยู่ใกล้มือ ให้ดูข้อมูลสำรองที่บันทึกไว้หรือคำถามที่พบบ่อย
+landing,rq1,"Accounts & 2FA / authenticator apps: check the backup codes you saved when enabling 2FA, your password manager notes, or your account security settings (some services show one-time codes only once).",บัญชีและการยืนยันสองขั้น / แอปยืนยันตัวตน: ดูรหัสสำรองที่บันทึกไว้ตอนเปิดการยืนยันสองขั้น บันทึกในโปรแกรมจัดการรหัสผ่าน หรือการตั้งค่าความปลอดภัยของบัญชี (บางบริการแสดงรหัสใช้ครั้งเดียวเพียงครั้งเดียว)
+landing,rq2,"Windows (BitLocker): open Manage BitLocker → Back up your recovery key, or check your Microsoft account or a printed or saved file.",Windows (BitLocker): เปิด จัดการ BitLocker → สำรองกุญแจกู้คืน หรือดูในบัญชี Microsoft หรือไฟล์ที่พิมพ์หรือบันทึกไว้
+landing,rq3,"macOS (FileVault): usually shown once when FileVault is turned on (or tied to your Apple ID / iCloud recovery option, if you chose it).",macOS (FileVault): มักแสดงเพียงครั้งเดียวตอนเปิด FileVault (หรือผูกกับ Apple ID / ตัวเลือกกู้คืนผ่าน iCloud หากคุณเลือกไว้)
+landing,rq4,"Other apps and services: look for the recovery key, code or file the app gave you when you set it up. You may have saved it, printed it or emailed it to yourself.",แอปและบริการอื่น: มองหากุญแจ รหัส หรือไฟล์กู้คืนที่แอปให้ไว้ตอนตั้งค่า คุณอาจบันทึก พิมพ์ หรือส่งเข้าอีเมลของตัวเองไว้
+landing,chkLine,Using an older or entry-level phone (2 GB memory or less)? Check it first; it takes a few seconds.,ใช้โทรศัพท์รุ่นเก่าหรือรุ่นเริ่มต้น (หน่วยความจำ 2 GB หรือน้อยกว่า) หรือไม่ ตรวจสอบก่อน ใช้เวลาไม่กี่วินาที
+landing,chkLink,Check this device,ตรวจสอบอุปกรณ์นี้
+landing,faqDevT,Will 1keygen work on my device?,1keygen จะใช้งานได้บนอุปกรณ์ของฉันไหม
+landing,faqDev1,"Most phones and computers from the last 8 years work. Each key takes from about half a second to a few seconds. To be sure, check your device: it makes one test key exactly the way 1keygen does.",โทรศัพท์และคอมพิวเตอร์ส่วนใหญ่ในช่วง 8 ปีที่ผ่านมาใช้ได้ แต่ละกุญแจใช้เวลาประมาณครึ่งวินาทีถึงไม่กี่วินาที เพื่อความแน่ใจ ให้ตรวจสอบอุปกรณ์ของคุณ ซึ่งจะสร้างกุญแจทดสอบแบบเดียวกับ 1keygen
+landing,faqUseT,I generated a new key. What do I do with it?,ฉันสร้างกุญแจใหม่แล้ว ต้องทำอะไรต่อ
+landing,faqUse1,"A new key does nothing until you set it where it belongs. Until then, your old one keeps working.",กุญแจใหม่ยังไม่มีผลจนกว่าคุณจะตั้งไว้ในที่ของมัน ระหว่างนี้กุญแจเดิมยังใช้ได้
+landing,faqUse2,Password: open the site’s “change password” page and paste the new key as your new password.,รหัสผ่าน: เปิดหน้า “เปลี่ยนรหัสผ่าน” ของเว็บไซต์ แล้ววางกุญแจใหม่เป็นรหัสผ่านใหม่
+landing,faqUse3,"PIN: set it as the new PIN on your phone, card or device.",PIN: ตั้งเป็น PIN ใหม่ของโทรศัพท์ บัตร หรืออุปกรณ์
+landing,faqUse4,Pattern: set it as your phone’s new screen-lock pattern.,รูปแบบ: ตั้งเป็นรูปแบบล็อกหน้าจอใหม่ของโทรศัพท์
+landing,faqUse5,BitLocker key: add it to the drive; see “How do I use a BitLocker key?”.,กุญแจ BitLocker: เพิ่มลงในไดรฟ์ ดู “ฉันจะใช้กุญแจ BitLocker อย่างไร”
+landing,faqUse6,Then export your keys to keep the key in your QR code.,จากนั้นส่งออกรายการของคุณ เพื่อให้กุญแจถูกเก็บไว้ในรหัส QR
+landing,faqNameT,Why can't I name my list?,ทำไมฉันตั้งชื่อรายการไม่ได้
+landing,faqName1,"1keygen works with one list only, so it needs no name: it's simply “My keys”. Each key inside has its own name, such as gmail or Laptop disk, and only your sentence opens them.",1keygen ใช้รายการเดียวเท่านั้น จึงไม่ต้องมีชื่อ เป็นเพียง “กุญแจของฉัน” กุญแจแต่ละดอกข้างในมีชื่อของตัวเอง เช่น gmail หรือดิสก์แล็ปท็อป และมีเพียงประโยคของคุณที่เปิดได้
+landing,faqName2,"1keygen keeps the name fixed on purpose, because any text shown before you type your sentence sits unprotected in your QR code or file, where anyone can read it.",1keygen ตั้งใจให้ชื่อคงที่ เพราะข้อความใดที่แสดงก่อนพิมพ์ประโยคจะอยู่ในรหัส QR หรือไฟล์โดยไม่มีการป้องกัน และใครก็อ่านได้
+landing,faqName3,"To tell your copies apart, rely on the export date: 1keygen shows it when you open a copy and puts it in the file name (for example 1keygen-2026-12-21). Keep the newest copy.",หากต้องการแยกสำเนา ให้ดูวันที่ส่งออก 1keygen แสดงวันที่นี้เมื่อเปิดสำเนาและใส่ไว้ในชื่อไฟล์ (เช่น 1keygen-2026-12-21) เก็บสำเนาล่าสุดไว้
+landing,faqName4,"If you want an extra label, write it yourself on the printed page or in the file name, and never write anything that hints at your sentence.",หากต้องการป้ายกำกับเพิ่ม ให้เขียนเองบนหน้าที่พิมพ์หรือในชื่อไฟล์ และอย่าเขียนสิ่งใดที่ใบ้ถึงประโยคของคุณ
+landing,faqNoExpT,Can I use 1keygen without exporting anything?,ฉันใช้ 1keygen โดยไม่ส่งออกอะไรเลยได้ไหม
+landing,faqNoExp1,"Yes, for generated keys. On the first screen, tick “I don't use a QR code or file”.",ได้ สำหรับกุญแจที่สร้าง ที่หน้าจอแรก ให้ติ๊ก “ฉันไม่ใช้รหัส QR หรือไฟล์”
+landing,faqNoExp2,"Remember your sentence (and the same order of pictures), each key's name, its number, and any options you changed. 1keygen then generates the same key on any device.",จำประโยค (และลำดับรูปเดิม) ชื่อกุญแจแต่ละดอก หมายเลข และตัวเลือกที่เปลี่ยน แล้ว 1keygen จะสร้างกุญแจเดิมบนทุกอุปกรณ์
+landing,faqNoExp3,"For a new key, change the key number and remember it, for example the year: 2027.",หากต้องการกุญแจใหม่ ให้เปลี่ยนหมายเลขกุญแจแล้วจำไว้ เช่น ปี: 2027
+landing,faqNoExp4,"If anything you remember is off, 1keygen still gives a key, just not the right one. It can't tell you, because it stores nothing to compare against.",หากสิ่งที่คุณจำผิดไป 1keygen ยังให้กุญแจ แต่ไม่ใช่ดอกที่ถูก และเตือนไม่ได้ เพราะไม่ได้เก็บสิ่งใดไว้เทียบ
+landing,faqNoExp5,Always export BitLocker keys and recovery keys. A lost disk key can't be reset.,ส่งออกกุญแจ BitLocker และกุญแจกู้คืนเสมอ กุญแจดิสก์ที่หายไปรีเซ็ตไม่ได้
+landing,faqNumT,How do I remember my key numbers?,ฉันจะจำหมายเลขกุญแจได้อย่างไร
+landing,faqNum1,Choose one way and use it for all your keys.,เลือกวิธีเดียวและใช้กับกุญแจทุกดอก
+landing,faqNum2,"Number 1, if you never change your keys.",หมายเลข 1 หากคุณไม่เคยเปลี่ยนกุญแจ
+landing,faqNum3,"The year: 2027. If you rarely change your keys, use this one.",ปี: 2027 หากคุณเปลี่ยนกุญแจไม่บ่อย ให้ใช้วิธีนี้
+landing,faqNum4,Year and month: 2709 (September 2027).,ปีและเดือน: 2709 (กันยายน 2027)
+landing,faqNum5,Quarter and year: 127 (first quarter of 2027).,ไตรมาสและปี: 127 (ไตรมาสแรกของ 2027)
+landing,faqNum6,"You can also use your own way. When you replace a key, 1keygen suggests the next number in your pattern.",คุณใช้วิธีของตัวเองก็ได้ เมื่อคุณแทนที่กุญแจ 1keygen จะแนะนำหมายเลขถัดไปตามรูปแบบของคุณ
+landing,faqBothT,Can I use one sentence for both?,ใช้ประโยคเดียวสำหรับทั้งสองแบบได้ไหม
+landing,faqBoth1,"Yes. Keep the keys you must never lose, such as recovery keys and BitLocker keys, in your exported keys.",ได้ เก็บกุญแจที่ห้ามหาย เช่น กุญแจกู้คืนและกุญแจ BitLocker ไว้ในกุญแจที่ส่งออก
+landing,faqBoth2,"Generate everyday passwords and PINs from memory. The same sentence, name and number always give the same key, with or without your QR code or file.",สร้างรหัสผ่านและ PIN ประจำวันจากความจำ ประโยค ชื่อ และหมายเลขเดียวกันให้กุญแจเดิมเสมอ ไม่ว่าจะมีรหัส QR หรือไฟล์หรือไม่
+landing,faqStillT,I ticked “I don't use a QR code or file”. Can I still export?,ฉันติ๊ก “ฉันไม่ใช้รหัส QR หรือไฟล์” แล้ว ยังส่งออกได้ไหม
+landing,faqStill1,"Yes. You can still store keys and export whenever you want. The box only means 1keygen won't ask you for a QR code or file, and won't remind you to export while you only generate keys. As soon as you store a key, export as usual.",ได้ คุณยังเก็บกุญแจและส่งออกได้ทุกเมื่อ ช่องนี้หมายความเพียงว่า 1keygen จะไม่ขอรหัส QR หรือไฟล์ และจะไม่เตือนให้ส่งออกขณะที่คุณแค่สร้างกุญแจ เมื่อคุณเก็บกุญแจ ให้ส่งออกตามปกติ
+landing,blB8,"Always export your BitLocker key. A disk can't reset a forgotten key, so don't rely on remembering its number.",ส่งออกกุญแจ BitLocker เสมอ ดิสก์รีเซ็ตกุญแจที่ลืมไม่ได้ อย่าพึ่งการจำหมายเลข

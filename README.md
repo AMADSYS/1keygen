@@ -1,33 +1,38 @@
 # 1keygen
 
-**One sentence. Every key.**
+**One sentence generates every key!**
 
-Remember one sentence. Get any password, PIN or recovery key back, on any device, whenever you need it.
+Remember one sentence. Get your passwords, PINs and BitLocker keys back, on any device, whenever you need them.
 
 - Use it online: **https://1keygen.com**
 - Use it offline: download `1keygen.html` from [Releases](../../releases/latest) and open it in any browser. It needs no internet and no installation.
 
-> Status: release candidate, under review. Not yet a public release.
+> **Status: release candidate, under review.** The way keys are made may still change before version 1.0. Don't rely on it for important keys yet.
 
-## What it does
+## How to use it
 
 1. **Type your sentence.** A small private memory, in your own language. It never leaves your device.
-2. **Add the keys you need.** A password, a PIN, a phone pattern, a vault key or a disk recovery key. Name each one after the thing it is for. The same sentence and the same name always make the same key.
-3. **Export one QR code.** It holds your list of names and any recovery codes you were given, locked with your sentence. Print it or keep the file. Next time, scan it and type your sentence.
+2. **Add keys.** Generate a password, a PIN, a phone pattern or a BitLocker key, or store a key you were given, such as a recovery code. The same sentence, name and key number always make the same key.
+3. **Export your keys.** One QR code or file holds them all, locked with your sentence. Print it or keep it somewhere safe. If you only generate keys, you can skip this step and remember your sentence, names and key numbers instead.
 
-Optionally, three pictures (who, what, where) can be added beside the sentence.
+You can also add three pictures (who, what, where) beside the sentence.
 
-Watch: [why, in 30 seconds](https://youtu.be/kryPEdVxllM) · [how to use it, 90 seconds](https://youtu.be/zTbV_lZKSP8) · بالعربية: [لماذا](https://youtu.be/rjNbuodY6LQ) · [طريقة الاستخدام](https://youtu.be/Ght8i09CTr8)
+## Watch
+
+| | English | العربية |
+|---|---|---|
+| Why 1keygen (35 seconds) | [Watch](https://youtu.be/NyW1_RV_8LM) | [شاهد](https://youtu.be/dfBHxQ11cAM) |
+| How to use it (85 seconds) | [Watch](https://youtu.be/k9QiqEDaoQo) | [شاهد](https://youtu.be/nm7C1aao6dY) |
 
 ## What to know before you start
 
 - If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.
-- Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.
-- Use a different sentence for disks than for passwords.
+- Anyone who learns your sentence can make your keys. Never type it into a chat, an email or a note.
+- A stored key lives only in your exported QR code or file. Export again after every change.
 
 ## Privacy
 
-The tool sends nothing. It has no account, no cookies and no tracking script. Your sentence and your keys are never stored; only the keys you were given are kept, locked, inside the QR code you export.
+The tool sends nothing. It has no account, no cookies and no tracking script. It never stores your sentence. Your exported QR code or file is locked with your sentence.
 
 ## Check your copy
 
@@ -37,21 +42,21 @@ Each release lists the SHA-256 fingerprint of `1keygen.html`. Compute the finger
 - macOS: `shasum -a 256 1keygen.html`
 - Linux: `sha256sum 1keygen.html`
 
-Inside the tool, the menu has "Check this copy": it makes 12 public test keys and compares them.
+In the tool, open **About** and choose **Check this copy**: it makes the 14 public test keys and compares them.
 
 ## Languages
 
-English and Arabic are written by AMADSYS. The other 17 languages (Español, Português, Français, Deutsch, Nederlands, Italiano, Türkçe, Русский, Bahasa Indonesia, Tiếng Việt, ไทย, हिन्दी, اردو, 日本語, 简体中文, 繁體中文, 한국어) were translated by AI and may need adjustment in places. If something reads wrong in your language, the [translations](translations) folder has one side-by-side file per language, with the English beside it, and a short guide for sending a correction. You can always switch the tool to English from its language menu.
+AMADSYS writes the English and Arabic. The other 17 languages (Español, Português, Français, Deutsch, Nederlands, Italiano, Türkçe, Русский, Bahasa Indonesia, Tiếng Việt, ไทย, हिन्दी, اردو, 日本語, 简体中文, 繁體中文, 한국어) were translated by AI and may need corrections. The [translations](translations) folder has one side-by-side file per language and a short guide for sending a correction.
 
 ## Feedback
 
-Ideas, problems and wording corrections are welcome in [Issues](../../issues). Please never include a real sentence, key or exported code in an issue.
+Ideas, problems and wording corrections are welcome in [Issues](../../issues). Never include a real sentence, key or exported QR code in an issue.
 
 To report a security weakness privately, see [SECURITY.md](SECURITY.md).
 
 ## What is in this repository
 
-The offline tool (under Releases), this description and the translation files. The source code is not published here.
+This description and the translation files. The offline tool is under [Releases](../../releases). The source code is not published here yet.
 
 ## Licence
 

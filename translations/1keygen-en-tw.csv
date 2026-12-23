@@ -1,300 +1,124 @@
 ﻿where,key,English,tw
-tool,tag,Strong keys from one sentence only you know. Works offline. Sends nothing.,用一句只有你知道的話生成強金鑰。可離線使用。不傳送任何內容。
 tool,show,Show what I type,顯示我輸入的內容
-tool,again,Type it again (when you create a new key),再輸入一次（建立新金鑰時）
-tool,s1n,"Write it in your own language. Only letters and numbers count: capitals, spaces and punctuation make no difference.",用你自己的語言來寫。只有字母和數字算數：大小寫、空格和標點都不影響結果。
 tool,s1b,"First time: generate one key here and on a second device, and check that they match. Keyboards can differ.",第一次使用：在這裡和另一台裝置上各生成一個金鑰，確認兩者一致。不同鍵盤可能有差異。
 tool,s2,What do you need?,你需要什麼？
 tool,c_password,Password,密碼
-tool,c_password_d,"Email, websites and apps",郵箱、網站和應用
 tool,c_pin,PIN,PIN 碼
-tool,c_pin_d,"Bank, card or phone code",銀行、銀行卡或手機的數字碼
 tool,c_pattern,Pattern,圖案
-tool,c_pattern_d,Swipe lock for a phone,手機的滑動解鎖
-tool,c_vault,Vault,保險箱
-tool,c_vault_d,Password manager master key,密碼管理員的主金鑰
-tool,c_disk,Disk,磁碟
-tool,c_disk_d,BitLocker recovery key,BitLocker 修復金鑰
-tool,c_dev,Developer,開發者
-tool,c_dev_d,Hex or Base64 secret,Hex 或 Base64 金鑰
-tool,n_password,Website or app name,網站或應用名稱
-tool,n_vault,Password manager name,密碼管理員名稱
-tool,n_pin,What the PIN is for,這個 PIN 碼的用途
-tool,n_pattern,Which phone,哪部手機
-tool,n_dev,System or service name,系統或服務名稱
 tool,p_password,e.g. gmail,例如 gmail
-tool,p_vault,e.g. keepass,例如 keepass
 tool,p_pin,e.g. bank card,例如 銀行卡
 tool,p_pattern,e.g. my phone,例如 我的手機
-tool,p_dev,e.g. api server,例如 api 伺服器
-tool,len,Number of characters (8 to 256),字元數（8 到 256）
-tool,sym,Add symbols (for sites that demand them),新增符號（用於強制要求符號的網站）
+tool,c_bitlocker,BitLocker key,BitLocker 金鑰
+tool,p_bitlocker,e.g. laptop disk C,例如 筆電磁碟 C
+tool,blOld,"If your disk still uses the old key, change it in Windows first, then export.",如果磁碟仍在使用舊金鑰，請先在 Windows 中變更，再匯出。
+tool,blFaqT,How do I use a BitLocker key?,如何使用 BitLocker 金鑰？
+tool,blH1,Before you start,開始之前
+tool,blB1,Open Windows PowerShell as administrator. Keep the recovery key that Windows gave you: do not remove it.,以系統管理員身分開啟 Windows PowerShell。請保留 Windows 給你的修復金鑰：不要刪除它。
+tool,blH2,Add the key,新增金鑰
+tool,blB2,"Copy the key from 1keygen, then run these two lines. The first one waits for you to paste the key.",從 1keygen 複製金鑰，然後執行這兩行。第一行會等你貼上金鑰。
+tool,blH3,Test that it unlocks,測試能否解鎖
+tool,blB3,"Lock the drive and open it again with the key. If it opens, the key works.",鎖定磁碟機，再用金鑰重新開啟。如果能開啟，金鑰就有效。
+tool,blH4,Change it later,以後更換
+tool,blB4,"Generate the new key with Replace, add it in Windows, test it, then remove the old 1keygen key with the lines below. Then export your keys.",用「取代」產生新金鑰，在 Windows 中新增並測試後，再用下面幾行移除舊的 1keygen 金鑰。然後匯出您的金鑰。
+tool,blH5,Three things,三件事
+tool,blB5,"Paste the key when you are asked; never type it into the command. Never copy a key ID by hand. ""Protection Off"" shows until encryption is on.",被要求時再貼上金鑰；不要把它輸入到指令裡。不要手動複製金鑰 ID。加密開啟之前會顯示「Protection Off」。
+tool,blH6,Which disks,哪些磁碟
+tool,blB6,These lines are for a data drive (E: in the example; use your own drive letter). Other cases are not described here yet.,這些指令適用於資料磁碟機（範例中是 E:；請用你自己的磁碟機代號）。其他情況這裡暫未說明。
+tool,blH7,Keep in mind,請記住
+tool,blB7,Whoever has your sentence has your disk key.,誰有你的句子，誰就有你的磁碟金鑰。
+tool,len,Key length (8 to 256),長度（8 到 256）
+tool,sym,Add symbols,加入符號
 tool,digitsL,Number of digits,位數
 tool,dotsL,Number of dots,點數
-tool,fmt,Format,格式
-tool,bytes,Key size in bytes (16 to 256),金鑰大小，單位位元組（16 到 256）
-tool,diskWarn,"Use a different sentence for disks than for passwords. If an app ever leaks a password, an attacker can use it to guess that sentence offline.",磁碟請使用與密碼不同的句子。如果某個應用洩露了密碼，攻擊者可以用它離線猜出那句話。
-tool,devType,Drive type,磁碟機型別
-tool,internal,Internal,內建
-tool,external,External,外接
-tool,machine,Computer name,計算機名
-tool,letter,Drive letter,磁碟機代號
 tool,label,Drive label,磁碟區標籤
-tool,hintInt,"Use the letter the drive has now. If Windows changes the letter later, keep typing the original one here.",使用磁碟機現在的磁碟機代號。如果 Windows 以後更改了磁碟機代號，這裡仍然輸入原來的磁碟機代號。
-tool,hintExt,"Drive label is the name shown for the drive in File Explorer. Type it the same way every time, even if you rename the drive later.",磁碟區標籤是檔案總管中顯示的磁碟機名稱。每次都要輸入完全相同的內容，即使你以後給磁碟機改了名。
 tool,go,Generate,生成
 tool,r_password,Your password,你的密碼
-tool,r_vault,Your vault key,你的保險箱金鑰
 tool,r_pin,Your PIN,你的 PIN 碼
-tool,r_pattern,Your pattern,你的圖案
-tool,r_dev,Your key,你的金鑰
-tool,r_disk,Your BitLocker recovery key,你的 BitLocker 修復金鑰
-tool,patNote,"Start at the dot with the dark ring and follow the numbers. Dots are numbered 1 to 9, left to right, top to bottom.",從帶深色圓環的點開始，按數字順序連線。點的編號為 1 到 9，從左到右、從上到下。
 tool,ariaPat,Phone pattern,手機解鎖圖案
-tool,replay,Show the pattern again,再次顯示圖案
 tool,copy,Copy,複製
 tool,copied,Copied,已複製
 tool,copyNA,Copy not available here,此處無法複製
 tool,copyBlocked,Copy blocked by browser,瀏覽器阻止了複製
-tool,cmdTitle,Commands to run in PowerShell (as Administrator),在 PowerShell 中執行的命令（以管理員身份）
-tool,cLetter,Drive letter in Windows now,當前在 Windows 中的磁碟機代號
-tool,cState,Drive is now,磁碟機當前狀態
-tool,notEnc,Not encrypted,未加密
-tool,enc,Already encrypted,已加密
-tool,cSpace,Encrypt,加密範圍
-tool,whole,Whole drive (slower),整個磁碟機（較慢）
-tool,used,Used space only (faster),僅已用空間（較快）
-tool,cOs,This is the drive Windows runs from,這是 Windows 所在的磁碟機
-tool,cWarn,"The drive must be unlocked before you run these commands: you can open it in File Explorer, or it is the Windows drive you are signed in to. A locked drive rejects them. Step 0 checks this. If the drive is locked and you have no key or password for it, nothing can open it.",執行這些命令之前，磁碟機必須處於解鎖狀態：你能在檔案總管中開啟它，或者它就是你當前登入的 Windows 磁碟機。鎖定的磁碟機會拒絕這些命令。第 0 步會檢查這一點。如果磁碟機已鎖定，而你既沒有金鑰也沒有密碼，就沒有任何辦法開啟它。
-tool,cCopy,Copy commands,複製命令
-tool,cNote,"The commands contain no secret. PowerShell asks for the key when they run, so it stays out of the command history. Before your first drive, generate the same key on a second device and compare by eye.",這些命令不包含任何秘密。PowerShell 在執行時才詢問金鑰，所以金鑰不會留在命令歷史記錄中。處理第一個磁碟機之前，請在另一台裝置上生成同一個金鑰，並用眼睛核對。
-tool,cNoLetter,Enter the drive letter to see the commands.,輸入磁碟機代號以檢視命令。
 tool,foot3,A public tool from,公開工具，出自
-tool,m_noSentence,Enter your secret sentence in step 1.,請在第 1 步輸入你的秘密句子。
-tool,m_differ,The two sentence entries differ.,兩次輸入的句子不一致。
-tool,m_machine,Enter the computer name (run: hostname).,請輸入計算機名（執行：hostname）。
-tool,m_letter,Enter the drive letter (one letter).,請輸入磁碟機代號（一個字母）。
-tool,m_label,Enter the drive label.,請輸入磁碟區標籤。
-tool,m_ver,The key number must be 1 or higher.,金鑰編號必須為 1 或更大。
-tool,m_name,"Enter a name, so each key is different.",請輸入名稱，讓每個金鑰各不相同。
+tool,m_name,Enter a name.,請輸入名稱。
 tool,m_range,Enter a number from {0} to {1}.,請輸入 {0} 到 {1} 之間的數字。
-tool,m_weak,"Your sentence is short: {0} words, {1} letters. Make it at least 5 words or 20 letters. Press Next again to use it as it is.",你的句子偏短：{0} 個詞，{1} 個字元。請至少寫 5 個詞或 20 個字元。再按一次「下一步」可照原樣使用。
 tool,m_error,Error: {0},錯誤：{0}
-tool,i_res,Result: {0} characters. ,結果：{0} 個字元。 
-tool,i_resHy,Result: {0} characters with hyphens. ,結果：{0} 個字元（含連字元）。 
-tool,i_bits,Strength about {0} bits.,強度約 {0} 位。
-tool,i_max,Strength about {0} bits (the most this method gives).,強度約 {0} 位（此方法的上限）。
-tool,i_pat, Patterns are the weakest lock. Prefer a 6-digit PIN if the phone allows it., 圖案是最弱的鎖。如果手機支援，建議改用 6 位 PIN 碼。
-tool,i_pin," Fine where wrong guesses are limited, such as a card or phone.", 適合限制錯誤嘗試次數的場合，例如銀行卡或手機。
-tool,i_short, Short: use 16 or more where the system allows., 偏短：在系統允許的情況下請使用 16 或更長。
-tool,i_disk,"48 digits, the format Windows expects for a BitLocker recovery key.",48 位數字，即 Windows 要求的 BitLocker 修復金鑰格式。
-tool,h1,One sentence. Every key.,一句話。所有金鑰。
-tool,sub,"Remember one sentence. Get any password or PIN back, on any device, whenever you need it.",只需記住一句話。任何密碼或 PIN 碼，在任何裝置上，需要時都能找回。
-tool,back,Back,返回
-tool,next,Next,下一步
+tool,create,Create keys,建立金鑰
+tool,openList,Open your keys,開啟我的金鑰
+tool,closeOver,Close and start over,關閉並重新開始
 tool,sentenceL,Your secret sentence,你的秘密句子
 tool,confirmLink,Type it again to be sure,再輸入一次以確保無誤
 tool,offline,Works offline. Sends nothing.,可離線使用。不傳送任何內容。
-tool,ask2,What do you need a key for?,你需要哪種用途的金鑰？
-tool,q3_password,What is this password for?,這個密碼用在哪裡？
-tool,q3_pin,What is this PIN for?,這個 PIN 碼用在哪裡？
-tool,q3_pattern,Which phone is this pattern for?,這個圖案用於哪部手機？
-tool,q3_vault,Which password manager is it for?,用於哪個密碼管理員？
-tool,q3_dev,Which system is this key for?,這個金鑰用於哪個系統？
-tool,q3_disk,Which drive do you want to protect?,你想保護哪個磁碟機？
-tool,mk_password,Generate my key,生成我的金鑰
-tool,mk_pin,Generate my key,生成我的金鑰
-tool,mk_pattern,Generate my key,生成我的金鑰
-tool,mk_vault,Generate my key,生成我的金鑰
-tool,mk_dev,Generate my key,生成我的金鑰
-tool,mk_disk,Generate my key,生成我的金鑰
-tool,more,More options,更多選項
-tool,verTag,Older key,舊金鑰
-tool,another,Make another key,再建立一個金鑰
-tool,expired,"For your safety, the key and the sentence were cleared after 10 minutes.",為了你的安全，金鑰和句子已在 10 分鐘後清除。
 tool,themeAria,Switch between light and dark,切換淺色和深色
 tool,showAria,Show or hide what I type,顯示或隱藏我輸入的內容
-tool,loading,Making your key,正在生成你的金鑰
-tool,nameHint,"Use the name written on the thing itself: the site’s address, the app’s name, the phone’s model.",使用那樣東西本身的名稱：網站地址、應用名稱、手機型號。
+tool,loading,Generating your key,正在產生金鑰
 tool,copyShort,Copy,複製
-tool,p_machine,e.g. vivobook,例如 vivobook
-tool,p_label,e.g. backup1,例如 backup1
-tool,cSpaceNote,"Used space only suits a new or empty drive. If the drive held private files before, choose Whole drive, so files you deleted earlier are protected too.",「僅已用空間」適合全新或空白的磁碟機。如果磁碟機以前存過私人檔案，請選擇「整個磁碟機」，這樣以前刪除的檔案也會受到保護。
-tool,howT,How to make a sentence you will not forget,如何寫出一句不會忘的話
-tool,how1,Think of a small private memory that nobody else knows.,想一段只有你自己知道的小小私人回憶。
-tool,how2,"Write it as one sentence of five words or more (or at least 20 letters), with details: a colour, a place, a number.",把它寫成一句五個詞以上（或至少 20 個字元）的話，並加上細節：一種顏色、一個地點、一個數字。
-tool,how3,"Do not use a saying, a verse, a song line, or anything you have posted online.",不要用諺語、經文、歌詞，或任何你在網上發過的內容。
+tool,howT,Choosing a strong sentence,選擇一個牢靠的句子
+tool,how1,Use at least 4 different words and 12 letters.,請至少寫 20 個字元；如果用空格分隔單字，則至少 4 個不同的詞和 12 個字母。
+tool,how2,"Choose a private memory, not a quote, a proverb, or anything posted online.",選一段私人回憶，不要用引用、諺語或任何發布在網路上的內容。
+tool,how3,"Write it in your own language. Spaces, symbols, punctuation and capital letters don't matter.",用您自己的語言書寫。空格、符號和標點都不影響結果。
 tool,exL,Example only. Make your own:,僅為示例，請寫你自己的：
 tool,ex,my red bike fell near grandma's gate in summer,夏天我的紅色腳踏車倒在了外婆家的大門旁邊
-tool,m_example,"That is the example sentence, and everyone can see it. Make your own.",這是示例句子，所有人都能看到。請寫你自己的。
-tool,toolsT,Tools,工具
-tool,opening,Opening your list,正在開啟你的清單
-tool,hintsT,{0} lists in your QR code,你的 QR 碼中有 {0} 個清單
-tool,hintsT1,1 list in your QR code,你的 QR 碼中有 1 個清單
-tool,listStarted,List started {0},清單建立於 {0}
-tool,m_nomatch,This sentence does not open any list in your QR code. Check your typing first: one different word makes a different sentence.,這句話打不開你 QR 碼中的任何清單。請先檢查輸入：差一個詞就是另一句話。
-tool,startNew,Start a new list with this sentence,用這句話開始一個新清單
-tool,startNote,"Starting a new list removes nothing. Older lists stay in your QR code, still locked, and open again with their own sentence.",開始新清單不會刪除任何內容。舊清單仍留在你的 QR 碼中，保持鎖定，並用它們各自的句子開啟。
-tool,m_twice,"Type the new sentence again in the second box, then press the button once more.",在第二個框中再輸入一次新句子，然後再按一次按鈕。
-tool,m_again,Enter your sentence and press Next.,請輸入你的句子並按「下一步」。
-tool,myKeys,My keys ({0}),我的金鑰（{0}）
-tool,newKey,New key,新金鑰
-tool,madeOn,made {0},生成於 {0}
-tool,stillOld,still on the old sentence,仍在使用舊句子
-tool,changedOn,changed {0},更換於 {0}
-tool,toChange,To change,待更換
-tool,changed,Changed,已更換
-tool,keysNote,Keys in the first group are made again from your sentence each time and are never stored. Your list keeps only their names and settings.,第一組中的金鑰每次都由你的句子重新生成，從不儲存。你的清單只包含它們的名稱和設定。
-tool,pendB,"{0} of {1} keys still to change. Change each one at its account, then mark it here.",{1} 個金鑰中還有 {0} 個待更換。請到各自的帳戶中更換，然後在這裡標記。
-tool,pendNote,Keep your old sentence in mind until every key is changed. Your old list is still in your QR code and opens with the old sentence.,在所有金鑰更換完之前，請記住你的舊句子。舊清單仍在你的 QR 碼中，用舊句子開啟。
-tool,activeTag,Current key,當前金鑰
-tool,histT,History,歷史
-tool,active,Current,當前
+tool,m_example,That is the example sentence. Make your own.,這是範例句子。請寫您自己的句子。
+tool,opening,Opening your keys,正在開啟您的金鑰
+tool,m_nomatch1,Sentence doesn't match. Please check your spelling and try again.,句子不符。請檢查拼寫後再試一次。
+tool,m_nomatch3,"This sentence doesn't match. 1keygen never stores sentences, and no one can recover them. Close this window and try again later.",這個句子不符。句子從不儲存，也無法找回。請關閉此視窗，稍後再試。
+tool,m_nomatchPics1,Sentence or pictures don't match. Please check them and try again.,句子或圖片不符。請檢查後再試一次。
+tool,m_nomatchPics3,"This sentence or these pictures don't match. 1keygen never stores sentences or pictures, and no one can recover them. Close this window and try again later.",這個句子或這些圖片不符。句子和圖片從不儲存，也無法找回。請關閉此視窗，稍後再試。
+tool,m_again,Enter your sentence to continue.,輸入您的句子即可繼續。
 tool,del,Delete,刪除
-tool,histNote,Tap a date to show that key again. The current key cannot be deleted.,點按日期可再次顯示那個金鑰。當前金鑰無法刪除。
-tool,sw1,Sign in with your old key,用舊金鑰登入
-tool,sw2,Set your new key there,在那裡設定你的新金鑰
-tool,sw3,Tell your list it is done,告訴清單已經完成
-tool,swOldL,Your old sentence,你的舊句子
-tool,swShow,Show my old key,顯示我的舊金鑰
-tool,swOldNote,Made from your old sentence.,由你的舊句子生成。
-tool,swNote,The tool cannot see your account. The mark is removed only when you confirm.,本工具看不到你的帳戶。只有在你確認後才會取消標記。
-tool,swDone,I changed it,我已更換
-tool,m_oldNo,That sentence does not open an older list in your QR code.,這句話打不開你 QR 碼中的舊清單。
-tool,m_marked,Marked as changed.,已標記為已更換。
-tool,swDisk,"For a drive, add the new key while the drive is unlocked, then remove the old one. Choose Already encrypted below to get both commands.",對於磁碟機，請在解鎖狀態下新增新金鑰，然後移除舊金鑰。在下方選擇「已加密」可獲得這兩條命令。
 tool,tCheckT,Check this copy,檢查這份副本
-tool,tCheckD,Runs the method's 12 published test values inside this copy.,在這份副本內執行該方法公佈的 12 個測試值。
-tool,tCheckB,Run the check,執行檢查
-tool,m_checking,Checking {0} of 12,正在檢查 {0} / 12
-tool,m_checkOk,12 of 12 test values passed.,12 個測試值全部透過。
-tool,m_checkBad,Only {0} of 12 test values passed. Do not use this copy.,12 個測試值中只有 {0} 個透過。請不要使用這份副本。
-tool,saveT,Export my list,匯出我的清單
-tool,tNewT,New sentence,新句子
-tool,tNewD,"Change your sentence, or start again if you forgot it. Nothing is removed: older lists stay in your QR code, still locked.",更換你的句子，或者在忘記時重新開始。不會刪除任何內容：舊清單仍留在你的 QR 碼中，保持鎖定。
-tool,tNewB,Use a new sentence,使用新句子
-tool,tFoot,None of these send anything. Your sentence and your keys never leave this device.,這些功能都不會傳送任何內容。你的句子和金鑰永遠不會離開這台裝置。
-tool,saveD,"One QR code holds your locked list. Next time, scan it and type your sentence.",一個 QR 碼就裝下你已鎖定的清單。下次掃描它並輸入你的句子即可。
-tool,hintL,List label or hint,清單名稱或提示
-tool,hintWarn,Anyone who has the QR code can read this label. Do not use words from your sentence.,任何拿到 QR 碼的人都能看到這個名稱。請不要使用句子中的詞。
-tool,m_saveNone,There is no list to export yet. Make a key first.,還沒有可匯出的清單。請先建立一個金鑰。
-tool,m_five,"Your sentence is too short to protect an exported list. Make it at least 5 words or 20 letters, then export.",你的句子太短，不足以保護匯出的清單。請至少寫 5 個詞或 20 個字元，然後再匯出。
-tool,m_hintWord,The label repeats a word from your sentence. Choose different words.,名稱重複了你句子中的詞。請換用其他詞。
-tool,m_loaded,Locked lists found: {0}. Type a list’s sentence to open it.,找到已鎖定的清單：{0} 個。輸入某個清單的句子即可開啟它。
-tool,m_loadNone,No new list was found in it.,其中沒有發現新清單。
-tool,m_loadBad,That is not a 1keygen code or keys file.,這不是 1keygen 代碼或金鑰檔案。
-tool,nsD,"Use this if someone may know your sentence, or you want a better one. Nothing is removed.",如果可能有人知道了你的句子，或者你想換一句更好的，就用這個功能。不會刪除任何內容。
-tool,ns0L,Your current sentence,你當前的句子
-tool,ns1L,Your new sentence,你的新句子
-tool,ns2L,Your new sentence again,再輸入一次新句子
-tool,nsNextT,What happens next,接下來會發生什麼
-tool,nsN1,"Your key names are copied into a new list, locked with the new sentence.",你的金鑰名稱會被複制到一個新清單中，並用新句子鎖定。
-tool,nsN2,Each key is marked until you change it at its account.,每個金鑰都會保留標記，直到你在對應帳戶中更換它。
-tool,nsN3,Your old list stays in your QR code. It opens with your old sentence.,舊清單仍留在你的 QR 碼中，用舊句子開啟。
-tool,nsForgotT,Forgot your current sentence?,忘記了當前的句子？
-tool,nsForgotD,"Close this, type a new sentence on the first screen and choose Start a new list. Your old list stays, still locked, in case you remember.",關閉此頁，在第一個介面輸入一句新話，然後選擇「開始一個新清單」。舊清單會保留並保持鎖定，以防你日後想起來。
-tool,nsDo,Make my new list,建立我的新清單
-tool,m_nsNoList,Open your list first: type your current sentence on the first screen and make at least one key.,請先開啟你的清單：在第一個介面輸入當前的句子，並至少建立一個金鑰。
-tool,m_nsCur,That is not the sentence you opened this list with.,這不是你開啟這個清單時用的句子。
-tool,m_nsSame,The new sentence is the same as the current one.,新句子與當前句子相同。
-tool,m_nsFive,Make the new sentence at least 5 words or 20 letters.,新句子請至少寫 5 個詞或 20 個字元。
-tool,m_nsDone,Your new list is ready. Change each marked key at its account.,你的新清單已就緒。請到各自的帳戶中更換每個帶標記的金鑰。
-tool,m_nsExists,That sentence already opens a list in your QR code.,這句話已經能開啟你 QR 碼中的一個清單。
-tool,c_stored,A key I was given,別人給我的金鑰
-tool,c_stored_d,"Recovery codes, a bank PIN, a Wi-Fi password",復原碼、銀行 PIN 碼、Wi-Fi 密碼
-tool,q3_stored,Add a recovery key or a key you were given,新增修復金鑰或別人給你的金鑰
-tool,mk_stored,Add to my list,新增到我的清單
-tool,r_stored,Your stored key,你存放的金鑰
-tool,stTitleL,Title,標題
-tool,stTitleP,e.g. home wifi,例如 家裡的 wifi
+tool,aboutProd,Product,產品
+tool,aboutVer,Version,版本
+tool,aboutMeth,Method,方法
+tool,aboutVerify,"To verify this copy is genuine, match its code with the one on 1keygen.com.",要確認這份副本是真的，請把它的代碼與 1keygen.com 上的比對。
+tool,licB,Licences,授權
+tool,tCheckD,Checks that this copy makes keys exactly as published.,檢查這份副本生成的金鑰是否與公開的完全一致。
+tool,m_checking,Checking…,正在檢查…
+tool,m_checkOk,All test values passed.,所有測試值都通過了。
+tool,m_checkBad,Some test values failed. Do not use this copy.,部分測試值未通過。請不要使用這份副本。
+tool,saveT,Export my keys,匯出我的金鑰
+tool,tFoot,1keygen sends nothing. Your sentence and keys never leave this device.,不傳送任何內容。你的句子和金鑰絕不會離開這台裝置。
+tool,m_saveNone,Add a key first.,請先新增一把金鑰。
+tool,m_five,"Your sentence is too short to protect an exported list. Use at least 4 different words and 12 letters, then export.",你的句子太短，不足以保護匯出的清單。請至少寫 20 個字元，然後再匯出。
+tool,m_loadNone,No 1keygen keys were found in it.,其中沒有發現新清單。
+tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,請確認這是你的 1keygen QR 碼或金鑰檔案。
+tool,mk_stored,Add key,新增金鑰
 tool,stKeyL,The key,金鑰
-tool,stKeyN,Typed or pasted by you. The tool does not make or change it.,由你輸入或貼上。本工具不會生成或更改它。
-tool,stWarn,"This key is stored, not made. It is kept inside your list, locked with your sentence. It exists only in the QR code you export: if you lose that, this key is gone. Export your list after adding it.",這個金鑰是存放的，不是生成的。它儲存在你的清單中，用你的句子鎖定。它只存在於你匯出的 QR 碼中：QR 碼丟了，這個金鑰也就沒了。新增後請匯出你的清單。
-tool,m_stTitle,Give the key a title.,請給金鑰起一個標題。
 tool,m_stKey,Type or paste the key.,請輸入或貼上金鑰。
-tool,m_stVer,"The key number must be a whole number, 1 or more.",金鑰編號必須是整數，且不小於 1。
-tool,i_stored,Stored in your list exactly as you typed it. It does not depend on your sentence.,按你輸入的原樣存放在清單中。它不依賴於你的句子。
-tool,addedOn,added {0},新增於 {0}
-tool,grpMade,"Keys we regenerate, never stored",每次重新生成的金鑰，從不儲存
-tool,grpStored,Recovery keys and keys you were given,修復金鑰和別人給你的金鑰
-tool,unsavedStored,"Keys you added are not exported yet. Export your list, or they are lost when you close this page.",你新增的金鑰尚未匯出。請匯出你的清單，否則關閉本頁後它們就會丟失。
-tool,symNote,Tap a symbol to add or remove it.,點按符號即可新增或移除。
-tool,m_symNone,"Choose at least one symbol, or turn symbols off.",請至少選擇一個符號，或關閉符號。
-tool,grpNote,Shown in groups of four for easy reading. The gaps are not part of the key.,為便於閱讀，每四個字元一組顯示。空格不是金鑰的一部分。
-tool,replB,Regenerate,重新生成
-tool,replQ,"Make a new key? Use this when the key leaked, expired or must be changed. You will then change it at the account.",要生成新金鑰嗎？在金鑰洩露、過期或必須更換時使用。之後你需要到帳戶中更換它。
-tool,replDo,Make a new key,生成新金鑰
-tool,cancel,Cancel,取消
-tool,archT,Archived keys ({0}),已歸檔的金鑰（{0}）
-tool,archDel,Delete all archived,刪除所有已歸檔金鑰
-tool,archDelSure,Press again to delete all archived keys,再按一次即可刪除所有已歸檔金鑰
-tool,selGo,Select,選擇
-tool,selCount,{0} of {1} chosen,已選 {0} / {1}
-tool,selAll,Choose all,全選
-tool,selNote,Deleting removes a name and its history from your list.,刪除會把名稱及其歷史從你的清單中移除。
-tool,selDo,Delete,刪除
-tool,selSure,Sure? Delete {0},確定嗎？刪除 {0} 個
-tool,m_selDone,Deleted from your list: {0}.,已從你的清單中刪除：{0}。
-tool,m_hintNeed,Give this list a label or a hint before you export.,匯出前請給這個清單起一個名稱或提示。
-tool,modIf,Modify key settings if refused,如果被拒絕，修改金鑰設定
-tool,saveLong,Export my list,匯出我的清單
+tool,m_symNone,Choose at least one symbol.,請至少選擇一個符號。
+tool,saveLong,Export my keys,匯出我的金鑰
 tool,myKeysB,My keys,我的金鑰
-tool,stUnsaved,Not exported yet,尚未匯出
-tool,stSaved,Exported. Keep it somewhere safe.,已匯出。請妥善保管。
-tool,stCopy,Your exported list is up to date.,你匯出的清單已是最新。
-tool,haveCopy,Open my QR code,開啟我的 QR 碼
-tool,saveKey,Add to keys list,新增到金鑰清單
-tool,m_kept,Added to your list: {0}.,已新增到你的清單：{0}。
-tool,stChanged,Changes not exported yet,更改尚未匯出
+tool,stUnsaved,You haven't exported your keys yet,您尚未匯出金鑰
+tool,stSaved,You exported your keys,您已匯出金鑰
+tool,stCopy,Your keys are up to date,您的金鑰是最新的
+tool,haveCopy,Open file,開啟檔案
+tool,m_kept,You added {0} to your keys.,您已將 {0} 新增到金鑰。
+tool,stChanged,You have changes not exported,您有未匯出的變更
 tool,langA,Language,語言
 tool,pmodeL,Pattern style,圖案樣式
 tool,pEasy,Easy,簡單
 tool,pComplex,Complex,複雜
-tool,pmodeN,"Easy: neighbouring dots only, and lines never cross. Complex: any move the phone allows.",簡單：只連線相鄰的點，線條不交叉。複雜：手機允許的任何走法。
 tool,fileSaved,exported {0},匯出於 {0}
 tool,m_savedSame,Exported to {0}.,已匯出到 {0}。
-tool,m_savedDl,"Exported as {0} in your downloads. If an older file with this name is there, keep this new one.",已匯出為 {0}，位於你的下載資料夾。如果那裡有同名的舊檔案，請保留這個新檔案。
-tool,selShow,Show,顯示
-tool,m_showSkip,{0} of the chosen keys are still to be changed. Open them one at a time.,所選金鑰中有 {0} 個仍待更換。請逐個開啟。
-tool,rowSet,Settings,設定
-tool,rowNew,Regenerate,重新生成
-tool,rowDel,Delete,刪除
-tool,rowDelSure,Delete it?,刪除它？
-tool,rowMore,History and details,歷史與詳情
+tool,m_savedDl,Exported as {0} in your downloads.,已以 {0} 匯出到下載資料夾。
 tool,rowShow,Show or hide this key,顯示或隱藏這個金鑰
-tool,rowMaking,Making your key…,正在生成你的金鑰…
-tool,m_newV,A new key was made for {0}. Now change it at the account. The old key is in its history.,已為 {0} 生成新金鑰。現在請到帳戶中更換。舊金鑰保留在它的歷史中。
-tool,pasteLink,I have it as text,我有文字形式的
-tool,pasteL,Paste your text code or link,貼上你的文字代碼或連結
-tool,pasteDo,Open,開啟
-tool,m_codeLine,Line {0} of the text code has a mistake. Check that line and try again.,文字代碼的第 {0} 行有誤。請檢查那一行後重試。
+tool,rowMaking,Generating your key…,正在產生金鑰…
 tool,m_codeCut,This code is incomplete or was changed. Scan it or copy it again.,這個代碼不完整或已被更改。請重新掃描或複製。
-tool,m_oldBrowser,This browser is too old to open this list. Use a current browser.,這個瀏覽器太舊，無法開啟此清單。請使用新版瀏覽器。
-tool,svNext,Generate my QR code,生成我的 QR 碼
-tool,svPrint,Print,列印
-tool,svText,Copy as text,複製為文字
-tool,svFile,Export as a keys file (for the offline tool),匯出為金鑰檔案（供離線工具使用）
-tool,svInfo,"This QR code holds your locked lists ({0}). Point a phone camera at it, or choose the exported file under “Open my QR code”.",這個 QR 碼中有你已鎖定的清單（{0}）。用手機相機對準它，或在「開啟我的 QR 碼」中選擇匯出的檔案。
-tool,svBig,The QR code exceeds the supported limit.,QR 碼超出了支援的上限。
+tool,m_oldBrowser,This browser is too old. Use a current one.,此瀏覽器太舊。請使用新版瀏覽器。
+tool,svPrint,Print QR code,列印 QR 碼
 tool,m_svImg,Exported as {0} in your downloads.,已匯出為 {0}，位於你的下載資料夾。
-tool,m_svText,"Text code copied. Paste it somewhere you keep, such as a note or an email to yourself.",文字代碼已複製。請貼上到你會保留的地方，例如備忘錄或發給自己的郵件。
-tool,m_svNoCopy,This browser did not allow copying. Use Export as file instead.,這個瀏覽器不允許複製。請改用「匯出為檔案」。
 tool,svPaper,a printed page,列印的紙頁
-tool,svTextName,a text code,文字代碼
 tool,svAlt,Your code as a QR code,QR 碼形式的你的代碼
 tool,pgTitle,My 1keygen code,我的 1keygen 代碼
 tool,pg1,"Point a phone camera at this QR code, or open this file at 1keygen.com.",用手機相機對準這個 QR 碼，或在 1keygen.com 開啟此檔案。
 tool,pg2,Then type your sentence. Without your sentence this page is useless to anyone.,然後輸入你的句子。沒有你的句子，這一頁對任何人都毫無用處。
 tool,pgDate,Exported {0},匯出於 {0}
-tool,pgLists,Lists: {0},清單：{0}
+tool,pgLists,{0},{0}
 tool,pgFoot,A public tool from AMADSYS,AMADSYS 的公開工具
 tool,svExport,Export as file,匯出為檔案
-tool,svMore,Other ways to keep it,其他保管方式
-tool,svWhy,Why?,為什麼？
-tool,svTip,"One QR code holds about 2,100 characters of locked data, and recovery keys take most of it. This list is larger. Export it as a file instead: a file has no size limit and opens the same way, under “Open my QR code”.","一個 QR 碼能容納約 2,100 個字元的鎖定資料，其中大部分被修復金鑰佔用。這個清單超過了這個大小。請改為匯出檔案：檔案沒有大小限制，開啟方式相同，在「開啟我的 QR 碼」中選擇即可。"
-tool,svOnly,This QR code holds this list only ({0}). Your lists together exceed one QR code: open each list and export its own.,這個 QR 碼只包含這個清單（{0}）。你的所有清單加起來超過了一個 QR 碼的容量：請逐個開啟清單並分別匯出。
+tool,svImgL,Download as image,下載為圖片
 tool,savedOn,exported {0},匯出於 {0}
-tool,regen,Regenerate,重新生成
 tool,picsAdd,Three pictures · optional,三張圖 · 可選
 tool,picsChange,Change,更換
 tool,picsOff,Remove,移除
@@ -305,61 +129,166 @@ tool,pics_where,Where,哪裡
 tool,picsQ_who,Who?,誰？
 tool,picsQ_what,What?,什麼？
 tool,picsQ_where,Where?,哪裡？
-tool,picsSubNew,"An optional extra beside your sentence. Tap the same three pictures, in the same order, every time. They are never stored.",句子之外的可選附加項。每次都按相同的順序點按相同的三張圖。它們從不儲存。
-tool,picsSubOpen,This list uses three pictures after your sentence. Tap them in order.,這個清單在句子之後還使用三張圖。請按順序點按。
+tool,picsSubNew,"Optional. Pick an animal, a thing and a place you will remember.",選用。選擇一個您會記得的動物、物品和地點。
+tool,picsSubOpen,"Pick your animal, thing and place.",選擇您的動物、物品和地點。
 tool,picsMove,"The pictures change places every time, so look for the picture, not where it sits.",圖片每次都會換位置，所以請認圖，不要認位置。
-tool,picsWarn,"Make a little story of them, such as “the falcon flies a kite on the mountain”. If you forget them, the keys made with them cannot be made again. Nobody can recover them, including us.",把它們編成一個小故事，比如「獵鷹在山上放風箏」。如果你忘了它們，用它們生成的金鑰就無法再次生成。包括我們在內，沒有人能找回。
-tool,m_picsSet,"Three pictures chosen. Press the eye to see them, then Next.",已選好三張圖。按眼睛按鈕檢視，然後按「下一步」。
-tool,m_nomatchPics,"This sentence with these pictures does not open any list here. Check the sentence and the pictures, or start a new list.",這句話配上這些圖，打不開這裡的任何清單。請檢查句子和圖片，或開始一個新清單。
+tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places on screen.",沒有人能復原您的圖片。請記住圖片本身，而不是它們在螢幕上的位置。
+tool,m_picsSet,You added 3 pictures.,您已新增 3 張圖片。
 tool,hintPics,three pictures,三張圖
 tool,picsEnter,Tap my three pictures,點按我的三張圖
-tool,hintPh,"e.g. Work, Family",例如 工作、家庭
-tool,svNote,Locked with your sentence. A forgotten sentence cannot be recovered by anyone.,已用你的句子鎖定。忘記的句子任何人都無法找回。
-tool,rowUndo,Undo,撤銷
-tool,m_undone,Back to the previous key for {0}.,已恢復為 {0} 的上一個金鑰。
-tool,s1w,"If you forget your sentence, nobody can recover it, including us.",如果你忘了自己的句子，包括我們在內，沒有人能找回。
+tool,svNote,Locked with your sentence.,已用您的句子鎖定。
+tool,s1w,Remember your sentence: only you know it.,記住您的句子：只有您知道它。
 tool,helpMark,?,?
 tool,part1,Type sentence,輸入句子
 tool,part2,Add keys,新增金鑰
-tool,part3,Export list,匯出清單
-tool,inclN,Keys included: {0},包含的金鑰：{0}
-tool,inclLists,Locked lists included: {0},包含的已鎖定清單：{0}
-tool,inclMade,Made from your sentence: only the name is included,由你的句子生成：只包含名稱
-tool,inclKept,"Keys you were given: included, locked",別人給你的金鑰：已包含並鎖定
-tool,inclOther,Other locked lists exported with it: {0},一同匯出的其他已鎖定清單：{0}
-tool,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu.,此譯文由 AI 產生，個別地方可能需要修正。你可以在語言選單中切換到英文。
+tool,part3,Export keys,匯出金鑰
+tool,inclMade,Generated: names and settings only,產生的：僅名稱與設定
+tool,inclKept,"Stored: included, locked",儲存的：已包含，已鎖定
+tool,aiNote,Machine translation. You can switch to English at the top.,機器翻譯。可在頂端切換為英文。
+tool,store,Store,儲存
+tool,addT,Add a key,新增金鑰
+tool,typeL,Type,類型
+tool,t_recovery,Recovery key,修復金鑰
+tool,t_other,Custom key,自訂金鑰
+tool,p_recovery,e.g. laptop disk,例如：筆電硬碟
+tool,p_other,e.g. home wifi,例如：家裡的 Wi-Fi
+tool,nameL,What is it for?,用在哪裡？
+tool,drawL,Draw your pattern,畫出你的圖案
+tool,redo,Regenerate,重新產生
+tool,whereRec,Where do I find my recovery key?,在哪裡找到我的復原金鑰？
+tool,whereRecD,"Enter the recovery key exactly as it was shown when you set up protection (for a disk, account, or 2FA/authenticator app). Check your saved backups or FAQ if you don’t have it handy.",請依啟用保護時顯示的樣子原樣輸入復原金鑰（適用於磁碟、帳戶或雙重驗證/驗證器 App）。如果手邊沒有，請查看你儲存的備份或常見問題。
+tool,fSto,{0} Stored,已儲存 {0}
+tool,fGen,{0} Generated,已生成 {0}
+tool,genNewT,Generate new key,生成新金鑰
+tool,stoNewT,Store new key,儲存新金鑰
+tool,newOf,New {0},新的{0}
+tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.",您已有一把同名金鑰。要更改它，請在「我的金鑰」中使用「取代」。
+tool,m_pinDigits,A PIN has digits only.,PIN 碼只包含數字。
+tool,m_patMin,Connect at least 4 dots.,請至少連接 4 個點。
+tool,svLeft,"Removed, not included: {0}",已移除，未包含：{0}
+tool,svPrinted,"Yes, printed",是，已列印
+tool,m_printAsk,Did it print?,列印成功了嗎？
+tool,rmv,Remove,移除
+tool,repl,Replace,取代
+tool,spaceLeft,QR code space left: {0}%,QR 碼剩餘空間：{0}%
+tool,spaceOver,Too many keys for one QR code. Export them as a file.,金鑰太多，一個 QR 碼放不下。請匯出為檔案。
+tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,金鑰最多 500 個字元。請檢查您的金鑰是否完整。
+tool,curOf,Current {0} {1},{0} 目前的{1}
+tool,m_replaced,Replaced: {0}.,已取代：{0}。
+tool,rq1,"Accounts & 2FA / authenticator apps: check the backup codes you saved when enabling 2FA, your password manager notes, or your account security settings (some services show one-time codes only once).",帳戶與雙重驗證 / 驗證器 App：查看啟用雙重驗證時儲存的備用碼、密碼管理工具中的備註或帳戶的安全性設定（有些服務的一次性代碼只顯示一次）。
+tool,rq2,"Windows (BitLocker): open Manage BitLocker → Back up your recovery key, or check your Microsoft account or a printed or saved file.",Windows（BitLocker）：開啟「管理 BitLocker」→「備份您的復原金鑰」，或查看你的 Microsoft 帳戶或列印/儲存的檔案。
+tool,rq3,"macOS (FileVault): usually shown once when FileVault is turned on (or tied to your Apple ID / iCloud recovery option, if you chose it).",macOS（FileVault）：通常只在開啟 FileVault 時顯示一次（如果你選擇了，也可能與 Apple ID / iCloud 復原選項綁定）。
+tool,rq4,"Other apps and services: look for the recovery key, code or file the app gave you when you set it up. You may have saved it, printed it or emailed it to yourself.",其他 App 和服務：尋找 App 在設定時給您的復原金鑰、代碼或檔案。您可能已儲存、列印或寄到自己的信箱。
+tool,mMode,Mode,模式
+tool,mAbout,About,關於
+tool,closeA,Close,關閉
+tool,nwSent,Type your secret sentence.,請輸入你的秘密句子。
+tool,nwShort,Use at least 4 different words and 12 letters.,請至少寫 20 個字元；如果用空格分隔單字，則至少 4 個不同的詞和 12 個字母。
+tool,nwAgain,Type the sentence again to confirm it.,請再輸入一次句子來確認。
+tool,nwDiffer,The two sentences don't match.,兩次輸入的句子不一致。
+tool,nwPics,"Choose all three pictures, or none.",請選好三張圖片，或都不選。
+tool,nwPicsOpen,This code needs your three pictures.,這個代碼需要你的三張圖片。
+tool,stepNeed1,Type your sentence first.,請先輸入你的句子。
+tool,cancelT,Cancel,取消
+tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,您尚未匯出金鑰。匯出以確保安全。
+tool,uwExport,Export my keys,匯出我的金鑰
+tool,uwLeave,Leave without saving,不儲存就離開
+tool,g1Tap,You haven't added this key. Tap again to discard it.,您尚未新增此金鑰。再點一次即可放棄。
+tool,g1Back,You haven't added this key. Go back again to discard it.,您尚未新增此金鑰。再返回一次即可放棄。
+tool,lockA,Lock,鎖定
+tool,stepsA,Steps,步驟
+tool,faqH,Questions,常見問題
+tool,faqSafeT,Keeping your keys safe,保管好你的清單
+tool,faqSafe1,"Use a long, personal sentence. Never write it down, type it anywhere else or share it.",使用較長的個人句子。不要寫下來，不要在別處輸入，也不要告訴別人。
+tool,faqSafe2,"Keep your QR code or keys file somewhere safe, such as printed at home or on a USB stick. Never post it or send it openly.",把你的 QR 碼或金鑰檔案放在安全的地方，例如在家列印出來，或放在 USB 隨身碟上。不要公開張貼，也不要隨意傳送。
+tool,faqSafe3,"Your sentence and your code together open everything. If you lose either one, nobody can recover it, including us.",你的句子和代碼合在一起才能開啟一切。其中任何一個遺失，沒有人能找回，包括我們。
+tool,faqSeenT,My sentence may have been seen,我的句子可能被人看到了
+tool,faqSeen1,Start new keys with a new sentence.,用新的句子建立新的清單。
+tool,faqSeen2,"For each site, generate a new key and change the password there.",每個網站都生成新金鑰，並在那裡更改密碼。
+tool,faqSeen3,"Add your stored keys again, and change them where you can.",重新新增你儲存的金鑰，並盡量在原處更改它們。
+tool,faqSeen4,"When you are done, destroy the old QR code and every copy of it.",完成後，銷毀舊的 QR 碼及它的所有副本。
+tool,faqSeen5,"Why every site? Anyone who knows your sentence can generate your keys without your QR code, just by guessing names like “gmail”. Destroying the QR code isn't enough: only changing the password at each site makes the old key useless.",為什麼每個網站？知道您句子的人只要猜出「gmail」之類的名稱，不需 QR 碼就能產生您的金鑰。銷毀 QR 碼不夠：只有在每個網站變更密碼，舊金鑰才會失效。
+tool,faqCodeT,How do I get this copy's code?,如何取得這份副本的代碼？
+tool,faqCode1,"This is for the copy you downloaded. Its code must match the one on 1keygen.com. In the folder that holds the file, run:",這是針對你下載的副本。它的代碼必須與 1keygen.com 上的一致。在存放該檔案的資料夾中執行：
+tool,faqCodeW,Windows,Windows
+tool,faqCodeM,Mac or Linux,Mac 或 Linux
+tool,picsTitle,Three pictures,三張圖片
+tool,picsShowA,Show pictures,顯示圖片
+tool,picsHideA,Hide pictures,隱藏圖片
+tool,doneT,Done,完成
+tool,showL,Show,顯示
+tool,stSavedL,Keep the QR code or file somewhere safe.,請將 QR 碼或檔案存放在安全的地方。
+tool,myKeys,My keys,我的金鑰
+tool,moreOpt,More options,更多選項
+tool,verL,Key number,金鑰編號
+tool,noL,No. {0},第 {0} 號
+tool,m_verRange,Choose a key number from 1 to 9999.,請選擇 1 到 9999 的金鑰編號。
+tool,noFileL,I don't use a QR code or file,我不使用 QR 碼或檔案
+tool,optChars,{0} characters,{0} 個字元
+tool,optSyms,symbols {0},符號 {0}
+tool,optDigits,{0} digits,{0} 位數字
+tool,optDots,{0} dots,{0} 個點
+tool,verFmt,{0} (candidate {1} · revision {2} · {3}),{0}（候選版 {1} · 修訂 {2} · {3}）
+tool,nfRemind,"To get this key again, type:",要再次取得此金鑰，請輸入：
+tool,aboutLink,About 1keygen,關於 1keygen
+tool,h1a,One sentence,一句話
+tool,h1b,generates every key!,產生所有金鑰！
+tool,verNewL,New key number,新的金鑰編號
+tool,m_verUsed,This key number is already used. Choose another.,這個金鑰編號已經用過。請另選一個。
+tool,sAdv,"For stronger protection, add another word or choose three pictures.",想要更強的保護，請再加一個詞或選擇三張圖片。
+tool,easyL,Key number that's easy to remember,容易記住的金鑰編號
+tool,perY,Year,年
+tool,perM,Month,月
+tool,perQ,Quarter,季度
+tool,verHT,What is the key number?,什麼是金鑰編號？
+tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.",如果您會匯出金鑰，保持原樣即可。1keygen 會替您記住它，並在取代金鑰時建議下一個編號。
+tool,verH2,"If you don't export, remember it with the key's name.",如果不匯出，請把它和金鑰名稱一起記住。
+tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.",您移除過一把同名金鑰。要找回它，請在「我的金鑰」中點「復原」。
+tool,oldK,Old key,舊金鑰
+tool,untilX,until your next export,保留到下次匯出
+tool,undo,Undo,復原
+tool,rmL,Removed at your next export,下次匯出時移除
+tool,copyKeysL,Keys in this copy ({0}),此副本中的金鑰（{0}）
+tool,lkT,Your keys are locked,您的金鑰已鎖定
+tool,lkAuto,Locked after 5 minutes without use.,5 分鐘未使用後已鎖定。
+tool,lkOn,Exported on {0}.,匯出於 {0}。
+tool,lkWarn,You haven't exported these keys yet. Don't close this page.,您還沒有匯出這些金鑰。請不要關閉此頁面。
+tool,lockL,Type your sentence,輸入您的句子
+tool,folY,Follows your pattern: year {0}.,依您的規律：{0} 年。
+tool,folM,Follows your pattern: {0}.,依您的規律：{0}。
+tool,folQ,Follows your pattern: quarter {0} of {1}.,依您的規律：{1} 年第 {0} 季。
 landing,cand,Release candidate for review. Not the public release yet.,供審閱的候選版本，尚非正式公開版本。
 landing,navHow,How it works,工作原理
 landing,navCheck,Use it offline,離線使用
 landing,themeAria,Switch between light and dark,切換淺色和深色
 landing,langA,Language,語言
-landing,h1a,One sentence.,一句話。
-landing,h1b,Every key.,所有金鑰。
+landing,h1a,One sentence,一句話
+landing,h1b,generates every key!,產生所有金鑰！
 landing,lead,"Remember one sentence. Open this site on any device, at any time, and get any password, PIN or recovery key back.",只需記住一句話。隨時在任何裝置上開啟本站，任何密碼、PIN 碼或修復金鑰都能找回。
 landing,open,Open the tool,開啟工具
 landing,facts,Sends nothing. No account. Nothing to install.,不傳送任何內容。無需帳戶。無需安裝。
 landing,demoCap,Example,示例
 landing,demoSen,Your sentence,你的句子
 landing,demoName,PIN for: bank card,PIN 碼用途：銀行卡
-landing,demoNote,The same sentence and name always give the same PIN.,相同的句子和名稱，總是得到相同的 PIN 碼。
+landing,demoNote,"The same sentence, name and key number always give the same PIN.",相同的句子、名稱和金鑰編號，總是得到相同的 PIN 碼。
 landing,howT,How it works,工作原理
 landing,howS,"Three steps, and no account.",三個步驟，無需帳戶。
 landing,s1T,Type your sentence,輸入你的句子
 landing,s1,"A small private memory, in your own language. It never leaves your device.",一段小小的私人回憶，用你自己的語言來寫。它永遠不會離開你的裝置。
 landing,s2T,Add the keys you need,新增你需要的金鑰
-landing,s2,"A password, a PIN, a phone pattern, a vault key or a disk key. Name each after the thing itself. The same sentence and name always make the same key.",密碼、PIN 碼、手機圖案、保險箱金鑰或磁碟金鑰。每個都用那樣東西本身的名稱來命名。相同的句子和名稱，總是生成相同的金鑰。
+landing,s2,"A password, a PIN or a phone pattern: generate a new one, or store the one you have. Name each after the thing itself. The same sentence, name and key number always generate the same key.",密碼、PIN 碼或手機圖案：生成一個新的，或儲存你已有的。用事物本身的名稱為每個金鑰命名。同樣的句子、名稱和金鑰編號總是生成同一個金鑰。
 landing,s3T,Export one QR code,匯出一個 QR 碼
-landing,s3,"It holds your list of names and any recovery keys you were given, locked with your sentence. Next time, scan it and type your sentence.",它裝著你的名稱清單和別人給你的修復金鑰，並用你的句子鎖定。下次掃描它並輸入你的句子即可。
+landing,s3,"It holds your keys, locked with your sentence: the names of your generated keys and the keys you stored. Next time, scan it and type your sentence.",它裝著用你的句子鎖定的清單：生成的金鑰的名稱，以及你儲存的金鑰。下次掃描它並輸入你的句子即可。
 landing,halfT,One half you remember. The other you can leave anywhere.,一半由你記住，另一半放在哪裡都行。
 landing,halfS,Nothing is kept by this site.,本站不保留任何內容。
 landing,half1K,Your half,你的那一半
 landing,half1T,Your sentence,你的句子
-landing,half1,"Only in your head. It is never written down, never stored and never sent. It makes your passwords and PINs again every time, the same on every device.",只在你的腦子裡。它從不被寫下、儲存或傳送。它每次都重新生成你的密碼和 PIN 碼，在每台裝置上都一樣。
+landing,half1,Keep your sentence in your mind; don’t write it down anywhere; 1keygen never stores or sends it. Your sentence generates your keys every time.,只在你的腦子裡。它從不被寫下、儲存或傳送。它每次都重新生成你的密碼和 PIN 碼，在每台裝置上都一樣。
 landing,half2K,The other half,另一半
 landing,half2T,Your QR code,你的 QR 碼
-landing,half2,"One image that holds your list of names and any recovery keys you were given, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.",一張圖片，裝著你的名稱清單和別人給你的修復金鑰，並用你的句子鎖定。可以列印、儲存檔案，或用郵件發給自己：沒有你的句子，它對任何人都毫無用處。用手機相機掃描即可開啟。
+landing,half2,"One image that holds your key names and the keys you stored, locked with your sentence. Print it, keep the file or email it to yourself: without your sentence it is useless to anyone. Scan it with a phone camera to open it.",一張圖片，裝著名稱清單和你儲存的金鑰，並用你的句子鎖定。可以列印、保留檔案，或用電子郵件寄給自己：沒有你的句子，它對任何人都沒有用。用手機相機掃描即可開啟。
 landing,picsT,Optional: three pictures.,可選：三張圖。
-landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and never stored.",按你自己的順序點按「誰」「什麼」「哪裡」，作為句子之外的附加項。容易記住，在每種語言中都一樣，並且從不儲存。
+landing,pics,"Tap who, what and where, in your own order, as an extra beside the sentence. Easy to remember, the same in every language, and 1keygen never stores them.",按你自己的順序點按「誰」「什麼」「哪裡」，作為句子之外的附加項。容易記住，在每種語言中都一樣，並且從不儲存。
 landing,famT,Sound familiar?,是不是很熟悉？
 landing,famS,The situations 1keygen is for.,1keygen 要解決的那些情況。
 landing,f1T,“I forgot it again.”,「我又忘了。」
@@ -367,30 +296,102 @@ landing,f1,"No reset emails. Type your sentence and the site’s name, and the s
 landing,f2T,“I use one password everywhere.”,「我到處都用同一個密碼。」
 landing,f2,"Every site gets its own strong password, and you still remember only one thing.",每個網站都有自己的強密碼，而你仍然只需記住一樣東西。
 landing,f3T,“My phone died.”,「我的手機壞了。」
-landing,f3,"Recovery codes and other keys you were given are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.",復原碼和別人給你的其他金鑰都鎖在一張可以列印的圖片裡。用任何手機掃描，輸入你的句子，它們就回來了。
+landing,f3,"Recovery codes and other keys you store are kept, locked, in one image you can print. Scan it with any phone, type your sentence, and they are back.",修復碼和你儲存的其他金鑰會被鎖定在一張可以列印的圖片裡。用任何手機掃描，輸入你的句子，它們就回來了。
 landing,f4T,“The site makes me change it.”,「網站強制我更換。」
-landing,f4,Press Regenerate and you have a new one. Your list remembers which one is current.,按「重新生成」就有了新的。你的清單會記住哪個是當前的。
+landing,f4,Press Replace to generate a new one. Your export keeps only the keys in use.,點「取代」即可產生新的。匯出內容只保留正在使用的金鑰。
 landing,f5T,“I already have a password manager.”,「我已經有密碼管理員了。」
 landing,f5,"Good. Use 1keygen for the keys it cannot keep: your phone’s PIN, your computer’s login, your disk’s recovery key and the manager’s own master password.",很好。把 1keygen 用在它存不了的金鑰上：手機的 PIN 碼、電腦的登入密碼、磁碟的修復金鑰，以及管理員自身的主密碼。
 landing,f6T,"“Work, family and me.”",「工作、家庭和我自己。」
-landing,f6,Keep separate lists. Each one has its own sentence and its own keys.,分開建立清單。每個清單都有自己的句子和自己的金鑰。
+landing,f6,Each person uses their own sentence. Each sentence gives its own keys and its own export.,每個人使用自己的句子。每個句子對應自己的金鑰與匯出。
 landing,knowT,Know this before you start,開始之前請了解
 landing,k1,"If you forget your sentence, every key made from it is lost. Nobody can recover it, including us.",如果你忘了自己的句子，由它生成的所有金鑰都會丟失。包括我們在內，沒有人能找回。
 landing,k2,"Anyone who learns your sentence can make all your keys. Never type it into a chat, an email or a note.",任何知道你句子的人都能生成你的全部金鑰。絕不要把它輸入聊天、郵件或備忘錄。
-landing,k3,Use a different sentence for disks than for passwords.,磁碟請使用與密碼不同的句子。
+landing,k3,A stored key lives only in your exported code. Export again after every change.,儲存的金鑰只存在於你匯出的代碼中。每次變更後請重新匯出。
 landing,chkT,Use it offline,離線使用
 landing,chkS,"1keygen is one small file. Download it once and it works with no internet, on any device.",1keygen 只是一個小檔案。下載一次，就能在任何裝置上無需連網使用。
 landing,dlBtn,Download from GitHub,從 GitHub 下載
+landing,nums,{0} downloads · {1} stars on GitHub,{0} 次下載 · GitHub 上 {1} 顆星
 landing,verT,Verify your copy,驗證您的副本
 landing,fpL,SHA-256 of the tool file (1keygen.html),工具檔案（1keygen.html）的 SHA-256
 landing,c2,Work out the SHA-256 of the downloaded file and compare it with the fingerprint above.,計算所下載檔案的 SHA-256，並與上面的指紋比對。
-landing,c3,"Under Tools inside the tool, choose “Check this copy”: it makes 12 public test keys and compares them.",在工具內的「工具」中選擇「檢查這份副本」：它會生成 12 個公開的測試金鑰並進行比對。
+landing,c3,"In the tool, open About and choose “Check this copy”: it makes the 14 public test keys and compares them.",在工具中開啟「關於」，選擇「檢查這份副本」：它會生成 14 個公開測試金鑰並進行比對。
 landing,later,Ideas and corrections are welcome there too.,也歡迎在那裡提交想法和更正。
 landing,by,A public tool from,公開工具，出自
 landing,method,"Method 1.0. The same inputs always give the same key, on any device.",方法 1.0。相同的輸入在任何裝置上總是得到相同的金鑰。
-landing,vid1T,"Why 1keygen, in 30 seconds",為什麼用 1keygen，30 秒看懂
-landing,vid2T,"Watch it used, step by step · 90 seconds",一步一步看怎麼用 · 90 秒
+landing,vid1T,"Why 1keygen, in 35 seconds",為什麼用 1keygen，35 秒看懂
+landing,vid2T,Two ways to use it · 85 seconds,兩種用法 · 85 秒
 landing,vidPlay,Play the video,播放影片
 landing,vidOpen,Watch on YouTube,在 YouTube 上觀看
 landing,priv,No cookies and no tracking script in the tool.,工具中沒有 Cookie，也沒有追蹤指令碼。
 landing,aiNote,This translation was made by AI and may need corrections in places. You can switch to English from the language menu. Corrections are welcome on GitHub.,此譯文由 AI 產生，個別地方可能需要修正。你可以在語言選單中切換到英文。 歡迎在 GitHub 上提交更正。
+landing,faqH,Questions,常見問題
+landing,faqSafeT,Keeping your keys safe,保管好你的清單
+landing,faqSafe1,"Use a long, personal sentence. Never write it down, type it anywhere else or share it.",使用較長的個人句子。不要寫下來，不要在別處輸入，也不要告訴別人。
+landing,faqSafe2,"Keep your QR code or keys file somewhere safe, such as printed at home or on a USB stick. Never post it or send it openly.",把你的 QR 碼或金鑰檔案放在安全的地方，例如在家列印出來，或放在 USB 隨身碟上。不要公開張貼，也不要隨意傳送。
+landing,faqSafe3,"Your sentence and your code together open everything. If you lose either one, nobody can recover it, including us.",你的句子和代碼合在一起才能開啟一切。其中任何一個遺失，沒有人能找回，包括我們。
+landing,faqSeenT,My sentence may have been seen,我的句子可能被人看到了
+landing,faqSeen1,Start new keys with a new sentence.,用新的句子建立新的清單。
+landing,faqSeen2,"For each site, generate a new key and change the password there.",每個網站都生成新金鑰，並在那裡更改密碼。
+landing,faqSeen3,"Add your stored keys again, and change them where you can.",重新新增你儲存的金鑰，並盡量在原處更改它們。
+landing,faqSeen4,"When you are done, destroy the old QR code and every copy of it.",完成後，銷毀舊的 QR 碼及它的所有副本。
+landing,faqSeen5,"Why every site? Anyone who knows your sentence can generate your keys without your QR code, just by guessing names like “gmail”. Destroying the QR code isn't enough: only changing the password at each site makes the old key useless.",為什麼每個網站？知道您句子的人只要猜出「gmail」之類的名稱，不需 QR 碼就能產生您的金鑰。銷毀 QR 碼不夠：只有在每個網站變更密碼，舊金鑰才會失效。
+landing,faqCodeT,How do I get this copy's code?,如何取得這份副本的代碼？
+landing,faqCode1,"This is for the copy you downloaded. Its code must match the one on 1keygen.com. In the folder that holds the file, run:",這是針對你下載的副本。它的代碼必須與 1keygen.com 上的一致。在存放該檔案的資料夾中執行：
+landing,faqCodeW,Windows,Windows
+landing,faqCodeM,Mac or Linux,Mac 或 Linux
+landing,blFaqT,How do I use a BitLocker key?,如何使用 BitLocker 金鑰？
+landing,blH1,Before you start,開始之前
+landing,blH2,Add the key,新增金鑰
+landing,blH3,Test that it unlocks,測試能否解鎖
+landing,blH4,Change it later,以後更換
+landing,blH5,Three things,三件事
+landing,blH6,Which disks,哪些磁碟
+landing,blH7,Keep in mind,請記住
+landing,blB1,Open Windows PowerShell as administrator. Keep the recovery key that Windows gave you: do not remove it.,以系統管理員身分開啟 Windows PowerShell。請保留 Windows 給你的修復金鑰：不要刪除它。
+landing,blB2,"Copy the key from 1keygen, then run these two lines. The first one waits for you to paste the key.",從 1keygen 複製金鑰，然後執行這兩行。第一行會等你貼上金鑰。
+landing,blB3,"Lock the drive and open it again with the key. If it opens, the key works.",鎖定磁碟機，再用金鑰重新開啟。如果能開啟，金鑰就有效。
+landing,blB4,"Generate the new key with Replace, add it in Windows, test it, then remove the old 1keygen key with the lines below. Then export your keys.",用「取代」產生新金鑰，在 Windows 中新增並測試後，再用下面幾行移除舊的 1keygen 金鑰。然後匯出您的金鑰。
+landing,blB5,"Paste the key when you are asked; never type it into the command. Never copy a key ID by hand. ""Protection Off"" shows until encryption is on.",被要求時再貼上金鑰；不要把它輸入到指令裡。不要手動複製金鑰 ID。加密開啟之前會顯示「Protection Off」。
+landing,blB6,These lines are for a data drive (E: in the example; use your own drive letter). Other cases are not described here yet.,這些指令適用於資料磁碟機（範例中是 E:；請用你自己的磁碟機代號）。其他情況這裡暫未說明。
+landing,blB7,Whoever has your sentence has your disk key.,誰有你的句子，誰就有你的磁碟金鑰。
+landing,whereRec,Where do I find my recovery key?,在哪裡找到我的復原金鑰？
+landing,whereRecD,"Enter the recovery key exactly as it was shown when you set up protection (for a disk, account, or 2FA/authenticator app). Check your saved backups or FAQ if you don’t have it handy.",請依啟用保護時顯示的樣子原樣輸入復原金鑰（適用於磁碟、帳戶或雙重驗證/驗證器 App）。如果手邊沒有，請查看你儲存的備份或常見問題。
+landing,rq1,"Accounts & 2FA / authenticator apps: check the backup codes you saved when enabling 2FA, your password manager notes, or your account security settings (some services show one-time codes only once).",帳戶與雙重驗證 / 驗證器 App：查看啟用雙重驗證時儲存的備用碼、密碼管理工具中的備註或帳戶的安全性設定（有些服務的一次性代碼只顯示一次）。
+landing,rq2,"Windows (BitLocker): open Manage BitLocker → Back up your recovery key, or check your Microsoft account or a printed or saved file.",Windows（BitLocker）：開啟「管理 BitLocker」→「備份您的復原金鑰」，或查看你的 Microsoft 帳戶或列印/儲存的檔案。
+landing,rq3,"macOS (FileVault): usually shown once when FileVault is turned on (or tied to your Apple ID / iCloud recovery option, if you chose it).",macOS（FileVault）：通常只在開啟 FileVault 時顯示一次（如果你選擇了，也可能與 Apple ID / iCloud 復原選項綁定）。
+landing,rq4,"Other apps and services: look for the recovery key, code or file the app gave you when you set it up. You may have saved it, printed it or emailed it to yourself.",其他 App 和服務：尋找 App 在設定時給您的復原金鑰、代碼或檔案。您可能已儲存、列印或寄到自己的信箱。
+landing,chkLine,Using an older or entry-level phone (2 GB memory or less)? Check it first; it takes a few seconds.,使用較舊或入門級手機（記憶體 2 GB 或更少）？請先檢查一下，只需幾秒鐘。
+landing,chkLink,Check this device,檢查這台裝置
+landing,faqDevT,Will 1keygen work on my device?,1keygen 能在我的裝置上執行嗎？
+landing,faqDev1,"Most phones and computers from the last 8 years work. Each key takes from about half a second to a few seconds. To be sure, check your device: it makes one test key exactly the way 1keygen does.",過去 8 年的大多數手機和電腦都可以。每個金鑰需要約半秒到幾秒。想確認的話，請檢查你的裝置：它會像 1keygen 一樣產生一個測試金鑰。
+landing,faqUseT,I generated a new key. What do I do with it?,我產生了新金鑰，接下來怎麼做？
+landing,faqUse1,"A new key does nothing until you set it where it belongs. Until then, your old one keeps working.",新金鑰在您把它設定到對應位置之前不會起作用。在此之前，舊的仍然有效。
+landing,faqUse2,Password: open the site’s “change password” page and paste the new key as your new password.,密碼：開啟網站的「變更密碼」頁面，把新金鑰貼上作為新密碼。
+landing,faqUse3,"PIN: set it as the new PIN on your phone, card or device.",PIN：將其設為手機、卡片或裝置的新 PIN。
+landing,faqUse4,Pattern: set it as your phone’s new screen-lock pattern.,圖形：將其設為手機新的螢幕鎖定圖形。
+landing,faqUse5,BitLocker key: add it to the drive; see “How do I use a BitLocker key?”.,BitLocker 金鑰：將其加入磁碟機；請參閱「如何使用 BitLocker 金鑰？」。
+landing,faqUse6,Then export your keys to keep the key in your QR code.,然後匯出您的清單，讓金鑰保存在您的 QR 碼中。
+landing,faqNameT,Why can't I name my list?,為什麼不能為我的清單命名？
+landing,faqName1,"1keygen works with one list only, so it needs no name: it's simply “My keys”. Each key inside has its own name, such as gmail or Laptop disk, and only your sentence opens them.",1keygen 只使用一份清單，所以不需要名稱：它就是「我的金鑰」。其中每把金鑰都有自己的名稱，例如 gmail 或筆電磁碟，只有您的句子能開啟它們。
+landing,faqName2,"1keygen keeps the name fixed on purpose, because any text shown before you type your sentence sits unprotected in your QR code or file, where anyone can read it.",1keygen 刻意讓名稱固定：在您輸入句子前顯示的任何文字，都會無保護地留在 QR 碼或檔案中，任何人都能讀到。
+landing,faqName3,"To tell your copies apart, rely on the export date: 1keygen shows it when you open a copy and puts it in the file name (for example 1keygen-2026-12-21). Keep the newest copy.",要區分各份副本，請看匯出日期：1keygen 在開啟副本時顯示它，並寫入檔名（例如 1keygen-2026-12-21）。保留最新的副本。
+landing,faqName4,"If you want an extra label, write it yourself on the printed page or in the file name, and never write anything that hints at your sentence.",如需額外標籤，請自行寫在列印頁或檔名上，切勿寫任何暗示您句子的內容。
+landing,faqNoExpT,Can I use 1keygen without exporting anything?,我可以不匯出任何東西就使用 1keygen 嗎？
+landing,faqNoExp1,"Yes, for generated keys. On the first screen, tick “I don't use a QR code or file”.",可以，適用於產生的金鑰。在第一個畫面勾選「我不使用 QR 碼或檔案」。
+landing,faqNoExp2,"Remember your sentence (and the same order of pictures), each key's name, its number, and any options you changed. 1keygen then generates the same key on any device.",記住您的句子（以及相同的圖片順序）、每把金鑰的名稱、編號以及變更過的選項。1keygen 就會在任何裝置上產生相同的金鑰。
+landing,faqNoExp3,"For a new key, change the key number and remember it, for example the year: 2027.",需要新金鑰時，更改金鑰編號並記住它，例如年份：2027。
+landing,faqNoExp4,"If anything you remember is off, 1keygen still gives a key, just not the right one. It can't tell you, because it stores nothing to compare against.",如果您記的任何一項有誤，1keygen 仍會給出金鑰，但不是正確的那把。它無法提醒您，因為它不保存任何可比對的內容。
+landing,faqNoExp5,Always export BitLocker keys and recovery keys. A lost disk key can't be reset.,務必匯出 BitLocker 金鑰與復原金鑰。遺失的磁碟金鑰無法重設。
+landing,faqNumT,How do I remember my key numbers?,怎樣記住我的金鑰編號？
+landing,faqNum1,Choose one way and use it for all your keys.,選一種方法，用於所有金鑰。
+landing,faqNum2,"Number 1, if you never change your keys.",如果從不更換金鑰，就用編號 1。
+landing,faqNum3,"The year: 2027. If you rarely change your keys, use this one.",年份：2027。如果很少更換金鑰，請用這個。
+landing,faqNum4,Year and month: 2709 (September 2027).,年和月：2709（2027 年 9 月）。
+landing,faqNum5,Quarter and year: 127 (first quarter of 2027).,季度和年：127（2027 年第一季）。
+landing,faqNum6,"You can also use your own way. When you replace a key, 1keygen suggests the next number in your pattern.",您也可以用自己的方法。取代金鑰時，1keygen 會依您的規律建議下一個編號。
+landing,faqBothT,Can I use one sentence for both?,一個句子可以兩種方式都用嗎？
+landing,faqBoth1,"Yes. Keep the keys you must never lose, such as recovery keys and BitLocker keys, in your exported keys.",可以。把絕不能遺失的金鑰，例如復原金鑰與 BitLocker 金鑰，放在匯出的金鑰中。
+landing,faqBoth2,"Generate everyday passwords and PINs from memory. The same sentence, name and number always give the same key, with or without your QR code or file.",日常密碼與 PIN 可憑記憶產生。相同的句子、名稱與編號總是給出相同的金鑰，無論有沒有 QR 碼或檔案。
+landing,faqStillT,I ticked “I don't use a QR code or file”. Can I still export?,我勾選了「我不使用 QR 碼或檔案」。還能匯出嗎？
+landing,faqStill1,"Yes. You can still store keys and export whenever you want. The box only means 1keygen won't ask you for a QR code or file, and won't remind you to export while you only generate keys. As soon as you store a key, export as usual.",可以。您隨時可以儲存金鑰並匯出。這個選項只表示在您僅產生金鑰時，1keygen 不會要求 QR 碼或檔案，也不會提醒匯出。一旦儲存了金鑰，請照常匯出。
+landing,blB8,"Always export your BitLocker key. A disk can't reset a forgotten key, so don't rely on remembering its number.",務必匯出您的 BitLocker 金鑰。磁碟無法重設忘記的金鑰，不要依賴記住它的編號。

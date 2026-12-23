@@ -25,10 +25,10 @@ ja 日本語, zh 简体中文, tw 繁體中文, ko 한국어.
 2. Do not translate product and file names: 1keygen, AMADSYS, BitLocker, PowerShell, Windows,
    File Explorer, GitHub, QR, SHA-256, Hex, Base64, 1keygen.html.
 3. Keep it short and plain. Buttons should stay about as long as the English.
-4. The warning lines matter most: `s1w`, `stWarn`, `picsWarn`, `diskWarn`, `svNote`, `k1`, `k2`, `k3`.
-   They must say the same thing as the English, nothing softer.
+4. The warning lines matter most: `s1w`, `lkWarn`, `picsWarn`, `m_nomatch3`, `blB5`, `faqSafe1`, `faqSafe2`,
+   `faqSafe3`, `k1`, `k2`, `k3`. They must say the same thing as the English, nothing softer.
 5. The line `ex` is an example sentence. It may be rewritten freely, as long as it stays an ordinary
-   personal memory of five words or more.
+   personal memory of five words or more, with at least 12 letters.
 
 ## Sending a correction
 

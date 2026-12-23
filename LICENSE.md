@@ -16,6 +16,6 @@ You may not:
 
 The translation files in this repository may be edited for the purpose of sending corrections to AMADSYS. By sending a correction you allow AMADSYS to use it in 1keygen.
 
-The embedded fonts (Cairo, Montserrat) are under the SIL Open Font License 1.1 and remain under that licence.
+The embedded fonts (Cairo, Montserrat) are under the SIL Open Font License 1.1 and remain under that licence. The embedded Argon2id code comes from noble-hashes, copyright (c) 2022 Paul Miller, under the MIT Licence, and remains under that licence.
 
 1keygen is provided "as is", without warranty of any kind. AMADSYS is not liable for any loss arising from its use, including the loss of keys through a forgotten sentence.
