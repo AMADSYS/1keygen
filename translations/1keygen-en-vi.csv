@@ -225,7 +225,7 @@ tool,optChars,{0} characters,{0} ký tự
 tool,optSyms,symbols {0},ký hiệu {0}
 tool,optDigits,{0} digits,{0} chữ số
 tool,optDots,{0} dots,{0} chấm
-tool,verFmt,{0} (candidate {1} · revision {2} · {3}),{0} (bản ứng viên {1} · sửa đổi {2} · {3})
+tool,verFmt,{0} · public release candidate · {1},{0} · bản ứng viên công khai · {1}
 tool,nfRemind,"To get this key again, type:","Để lấy lại khóa này, hãy nhập:"
 tool,aboutLink,About 1keygen,Giới thiệu 1keygen
 tool,h1a,One sentence,Một câu
@@ -250,7 +250,7 @@ tool,lockL,Type your sentence,Nhập câu của bạn
 tool,folY,Follows your pattern: year {0}.,Theo mẫu của bạn: năm {0}.
 tool,folM,Follows your pattern: {0}.,Theo mẫu của bạn: {0}.
 tool,folQ,Follows your pattern: quarter {0} of {1}.,Theo mẫu của bạn: quý {0} năm {1}.
-landing,cand,Release candidate for review. Not the public release yet.,Bản ứng viên để xem xét. Chưa phải bản phát hành công khai.
+landing,cand,Public release candidate.,Bản ứng viên công khai.
 landing,navHow,How it works,Cách hoạt động
 landing,navCheck,Use it offline,Dùng ngoại tuyến
 landing,themeAria,Switch between light and dark,Chuyển giữa sáng và tối

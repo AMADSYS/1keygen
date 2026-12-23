@@ -32,5 +32,5 @@ ja 日本語, zh 简体中文, tw 繁體中文, ko 한국어.
 
 ## Sending a correction
 
-Open an issue named "Wording: <language>" and either attach the edited file or list the lines as
+Send the edited file to **info@amadsys.com**, or open an issue named "Wording: <language>" and either attach the edited file or list the lines as
 `key: new text`. A few lines are as welcome as a full review.

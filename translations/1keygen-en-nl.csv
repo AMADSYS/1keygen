@@ -225,7 +225,7 @@ tool,optChars,{0} characters,{0} tekens
 tool,optSyms,symbols {0},symbolen {0}
 tool,optDigits,{0} digits,{0} cijfers
 tool,optDots,{0} dots,{0} punten
-tool,verFmt,{0} (candidate {1} · revision {2} · {3}),{0} (kandidaat {1} · revisie {2} · {3})
+tool,verFmt,{0} · public release candidate · {1},{0} · openbare kandidaatversie · {1}
 tool,nfRemind,"To get this key again, type:","Om deze sleutel terug te krijgen, typ:"
 tool,aboutLink,About 1keygen,Over 1keygen
 tool,h1a,One sentence,Eén zin genereert
@@ -250,7 +250,7 @@ tool,lockL,Type your sentence,Typ je zin
 tool,folY,Follows your pattern: year {0}.,Volgt jouw patroon: jaar {0}.
 tool,folM,Follows your pattern: {0}.,Volgt jouw patroon: {0}.
 tool,folQ,Follows your pattern: quarter {0} of {1}.,Volgt jouw patroon: kwartaal {0} van {1}.
-landing,cand,Release candidate for review. Not the public release yet.,Kandidaatversie ter beoordeling. Nog niet de openbare versie.
+landing,cand,Public release candidate.,Openbare kandidaatversie.
 landing,navHow,How it works,Hoe het werkt
 landing,navCheck,Use it offline,Offline gebruiken
 landing,themeAria,Switch between light and dark,Wisselen tussen licht en donker

@@ -225,7 +225,7 @@ tool,optChars,{0} characters,{0} karakter
 tool,optSyms,symbols {0},simbol {0}
 tool,optDigits,{0} digits,{0} digit
 tool,optDots,{0} dots,{0} titik
-tool,verFmt,{0} (candidate {1} · revision {2} · {3}),{0} (kandidat {1} · revisi {2} · {3})
+tool,verFmt,{0} · public release candidate · {1},{0} · versi kandidat publik · {1}
 tool,nfRemind,"To get this key again, type:","Untuk mendapatkan kunci ini lagi, ketik:"
 tool,aboutLink,About 1keygen,Tentang 1keygen
 tool,h1a,One sentence,Satu kalimat
@@ -250,7 +250,7 @@ tool,lockL,Type your sentence,Ketik kalimat Anda
 tool,folY,Follows your pattern: year {0}.,Mengikuti pola Anda: tahun {0}.
 tool,folM,Follows your pattern: {0}.,Mengikuti pola Anda: {0}.
 tool,folQ,Follows your pattern: quarter {0} of {1}.,Mengikuti pola Anda: kuartal {0} {1}.
-landing,cand,Release candidate for review. Not the public release yet.,Versi kandidat untuk ditinjau. Belum rilis publik.
+landing,cand,Public release candidate.,Versi kandidat publik.
 landing,navHow,How it works,Cara kerjanya
 landing,navCheck,Use it offline,Gunakan secara offline
 landing,themeAria,Switch between light and dark,Ganti antara terang dan gelap

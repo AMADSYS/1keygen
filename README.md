@@ -7,7 +7,9 @@ Remember one sentence. Get your passwords, PINs and BitLocker keys back, on any 
 - Use it online: **https://1keygen.com**
 - Use it offline: download `1keygen.html` from [Releases](../../releases/latest) and open it in any browser. It needs no internet and no installation.
 
-> **Status: release candidate, under review.** The way keys are made may still change before version 1.0. Don't rely on it for important keys yet.
+> **Status: public release candidate.** Please try it and tell us what you think: **info@amadsys.com**
+>
+> The way keys are made may still change before version 1.0. Don't rely on it for important keys yet.
 
 ## How to use it
 
@@ -48,11 +50,19 @@ In the tool, open **About** and choose **Check this copy**: it makes the 14 publ
 
 AMADSYS writes the English and Arabic. The other 17 languages (Español, Português, Français, Deutsch, Nederlands, Italiano, Türkçe, Русский, Bahasa Indonesia, Tiếng Việt, ไทย, हिन्दी, اردو, 日本語, 简体中文, 繁體中文, 한국어) were translated by AI and may need corrections. The [translations](translations) folder has one side-by-side file per language and a short guide for sending a correction.
 
-## Feedback
+## Send us your feedback
 
-Ideas, problems and wording corrections are welcome in [Issues](../../issues). Never include a real sentence, key or exported QR code in an issue.
+**Write to [info@amadsys.com](mailto:info@amadsys.com)**, in English or Arabic. Ideas, problems and wording corrections are all welcome.
 
-To report a security weakness privately, see [SECURITY.md](SECURITY.md).
+If something doesn't work, please tell us:
+
+- the device and browser you used;
+- the language of the tool;
+- what you did, and what you expected to happen.
+
+**Never send a real sentence, key or exported QR code.** We will never ask you for one.
+
+For a security weakness, see [SECURITY.md](SECURITY.md). If you prefer GitHub, you can also open an [issue](../../issues).
 
 ## What is in this repository
 

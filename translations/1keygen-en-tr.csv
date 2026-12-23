@@ -225,7 +225,7 @@ tool,optChars,{0} characters,{0} karakter
 tool,optSyms,symbols {0},semboller {0}
 tool,optDigits,{0} digits,{0} rakam
 tool,optDots,{0} dots,{0} nokta
-tool,verFmt,{0} (candidate {1} · revision {2} · {3}),{0} (aday {1} · revizyon {2} · {3})
+tool,verFmt,{0} · public release candidate · {1},{0} · herkese açık aday sürüm · {1}
 tool,nfRemind,"To get this key again, type:",Bu anahtarı tekrar almak için yazın:
 tool,aboutLink,About 1keygen,1keygen hakkında
 tool,h1a,One sentence,Tek cümle
@@ -250,7 +250,7 @@ tool,lockL,Type your sentence,Cümlenizi yazın
 tool,folY,Follows your pattern: year {0}.,Düzeninize göre: {0} yılı.
 tool,folM,Follows your pattern: {0}.,Düzeninize göre: {0}.
 tool,folQ,Follows your pattern: quarter {0} of {1}.,"Düzeninize göre: {1}, {0}. çeyrek."
-landing,cand,Release candidate for review. Not the public release yet.,İnceleme için aday sürüm. Henüz genel sürüm değil.
+landing,cand,Public release candidate.,Herkese açık aday sürüm.
 landing,navHow,How it works,Nasıl çalışır
 landing,navCheck,Use it offline,Çevrimdışı kullanın
 landing,themeAria,Switch between light and dark,Açık ve koyu arasında geçiş yap

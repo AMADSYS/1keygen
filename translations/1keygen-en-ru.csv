@@ -225,7 +225,7 @@ tool,optChars,{0} characters,{0} символов
 tool,optSyms,symbols {0},символы {0}
 tool,optDigits,{0} digits,{0} цифр
 tool,optDots,{0} dots,{0} точек
-tool,verFmt,{0} (candidate {1} · revision {2} · {3}),{0} (кандидат {1} · ревизия {2} · {3})
+tool,verFmt,{0} · public release candidate · {1},{0} · публичная версия-кандидат · {1}
 tool,nfRemind,"To get this key again, type:","Чтобы снова получить этот ключ, введите:"
 tool,aboutLink,About 1keygen,О 1keygen
 tool,h1a,One sentence,Одна фраза
@@ -250,7 +250,7 @@ tool,lockL,Type your sentence,Введите вашу фразу
 tool,folY,Follows your pattern: year {0}.,По вашей схеме: {0} год.
 tool,folM,Follows your pattern: {0}.,По вашей схеме: {0}.
 tool,folQ,Follows your pattern: quarter {0} of {1}.,По вашей схеме: {0}-й квартал {1}.
-landing,cand,Release candidate for review. Not the public release yet.,Версия-кандидат для проверки. Это ещё не публичный выпуск.
+landing,cand,Public release candidate.,Публичная версия-кандидат.
 landing,navHow,How it works,Как это работает
 landing,navCheck,Use it offline,Используйте без интернета
 landing,themeAria,Switch between light and dark,Переключить светлую и тёмную тему

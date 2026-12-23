@@ -225,7 +225,7 @@ tool,optChars,{0} characters,{0} 個字元
 tool,optSyms,symbols {0},符號 {0}
 tool,optDigits,{0} digits,{0} 位數字
 tool,optDots,{0} dots,{0} 個點
-tool,verFmt,{0} (candidate {1} · revision {2} · {3}),{0}（候選版 {1} · 修訂 {2} · {3}）
+tool,verFmt,{0} · public release candidate · {1},{0} · 公開候選版本 · {1}
 tool,nfRemind,"To get this key again, type:",要再次取得此金鑰，請輸入：
 tool,aboutLink,About 1keygen,關於 1keygen
 tool,h1a,One sentence,一句話
@@ -250,7 +250,7 @@ tool,lockL,Type your sentence,輸入您的句子
 tool,folY,Follows your pattern: year {0}.,依您的規律：{0} 年。
 tool,folM,Follows your pattern: {0}.,依您的規律：{0}。
 tool,folQ,Follows your pattern: quarter {0} of {1}.,依您的規律：{1} 年第 {0} 季。
-landing,cand,Release candidate for review. Not the public release yet.,供審閱的候選版本，尚非正式公開版本。
+landing,cand,Public release candidate.,公開候選版本。
 landing,navHow,How it works,工作原理
 landing,navCheck,Use it offline,離線使用
 landing,themeAria,Switch between light and dark,切換淺色和深色

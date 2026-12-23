@@ -225,7 +225,7 @@ tool,optChars,{0} characters,{0} ตัวอักษร
 tool,optSyms,symbols {0},สัญลักษณ์ {0}
 tool,optDigits,{0} digits,{0} หลัก
 tool,optDots,{0} dots,{0} จุด
-tool,verFmt,{0} (candidate {1} · revision {2} · {3}),{0} (รุ่นทดสอบ {1} · ฉบับแก้ {2} · {3})
+tool,verFmt,{0} · public release candidate · {1},{0} · รุ่นทดสอบสาธารณะก่อนเผยแพร่จริง · {1}
 tool,nfRemind,"To get this key again, type:",หากต้องการกุญแจนี้อีกครั้ง ให้พิมพ์:
 tool,aboutLink,About 1keygen,เกี่ยวกับ 1keygen
 tool,h1a,One sentence,ประโยคเดียว
@@ -250,7 +250,7 @@ tool,lockL,Type your sentence,พิมพ์ประโยคของคุ�
 tool,folY,Follows your pattern: year {0}.,ตามรูปแบบของคุณ: ปี {0}
 tool,folM,Follows your pattern: {0}.,ตามรูปแบบของคุณ: {0}
 tool,folQ,Follows your pattern: quarter {0} of {1}.,ตามรูปแบบของคุณ: ไตรมาส {0} ปี {1}
-landing,cand,Release candidate for review. Not the public release yet.,รุ่นทดสอบก่อนเผยแพร่ สำหรับตรวจทาน ยังไม่ใช่รุ่นสาธารณะ
+landing,cand,Public release candidate.,รุ่นทดสอบสาธารณะก่อนเผยแพร่จริง
 landing,navHow,How it works,วิธีการทำงาน
 landing,navCheck,Use it offline,ใช้งานแบบออฟไลน์
 landing,themeAria,Switch between light and dark,สลับระหว่างสว่างและมืด

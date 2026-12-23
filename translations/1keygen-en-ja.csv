@@ -225,7 +225,7 @@ tool,optChars,{0} characters,{0} 文字
 tool,optSyms,symbols {0},記号 {0}
 tool,optDigits,{0} digits,{0} 桁
 tool,optDots,{0} dots,{0} 点
-tool,verFmt,{0} (candidate {1} · revision {2} · {3}),{0}（候補 {1} · 改訂 {2} · {3}）
+tool,verFmt,{0} · public release candidate · {1},{0} · 公開リリース候補版 · {1}
 tool,nfRemind,"To get this key again, type:",このキーをもう一度得るには、次を入力：
 tool,aboutLink,About 1keygen,1keygen について
 tool,h1a,One sentence,ひとつの文が
@@ -250,7 +250,7 @@ tool,lockL,Type your sentence,文を入力してください
 tool,folY,Follows your pattern: year {0}.,あなたの方式：{0} 年。
 tool,folM,Follows your pattern: {0}.,あなたの方式：{0}。
 tool,folQ,Follows your pattern: quarter {0} of {1}.,あなたの方式：{1} 年第 {0} 四半期。
-landing,cand,Release candidate for review. Not the public release yet.,レビュー用のリリース候補版です。まだ公開版ではありません。
+landing,cand,Public release candidate.,公開リリース候補版。
 landing,navHow,How it works,しくみ
 landing,navCheck,Use it offline,オフラインで使う
 landing,themeAria,Switch between light and dark,ライトとダークを切り替え

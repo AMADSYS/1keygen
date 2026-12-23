@@ -225,7 +225,7 @@ tool,optChars,{0} characters,{0}자
 tool,optSyms,symbols {0},기호 {0}
 tool,optDigits,{0} digits,{0}자리
 tool,optDots,{0} dots,점 {0}개
-tool,verFmt,{0} (candidate {1} · revision {2} · {3}),{0} (후보 {1} · 수정 {2} · {3})
+tool,verFmt,{0} · public release candidate · {1},{0} · 공개 출시 후보 버전 · {1}
 tool,nfRemind,"To get this key again, type:",이 키를 다시 얻으려면 입력하세요:
 tool,aboutLink,About 1keygen,1keygen 정보
 tool,h1a,One sentence,한 문장이
@@ -250,7 +250,7 @@ tool,lockL,Type your sentence,문장을 입력하세요
 tool,folY,Follows your pattern: year {0}.,내 방식에 따라: {0}년.
 tool,folM,Follows your pattern: {0}.,내 방식에 따라: {0}.
 tool,folQ,Follows your pattern: quarter {0} of {1}.,내 방식에 따라: {1}년 {0}분기.
-landing,cand,Release candidate for review. Not the public release yet.,검토용 출시 후보 버전입니다. 아직 공개 버전이 아닙니다.
+landing,cand,Public release candidate.,공개 출시 후보 버전.
 landing,navHow,How it works,작동 방식
 landing,navCheck,Use it offline,오프라인으로 사용하기
 landing,themeAria,Switch between light and dark,밝게/어둡게 전환

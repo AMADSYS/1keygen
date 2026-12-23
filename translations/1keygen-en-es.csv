@@ -225,7 +225,7 @@ tool,optChars,{0} characters,{0} caracteres
 tool,optSyms,symbols {0},símbolos {0}
 tool,optDigits,{0} digits,{0} dígitos
 tool,optDots,{0} dots,{0} puntos
-tool,verFmt,{0} (candidate {1} · revision {2} · {3}),{0} (candidata {1} · revisión {2} · {3})
+tool,verFmt,{0} · public release candidate · {1},{0} · versión candidata pública · {1}
 tool,nfRemind,"To get this key again, type:","Para obtener esta clave otra vez, escribe:"
 tool,aboutLink,About 1keygen,Acerca de 1keygen
 tool,h1a,One sentence,¡Una frase genera
@@ -250,7 +250,7 @@ tool,lockL,Type your sentence,Escribe tu frase
 tool,folY,Follows your pattern: year {0}.,Sigue tu patrón: año {0}.
 tool,folM,Follows your pattern: {0}.,Sigue tu patrón: {0}.
 tool,folQ,Follows your pattern: quarter {0} of {1}.,Sigue tu patrón: trimestre {0} de {1}.
-landing,cand,Release candidate for review. Not the public release yet.,Versión candidata para revisión. Aún no es la versión pública.
+landing,cand,Public release candidate.,Versión candidata pública.
 landing,navHow,How it works,Cómo funciona
 landing,navCheck,Use it offline,Úsalo sin conexión
 landing,themeAria,Switch between light and dark,Cambiar entre claro y oscuro

@@ -225,7 +225,7 @@ tool,optChars,{0} characters,{0} अक्षर
 tool,optSyms,symbols {0},चिह्न {0}
 tool,optDigits,{0} digits,{0} अंक
 tool,optDots,{0} dots,{0} बिंदु
-tool,verFmt,{0} (candidate {1} · revision {2} · {3}),{0} (उम्मीदवार {1} · संशोधन {2} · {3})
+tool,verFmt,{0} · public release candidate · {1},{0} · सार्वजनिक रिलीज़ कैंडिडेट · {1}
 tool,nfRemind,"To get this key again, type:",यह कुंजी फिर से पाने के लिए लिखें:
 tool,aboutLink,About 1keygen,1keygen के बारे में
 tool,h1a,One sentence,एक वाक्य
@@ -250,7 +250,7 @@ tool,lockL,Type your sentence,अपना वाक्य लिखें
 tool,folY,Follows your pattern: year {0}.,आपके तरीके के अनुसार: साल {0}।
 tool,folM,Follows your pattern: {0}.,आपके तरीके के अनुसार: {0}।
 tool,folQ,Follows your pattern: quarter {0} of {1}.,आपके तरीके के अनुसार: {1} की तिमाही {0}।
-landing,cand,Release candidate for review. Not the public release yet.,समीक्षा के लिए रिलीज़ कैंडिडेट। यह अभी सार्वजनिक रिलीज़ नहीं है।
+landing,cand,Public release candidate.,सार्वजनिक रिलीज़ कैंडिडेट।
 landing,navHow,How it works,यह कैसे काम करता है
 landing,navCheck,Use it offline,ऑफ़लाइन इस्तेमाल करें
 landing,themeAria,Switch between light and dark,हल्के और गहरे रूप के बीच बदलें
