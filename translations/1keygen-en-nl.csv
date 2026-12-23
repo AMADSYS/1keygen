@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,Onthoud
 tool,blB7,Whoever has your sentence has your disk key.,"Wie je zin heeft, heeft je schijfsleutel."
 tool,len,Key length (8 to 256),Lengte (8 tot 256)
-tool,sym,Add symbols,Symbolen toevoegen
+tool,helpA,Help,Hulp
+tool,addG1b,If you export your keys:,Exporteer je je sleutels:
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,typ een naam en laat de rest zoals het is. 1keygen onthoudt alles voor je.
+tool,addG2b,If you don't export:,Exporteer je niet:
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.","onthoud de naam, het sleutelnummer en elke optie die je wijzigt. Maak voor al je sleutels dezelfde keuzes."
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,1keygen kan deze sleutel niet opnieuw maken uit je zin. Exporteer je sleutels nadat je hem hebt toegevoegd.
+tool,sym,Symbols to include,Symbolen om op te nemen
 tool,digitsL,Number of digits,Aantal cijfers
 tool,dotsL,Number of dots,Aantal punten
 tool,label,Drive label,Schijfnaam
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,Voer een naam in.
 tool,m_range,Enter a number from {0} to {1}.,Typ een getal van {0} tot {1}.
 tool,m_error,Error: {0},Fout: {0}
 tool,create,Create keys,Sleutels maken
-tool,openList,Open your keys,Open je sleutels
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.",Je sleutels gebruiken deze zin. Open 1keygen opnieuw om een andere te gebruiken.
+tool,openList,Unlock,Ontgrendelen
 tool,closeOver,Close and start over,Sluiten en opnieuw beginnen
 tool,sentenceL,Your secret sentence,Je geheime zin
 tool,confirmLink,Type it again to be sure,Typ hem nog eens voor de zekerheid
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,Controleer of
 tool,mk_stored,Add key,Sleutel toevoegen
 tool,stKeyL,The key,De sleutel
 tool,m_stKey,Type or paste the key.,Typ of plak de sleutel.
-tool,m_symNone,Choose at least one symbol.,Kies minstens één symbool.
 tool,saveLong,Export my keys,Mijn sleutels exporteren
 tool,myKeysB,My keys,Mijn sleutels
-tool,stUnsaved,You haven't exported your keys yet,Je hebt je sleutels nog niet geëxporteerd
 tool,stSaved,You exported your keys,Je hebt je sleutels geëxporteerd
-tool,stCopy,Your keys are up to date,Je sleutels zijn bijgewerkt
 tool,haveCopy,Open file,Bestand openen
 tool,m_kept,You added {0} to your keys.,Je hebt {0} aan je sleutels toegevoegd.
-tool,stChanged,You have changes not exported,Je hebt wijzigingen die niet geëxporteerd zijn
 tool,langA,Language,Taal
 tool,pmodeL,Pattern style,Patroonstijl
 tool,pEasy,Easy,Eenvoudig
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,Je hebt 3 plaatjes toegevoegd.
 tool,hintPics,three pictures,drie plaatjes
 tool,picsEnter,Tap my three pictures,Mijn drie plaatjes aantikken
-tool,svNote,Locked with your sentence.,Vergrendeld met je zin.
 tool,s1w,Remember your sentence: only you know it.,Onthoud je zin: alleen jij kent hem.
 tool,helpMark,?,?
 tool,part1,Type sentence,Zin typen
 tool,part2,Add keys,Sleutels toevoegen
 tool,part3,Export keys,Sleutels exporteren
-tool,inclMade,Generated: names and settings only,Gemaakt: alleen namen en instellingen
-tool,inclKept,"Stored: included, locked","Opgeslagen: inbegrepen, vergrendeld"
 tool,aiNote,Machine translation. You can switch to English at the top.,Machinevertaling. Bovenaan kun je naar Engels wisselen.
 tool,store,Store,Bewaren
 tool,addT,Add a key,Sleutel toevoegen
 tool,typeL,Type,Soort
 tool,t_recovery,Recovery key,Herstelsleutel
 tool,t_other,Custom key,Eigen sleutel
-tool,p_recovery,e.g. laptop disk,bijv. laptopschijf
+tool,p_recovery,e.g. Outlook,bijv. Outlook
 tool,p_other,e.g. home wifi,bijv. wifi thuis
 tool,nameL,What is it for?,Waar is hij voor?
 tool,drawL,Draw your pattern,Teken je patroon
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,{0} gemaakt
 tool,genNewT,Generate new key,Nieuwe sleutel maken
 tool,stoNewT,Store new key,Nieuwe sleutel bewaren
 tool,newOf,New {0},Nieuw: {0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.",Je hebt al een sleutel met deze naam. Gebruik Vervangen in Mijn sleutels om hem te veranderen.
+tool,m_dup,You already have a key with this name.,Je hebt al een sleutel met deze naam.
 tool,m_pinDigits,A PIN has digits only.,Een pincode bestaat alleen uit cijfers.
 tool,m_patMin,Connect at least 4 dots.,Verbind minstens 4 punten.
 tool,svLeft,"Removed, not included: {0}","Verwijderd, niet inbegrepen: {0}"
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,Is het geprint?
 tool,rmv,Remove,Verwijderen
 tool,repl,Replace,Vervangen
 tool,spaceLeft,QR code space left: {0}%,Vrije ruimte in de QR-code: {0}%
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,Te veel sleutels voor één QR-code. Exporteer ze als bestand.
+tool,freeL,{0}% free,{0}% vrij
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,Je sleutels passen niet meer in één QR-code. Je kunt ze nog wel als bestand exporteren.
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,Sleutels hebben maximaal 500 tekens. Controleer of de jouwe compleet is.
 tool,curOf,Current {0} {1},Huidige {1} voor {0}
 tool,m_replaced,Replaced: {0}.,Vervangen: {0}.
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.","Kies alle drie de plaatjes, o
 tool,nwPicsOpen,This code needs your three pictures.,Deze code heeft je drie plaatjes nodig.
 tool,stepNeed1,Type your sentence first.,Typ eerst je zin.
 tool,cancelT,Cancel,Annuleren
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,Je hebt je sleutels nog niet geëxporteerd. Exporteer ze om ze veilig te bewaren.
-tool,uwExport,Export my keys,Mijn sleutels exporteren
-tool,uwLeave,Leave without saving,Verlaten zonder opslaan
 tool,g1Tap,You haven't added this key. Tap again to discard it.,Je hebt deze sleutel niet toegevoegd. Tik nogmaals om hem te laten vallen.
 tool,g1Back,You haven't added this key. Go back again to discard it.,Je hebt deze sleutel niet toegevoegd. Ga nogmaals terug om hem te laten vallen.
-tool,lockA,Lock,Vergrendelen
 tool,stepsA,Steps,Stappen
 tool,faqH,Questions,Vragen
 tool,faqSafeT,Keeping your keys safe,Je lijst veilig houden
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,Sleutelnummer dat je makkelijk ont
 tool,perY,Year,Jaar
 tool,perM,Month,Maand
 tool,perQ,Quarter,Kwartaal
-tool,verHT,What is the key number?,Wat is het sleutelnummer?
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.","Exporteer je je sleutels, laat het dan zoals het is. 1keygen onthoudt het voor je en stelt het volgende nummer voor als je de sleutel vervangt."
-tool,verH2,"If you don't export, remember it with the key's name.","Exporteer je niet, onthoud het dan samen met de naam van de sleutel."
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.",Je hebt een sleutel met deze naam verwijderd. Tik op Ongedaan maken in Mijn sleutels om hem terug te halen.
 tool,oldK,Old key,Oude sleutel
 tool,untilX,until your next export,tot je volgende export
 tool,undo,Undo,Ongedaan maken
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),Sleutels in deze kopie ({0})
 tool,lkT,Your keys are locked,Je sleutels zijn vergrendeld
 tool,lkAuto,Locked after 5 minutes without use.,Vergrendeld na 5 minuten zonder gebruik.
 tool,lkOn,Exported on {0}.,Geëxporteerd op {0}.
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,Je hebt deze sleutels nog niet geëxporteerd. Sluit deze pagina niet.
+tool,lkWarn,Not exported yet. Don't close this page.,Nog niet geëxporteerd. Sluit deze pagina niet.
 tool,lockL,Type your sentence,Typ je zin
 tool,folY,Follows your pattern: year {0}.,Volgt jouw patroon: jaar {0}.
 tool,folM,Follows your pattern: {0}.,Volgt jouw patroon: {0}.

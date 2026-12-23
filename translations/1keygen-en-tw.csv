@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,請記住
 tool,blB7,Whoever has your sentence has your disk key.,誰有你的句子，誰就有你的磁碟金鑰。
 tool,len,Key length (8 to 256),長度（8 到 256）
-tool,sym,Add symbols,加入符號
+tool,helpA,Help,說明
+tool,addG1b,If you export your keys:,如果您會匯出金鑰：
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,輸入名稱，其餘保持原樣。1keygen 會替您全部記住。
+tool,addG2b,If you don't export:,如果不匯出：
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.",請記住名稱、金鑰編號和您更改過的每個選項。所有金鑰都使用相同的選擇。
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,1keygen 無法用您的句子重新產生這個金鑰。加入後請匯出您的金鑰。
+tool,sym,Symbols to include,要包含的符號
 tool,digitsL,Number of digits,位數
 tool,dotsL,Number of dots,點數
 tool,label,Drive label,磁碟區標籤
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,請輸入名稱。
 tool,m_range,Enter a number from {0} to {1}.,請輸入 {0} 到 {1} 之間的數字。
 tool,m_error,Error: {0},錯誤：{0}
 tool,create,Create keys,建立金鑰
-tool,openList,Open your keys,開啟我的金鑰
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.",您的金鑰使用這個句子。要使用另一個句子，請重新開啟 1keygen。
+tool,openList,Unlock,解鎖
 tool,closeOver,Close and start over,關閉並重新開始
 tool,sentenceL,Your secret sentence,你的秘密句子
 tool,confirmLink,Type it again to be sure,再輸入一次以確保無誤
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,請確認這�
 tool,mk_stored,Add key,新增金鑰
 tool,stKeyL,The key,金鑰
 tool,m_stKey,Type or paste the key.,請輸入或貼上金鑰。
-tool,m_symNone,Choose at least one symbol.,請至少選擇一個符號。
 tool,saveLong,Export my keys,匯出我的金鑰
 tool,myKeysB,My keys,我的金鑰
-tool,stUnsaved,You haven't exported your keys yet,您尚未匯出金鑰
 tool,stSaved,You exported your keys,您已匯出金鑰
-tool,stCopy,Your keys are up to date,您的金鑰是最新的
 tool,haveCopy,Open file,開啟檔案
 tool,m_kept,You added {0} to your keys.,您已將 {0} 新增到金鑰。
-tool,stChanged,You have changes not exported,您有未匯出的變更
 tool,langA,Language,語言
 tool,pmodeL,Pattern style,圖案樣式
 tool,pEasy,Easy,簡單
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,您已新增 3 張圖片。
 tool,hintPics,three pictures,三張圖
 tool,picsEnter,Tap my three pictures,點按我的三張圖
-tool,svNote,Locked with your sentence.,已用您的句子鎖定。
 tool,s1w,Remember your sentence: only you know it.,記住您的句子：只有您知道它。
 tool,helpMark,?,?
 tool,part1,Type sentence,輸入句子
 tool,part2,Add keys,新增金鑰
 tool,part3,Export keys,匯出金鑰
-tool,inclMade,Generated: names and settings only,產生的：僅名稱與設定
-tool,inclKept,"Stored: included, locked",儲存的：已包含，已鎖定
 tool,aiNote,Machine translation. You can switch to English at the top.,機器翻譯。可在頂端切換為英文。
 tool,store,Store,儲存
 tool,addT,Add a key,新增金鑰
 tool,typeL,Type,類型
 tool,t_recovery,Recovery key,修復金鑰
 tool,t_other,Custom key,自訂金鑰
-tool,p_recovery,e.g. laptop disk,例如：筆電硬碟
+tool,p_recovery,e.g. Outlook,例如 Outlook
 tool,p_other,e.g. home wifi,例如：家裡的 Wi-Fi
 tool,nameL,What is it for?,用在哪裡？
 tool,drawL,Draw your pattern,畫出你的圖案
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,已生成 {0}
 tool,genNewT,Generate new key,生成新金鑰
 tool,stoNewT,Store new key,儲存新金鑰
 tool,newOf,New {0},新的{0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.",您已有一把同名金鑰。要更改它，請在「我的金鑰」中使用「取代」。
+tool,m_dup,You already have a key with this name.,您已有一把同名金鑰。
 tool,m_pinDigits,A PIN has digits only.,PIN 碼只包含數字。
 tool,m_patMin,Connect at least 4 dots.,請至少連接 4 個點。
 tool,svLeft,"Removed, not included: {0}",已移除，未包含：{0}
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,列印成功了嗎？
 tool,rmv,Remove,移除
 tool,repl,Replace,取代
 tool,spaceLeft,QR code space left: {0}%,QR 碼剩餘空間：{0}%
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,金鑰太多，一個 QR 碼放不下。請匯出為檔案。
+tool,freeL,{0}% free,剩餘 {0}%
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,您的金鑰已無法放入一個 QR 碼。您仍可將其匯出為檔案。
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,金鑰最多 500 個字元。請檢查您的金鑰是否完整。
 tool,curOf,Current {0} {1},{0} 目前的{1}
 tool,m_replaced,Replaced: {0}.,已取代：{0}。
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.",請選好三張圖片，或都
 tool,nwPicsOpen,This code needs your three pictures.,這個代碼需要你的三張圖片。
 tool,stepNeed1,Type your sentence first.,請先輸入你的句子。
 tool,cancelT,Cancel,取消
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,您尚未匯出金鑰。匯出以確保安全。
-tool,uwExport,Export my keys,匯出我的金鑰
-tool,uwLeave,Leave without saving,不儲存就離開
 tool,g1Tap,You haven't added this key. Tap again to discard it.,您尚未新增此金鑰。再點一次即可放棄。
 tool,g1Back,You haven't added this key. Go back again to discard it.,您尚未新增此金鑰。再返回一次即可放棄。
-tool,lockA,Lock,鎖定
 tool,stepsA,Steps,步驟
 tool,faqH,Questions,常見問題
 tool,faqSafeT,Keeping your keys safe,保管好你的清單
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,容易記住的金鑰編號
 tool,perY,Year,年
 tool,perM,Month,月
 tool,perQ,Quarter,季度
-tool,verHT,What is the key number?,什麼是金鑰編號？
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.",如果您會匯出金鑰，保持原樣即可。1keygen 會替您記住它，並在取代金鑰時建議下一個編號。
-tool,verH2,"If you don't export, remember it with the key's name.",如果不匯出，請把它和金鑰名稱一起記住。
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.",您移除過一把同名金鑰。要找回它，請在「我的金鑰」中點「復原」。
 tool,oldK,Old key,舊金鑰
 tool,untilX,until your next export,保留到下次匯出
 tool,undo,Undo,復原
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),此副本中的金鑰（{0}）
 tool,lkT,Your keys are locked,您的金鑰已鎖定
 tool,lkAuto,Locked after 5 minutes without use.,5 分鐘未使用後已鎖定。
 tool,lkOn,Exported on {0}.,匯出於 {0}。
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,您還沒有匯出這些金鑰。請不要關閉此頁面。
+tool,lkWarn,Not exported yet. Don't close this page.,尚未匯出。請不要關閉此頁面。
 tool,lockL,Type your sentence,輸入您的句子
 tool,folY,Follows your pattern: year {0}.,依您的規律：{0} 年。
 tool,folM,Follows your pattern: {0}.,依您的規律：{0}。

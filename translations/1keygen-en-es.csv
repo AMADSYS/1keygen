@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,Ten en cuenta
 tool,blB7,Whoever has your sentence has your disk key.,Quien tenga tu frase tiene la clave de tu disco.
 tool,len,Key length (8 to 256),Longitud (8 a 256)
-tool,sym,Add symbols,Añadir símbolos
+tool,helpA,Help,Ayuda
+tool,addG1b,If you export your keys:,Si exportas tus claves:
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,escribe un nombre y deja lo demás como está. 1keygen lo recuerda todo por ti.
+tool,addG2b,If you don't export:,Si no exportas:
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.","recuerda el nombre, el número de clave y cualquier opción que cambies. Usa las mismas opciones para todas tus claves."
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,1keygen no puede volver a crear esta clave a partir de tu frase. Exporta tus claves después de añadirla.
+tool,sym,Symbols to include,Símbolos que incluir
 tool,digitsL,Number of digits,Número de dígitos
 tool,dotsL,Number of dots,Número de puntos
 tool,label,Drive label,Etiqueta de la unidad
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,Escribe un nombre.
 tool,m_range,Enter a number from {0} to {1}.,Escribe un número de {0} a {1}.
 tool,m_error,Error: {0},Error: {0}
 tool,create,Create keys,Crear claves
-tool,openList,Open your keys,Abre tus claves
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.","Tus claves usan esta frase. Para usar otra, abre 1keygen de nuevo."
+tool,openList,Unlock,Desbloquear
 tool,closeOver,Close and start over,Cerrar y empezar de nuevo
 tool,sentenceL,Your secret sentence,Tu frase secreta
 tool,confirmLink,Type it again to be sure,Escríbela otra vez para asegurarte
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,Comprueba que
 tool,mk_stored,Add key,Añadir clave
 tool,stKeyL,The key,La clave
 tool,m_stKey,Type or paste the key.,Escribe o pega la clave.
-tool,m_symNone,Choose at least one symbol.,Elige al menos un símbolo.
 tool,saveLong,Export my keys,Exportar mis claves
 tool,myKeysB,My keys,Mis claves
-tool,stUnsaved,You haven't exported your keys yet,Aún no has exportado tus claves
 tool,stSaved,You exported your keys,Exportaste tus claves
-tool,stCopy,Your keys are up to date,Tus claves están al día
 tool,haveCopy,Open file,Abrir archivo
 tool,m_kept,You added {0} to your keys.,Añadiste {0} a tus claves.
-tool,stChanged,You have changes not exported,Tienes cambios sin exportar
 tool,langA,Language,Idioma
 tool,pmodeL,Pattern style,Estilo del patrón
 tool,pEasy,Easy,Fácil
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,Añadiste 3 imágenes.
 tool,hintPics,three pictures,tres imágenes
 tool,picsEnter,Tap my three pictures,Tocar mis tres imágenes
-tool,svNote,Locked with your sentence.,Bloqueado con tu frase.
 tool,s1w,Remember your sentence: only you know it.,Recuerda tu frase: solo tú la conoces.
 tool,helpMark,?,?
 tool,part1,Type sentence,Escribir frase
 tool,part2,Add keys,Añadir claves
 tool,part3,Export keys,Exportar claves
-tool,inclMade,Generated: names and settings only,Generadas: solo nombres y ajustes
-tool,inclKept,"Stored: included, locked","Guardadas: incluidas, bloqueadas"
 tool,aiNote,Machine translation. You can switch to English at the top.,Traducción automática. Puedes cambiar a inglés arriba.
 tool,store,Store,Guardar
 tool,addT,Add a key,Añadir una clave
 tool,typeL,Type,Tipo
 tool,t_recovery,Recovery key,Clave de recuperación
 tool,t_other,Custom key,Clave personalizada
-tool,p_recovery,e.g. laptop disk,p. ej. disco del portátil
+tool,p_recovery,e.g. Outlook,p. ej. Outlook
 tool,p_other,e.g. home wifi,p. ej. wifi de casa
 tool,nameL,What is it for?,¿Para qué es?
 tool,drawL,Draw your pattern,Dibuja tu patrón
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,{0} generadas
 tool,genNewT,Generate new key,Generar clave nueva
 tool,stoNewT,Store new key,Guardar clave nueva
 tool,newOf,New {0},Nueva: {0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.","Ya tienes una clave con este nombre. Para cambiarla, usa Reemplazar en Mis claves."
+tool,m_dup,You already have a key with this name.,Ya tienes una clave con este nombre.
 tool,m_pinDigits,A PIN has digits only.,Un PIN solo tiene dígitos.
 tool,m_patMin,Connect at least 4 dots.,Une al menos 4 puntos.
 tool,svLeft,"Removed, not included: {0}","Quitadas, no incluidas: {0}"
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,¿Se imprimió?
 tool,rmv,Remove,Quitar
 tool,repl,Replace,Reemplazar
 tool,spaceLeft,QR code space left: {0}%,Espacio libre en el código QR: {0}%
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,Demasiadas claves para un código QR. Expórtalas como archivo.
+tool,freeL,{0}% free,{0}% libre
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,Tus claves ya no caben en un código QR. Aún puedes exportarlas como archivo.
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,Las claves tienen un máximo de 500 caracteres. Comprueba que la tuya está completa.
 tool,curOf,Current {0} {1},{1} actual de {0}
 tool,m_replaced,Replaced: {0}.,Reemplazada: {0}.
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.","Elige las tres imágenes, o n
 tool,nwPicsOpen,This code needs your three pictures.,Este código necesita tus tres imágenes.
 tool,stepNeed1,Type your sentence first.,Escribe primero tu frase.
 tool,cancelT,Cancel,Cancelar
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,Aún no has exportado tus claves. Expórtalas para mantenerlas a salvo.
-tool,uwExport,Export my keys,Exportar mis claves
-tool,uwLeave,Leave without saving,Salir sin guardar
 tool,g1Tap,You haven't added this key. Tap again to discard it.,No has añadido esta clave. Toca otra vez para descartarla.
 tool,g1Back,You haven't added this key. Go back again to discard it.,No has añadido esta clave. Vuelve atrás otra vez para descartarla.
-tool,lockA,Lock,Bloquear
 tool,stepsA,Steps,Pasos
 tool,faqH,Questions,Preguntas
 tool,faqSafeT,Keeping your keys safe,Cómo mantener tu lista a salvo
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,Número de clave fácil de recorda
 tool,perY,Year,Año
 tool,perM,Month,Mes
 tool,perQ,Quarter,Trimestre
-tool,verHT,What is the key number?,¿Qué es el número de clave?
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.","Si exportas tus claves, déjalo como está. 1keygen lo recuerda por ti y sugiere el siguiente número cuando reemplazas la clave."
-tool,verH2,"If you don't export, remember it with the key's name.","Si no exportas, recuérdalo junto con el nombre de la clave."
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.","Quitaste una clave con este nombre. Para recuperarla, toca Deshacer en Mis claves."
 tool,oldK,Old key,Clave antigua
 tool,untilX,until your next export,hasta tu próxima exportación
 tool,undo,Undo,Deshacer
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),Claves en esta copia ({0})
 tool,lkT,Your keys are locked,Tus claves están bloqueadas
 tool,lkAuto,Locked after 5 minutes without use.,Bloqueadas tras 5 minutos sin uso.
 tool,lkOn,Exported on {0}.,Exportadas el {0}.
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,Aún no has exportado estas claves. No cierres esta página.
+tool,lkWarn,Not exported yet. Don't close this page.,Aún sin exportar. No cierres esta página.
 tool,lockL,Type your sentence,Escribe tu frase
 tool,folY,Follows your pattern: year {0}.,Sigue tu patrón: año {0}.
 tool,folM,Follows your pattern: {0}.,Sigue tu patrón: {0}.

@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,기억하세요
 tool,blB7,Whoever has your sentence has your disk key.,문장을 아는 사람은 디스크 키도 갖게 됩니다.
 tool,len,Key length (8 to 256),길이 (8~256)
-tool,sym,Add symbols,기호 추가
+tool,helpA,Help,도움말
+tool,addG1b,If you export your keys:,키를 내보낸다면:
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,이름을 입력하고 나머지는 그대로 두세요. 1keygen이 모두 대신 기억합니다.
+tool,addG2b,If you don't export:,내보내지 않는다면:
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.","이름, 키 번호, 바꾼 옵션을 모두 기억하세요. 모든 키에 같은 선택을 사용하세요."
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,1keygen은 이 키를 문장으로 다시 만들 수 없습니다. 추가한 뒤 키를 내보내세요.
+tool,sym,Symbols to include,포함할 기호
 tool,digitsL,Number of digits,자릿수
 tool,dotsL,Number of dots,점 개수
 tool,label,Drive label,드라이브 레이블
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,이름을 입력하세요.
 tool,m_range,Enter a number from {0} to {1}.,{0}부터 {1}까지의 숫자를 입력하세요.
 tool,m_error,Error: {0},오류: {0}
 tool,create,Create keys,키 만들기
-tool,openList,Open your keys,내 키 열기
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.",키는 이 문장을 사용합니다. 다른 문장을 쓰려면 1keygen을 다시 여세요.
+tool,openList,Unlock,잠금 해제
 tool,closeOver,Close and start over,닫고 처음부터 다시 시작
 tool,sentenceL,Your secret sentence,내 비밀 문장
 tool,confirmLink,Type it again to be sure,확실히 하려면 다시 입력
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,1keygen QR �
 tool,mk_stored,Add key,키 추가
 tool,stKeyL,The key,키
 tool,m_stKey,Type or paste the key.,키를 입력하거나 붙여 넣으세요.
-tool,m_symNone,Choose at least one symbol.,기호를 하나 이상 고르세요.
 tool,saveLong,Export my keys,내 키 내보내기
 tool,myKeysB,My keys,내 키
-tool,stUnsaved,You haven't exported your keys yet,아직 키를 내보내지 않았습니다
 tool,stSaved,You exported your keys,키를 내보냈습니다
-tool,stCopy,Your keys are up to date,키가 최신 상태입니다
 tool,haveCopy,Open file,파일 열기
 tool,m_kept,You added {0} to your keys.,{0}을(를) 내 키에 추가했습니다.
-tool,stChanged,You have changes not exported,내보내지 않은 변경 사항이 있습니다
 tool,langA,Language,언어
 tool,pmodeL,Pattern style,패턴 종류
 tool,pEasy,Easy,쉬움
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,그림 3개를 추가했습니다.
 tool,hintPics,three pictures,그림 세 개
 tool,picsEnter,Tap my three pictures,내 그림 세 개 누르기
-tool,svNote,Locked with your sentence.,문장으로 잠겨 있습니다.
 tool,s1w,Remember your sentence: only you know it.,문장을 기억하세요. 아는 사람은 당신뿐입니다.
 tool,helpMark,?,?
 tool,part1,Type sentence,문장 입력
 tool,part2,Add keys,키 추가
 tool,part3,Export keys,키 내보내기
-tool,inclMade,Generated: names and settings only,생성한 키: 이름과 설정만
-tool,inclKept,"Stored: included, locked","저장한 키: 포함, 잠김"
 tool,aiNote,Machine translation. You can switch to English at the top.,기계 번역입니다. 위에서 영어로 바꿀 수 있습니다.
 tool,store,Store,저장
 tool,addT,Add a key,키 추가
 tool,typeL,Type,종류
 tool,t_recovery,Recovery key,복구 키
 tool,t_other,Custom key,사용자 지정 키
-tool,p_recovery,e.g. laptop disk,예: 노트북 디스크
+tool,p_recovery,e.g. Outlook,예: Outlook
 tool,p_other,e.g. home wifi,예: 집 와이파이
 tool,nameL,What is it for?,어디에 쓰나요?
 tool,drawL,Draw your pattern,패턴을 그리세요
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,생성됨 {0}
 tool,genNewT,Generate new key,새 키 생성
 tool,stoNewT,Store new key,새 키 저장
 tool,newOf,New {0},새 {0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.",이 이름의 키가 이미 있습니다. 바꾸려면 내 키에서 교체를 사용하세요.
+tool,m_dup,You already have a key with this name.,이 이름의 키가 이미 있습니다.
 tool,m_pinDigits,A PIN has digits only.,PIN은 숫자만 사용합니다.
 tool,m_patMin,Connect at least 4 dots.,점을 4개 이상 이으세요.
 tool,svLeft,"Removed, not included: {0}","제거됨, 포함되지 않음: {0}"
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,인쇄되었나요?
 tool,rmv,Remove,제거
 tool,repl,Replace,교체
 tool,spaceLeft,QR code space left: {0}%,QR 코드 남은 공간: {0}%
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,키가 너무 많아 QR 코드 하나에 담기지 않습니다. 파일로 내보내세요.
+tool,freeL,{0}% free,{0}% 남음
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,키가 더 이상 QR 코드 하나에 담기지 않습니다. 파일로는 내보낼 수 있습니다.
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,키는 최대 500자입니다. 키가 완전한지 확인하세요.
 tool,curOf,Current {0} {1},{0}의 현재 {1}
 tool,m_replaced,Replaced: {0}.,교체됨: {0}.
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.","그림 세 개를 모두 고�
 tool,nwPicsOpen,This code needs your three pictures.,이 코드에는 그림 세 개가 필요합니다.
 tool,stepNeed1,Type your sentence first.,먼저 문장을 입력하세요.
 tool,cancelT,Cancel,취소
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,아직 키를 내보내지 않았습니다. 안전하게 보관하려면 내보내세요.
-tool,uwExport,Export my keys,내 키 내보내기
-tool,uwLeave,Leave without saving,저장하지 않고 나가기
 tool,g1Tap,You haven't added this key. Tap again to discard it.,이 키를 추가하지 않았습니다. 버리려면 다시 누르세요.
 tool,g1Back,You haven't added this key. Go back again to discard it.,이 키를 추가하지 않았습니다. 버리려면 다시 뒤로 가세요.
-tool,lockA,Lock,잠금
 tool,stepsA,Steps,단계
 tool,faqH,Questions,자주 묻는 질문
 tool,faqSafeT,Keeping your keys safe,목록을 안전하게 지키기
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,기억하기 쉬운 키 번호
 tool,perY,Year,연도
 tool,perM,Month,월
 tool,perQ,Quarter,분기
-tool,verHT,What is the key number?,키 번호란 무엇인가요?
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.","키를 내보낸다면 그대로 두세요. 1keygen이 대신 기억하고, 키를 교체할 때 다음 번호를 제안합니다."
-tool,verH2,"If you don't export, remember it with the key's name.",내보내지 않는다면 키 이름과 함께 기억하세요.
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.",이 이름의 키를 제거했습니다. 되돌리려면 내 키에서 실행 취소를 누르세요.
 tool,oldK,Old key,이전 키
 tool,untilX,until your next export,다음 내보내기까지
 tool,undo,Undo,실행 취소
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),이 사본의 키 ({0})
 tool,lkT,Your keys are locked,키가 잠겨 있습니다
 tool,lkAuto,Locked after 5 minutes without use.,5분 동안 사용하지 않아 잠겼습니다.
 tool,lkOn,Exported on {0}.,{0}에 내보냄.
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,아직 이 키를 내보내지 않았습니다. 이 페이지를 닫지 마세요.
+tool,lkWarn,Not exported yet. Don't close this page.,아직 내보내지 않았습니다. 이 페이지를 닫지 마세요.
 tool,lockL,Type your sentence,문장을 입력하세요
 tool,folY,Follows your pattern: year {0}.,내 방식에 따라: {0}년.
 tool,folM,Follows your pattern: {0}.,내 방식에 따라: {0}.

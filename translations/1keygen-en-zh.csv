@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,请记住
 tool,blB7,Whoever has your sentence has your disk key.,谁拿到你的句子，谁就拿到了你的磁盘密钥。
 tool,len,Key length (8 to 256),长度（8 到 256）
-tool,sym,Add symbols,添加符号
+tool,helpA,Help,帮助
+tool,addG1b,If you export your keys:,如果您会导出密钥：
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,输入名称，其余保持原样。1keygen 会替您全部记住。
+tool,addG2b,If you don't export:,如果不导出：
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.",请记住名称、密钥编号和您更改过的每个选项。所有密钥都使用相同的选择。
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,1keygen 无法用您的句子重新生成这个密钥。添加后请导出您的密钥。
+tool,sym,Symbols to include,要包含的符号
 tool,digitsL,Number of digits,位数
 tool,dotsL,Number of dots,点数
 tool,label,Drive label,驱动器卷标
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,请输入名称。
 tool,m_range,Enter a number from {0} to {1}.,请输入 {0} 到 {1} 之间的数字。
 tool,m_error,Error: {0},错误：{0}
 tool,create,Create keys,创建密钥
-tool,openList,Open your keys,打开我的密钥
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.",您的密钥使用这个句子。要使用另一个句子，请重新打开 1keygen。
+tool,openList,Unlock,解锁
 tool,closeOver,Close and start over,关闭并重新开始
 tool,sentenceL,Your secret sentence,你的秘密句子
 tool,confirmLink,Type it again to be sure,再输入一次以确保无误
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,请确认这�
 tool,mk_stored,Add key,添加密钥
 tool,stKeyL,The key,密钥
 tool,m_stKey,Type or paste the key.,请输入或粘贴密钥。
-tool,m_symNone,Choose at least one symbol.,请至少选择一个符号。
 tool,saveLong,Export my keys,导出我的密钥
 tool,myKeysB,My keys,我的密钥
-tool,stUnsaved,You haven't exported your keys yet,您还没有导出密钥
 tool,stSaved,You exported your keys,您已导出密钥
-tool,stCopy,Your keys are up to date,您的密钥是最新的
 tool,haveCopy,Open file,打开文件
 tool,m_kept,You added {0} to your keys.,您已将 {0} 添加到密钥。
-tool,stChanged,You have changes not exported,您有未导出的更改
 tool,langA,Language,语言
 tool,pmodeL,Pattern style,图案样式
 tool,pEasy,Easy,简单
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,您已添加 3 张图片。
 tool,hintPics,three pictures,三张图
 tool,picsEnter,Tap my three pictures,点按我的三张图
-tool,svNote,Locked with your sentence.,已用您的句子锁定。
 tool,s1w,Remember your sentence: only you know it.,记住您的句子：只有您知道它。
 tool,helpMark,?,?
 tool,part1,Type sentence,输入句子
 tool,part2,Add keys,添加密钥
 tool,part3,Export keys,导出密钥
-tool,inclMade,Generated: names and settings only,生成的：仅名称和设置
-tool,inclKept,"Stored: included, locked",存储的：已包含，已锁定
 tool,aiNote,Machine translation. You can switch to English at the top.,机器翻译。可在顶部切换为英文。
 tool,store,Store,保存
 tool,addT,Add a key,添加密钥
 tool,typeL,Type,类型
 tool,t_recovery,Recovery key,恢复密钥
 tool,t_other,Custom key,自定义密钥
-tool,p_recovery,e.g. laptop disk,例如：笔记本硬盘
+tool,p_recovery,e.g. Outlook,例如 Outlook
 tool,p_other,e.g. home wifi,例如：家里的 Wi-Fi
 tool,nameL,What is it for?,用在哪里？
 tool,drawL,Draw your pattern,画出你的图案
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,已生成 {0}
 tool,genNewT,Generate new key,生成新密钥
 tool,stoNewT,Store new key,保存新密钥
 tool,newOf,New {0},新的{0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.",您已有一个同名密钥。要更改它，请在“我的密钥”中使用“替换”。
+tool,m_dup,You already have a key with this name.,您已有一个同名密钥。
 tool,m_pinDigits,A PIN has digits only.,PIN 码只包含数字。
 tool,m_patMin,Connect at least 4 dots.,请至少连接 4 个点。
 tool,svLeft,"Removed, not included: {0}",已移除，未包含：{0}
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,打印成功了吗？
 tool,rmv,Remove,移除
 tool,repl,Replace,替换
 tool,spaceLeft,QR code space left: {0}%,二维码剩余空间：{0}%
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,密钥太多，一个二维码放不下。请导出为文件。
+tool,freeL,{0}% free,剩余 {0}%
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,您的密钥已无法放入一个二维码。您仍可将其导出为文件。
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,密钥最多 500 个字符。请检查您的密钥是否完整。
 tool,curOf,Current {0} {1},{0} 当前的{1}
 tool,m_replaced,Replaced: {0}.,已替换：{0}。
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.",请选满三张图片，或一
 tool,nwPicsOpen,This code needs your three pictures.,这个代码需要你的三张图片。
 tool,stepNeed1,Type your sentence first.,请先输入你的句子。
 tool,cancelT,Cancel,取消
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,您还没有导出密钥。导出以确保安全。
-tool,uwExport,Export my keys,导出我的密钥
-tool,uwLeave,Leave without saving,不保存并离开
 tool,g1Tap,You haven't added this key. Tap again to discard it.,您还没有添加此密钥。再点一次即可放弃。
 tool,g1Back,You haven't added this key. Go back again to discard it.,您还没有添加此密钥。再返回一次即可放弃。
-tool,lockA,Lock,锁定
 tool,stepsA,Steps,步骤
 tool,faqH,Questions,常见问题
 tool,faqSafeT,Keeping your keys safe,保护好你的列表
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,容易记住的密钥编号
 tool,perY,Year,年
 tool,perM,Month,月
 tool,perQ,Quarter,季度
-tool,verHT,What is the key number?,什么是密钥编号？
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.",如果您会导出密钥，保持原样即可。1keygen 会替您记住它，并在替换密钥时建议下一个编号。
-tool,verH2,"If you don't export, remember it with the key's name.",如果不导出，请把它和密钥名称一起记住。
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.",您移除过一个同名密钥。要找回它，请在“我的密钥”中点“撤销”。
 tool,oldK,Old key,旧密钥
 tool,untilX,until your next export,保留到下次导出
 tool,undo,Undo,撤销
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),此副本中的密钥（{0}）
 tool,lkT,Your keys are locked,您的密钥已锁定
 tool,lkAuto,Locked after 5 minutes without use.,5 分钟未使用后已锁定。
 tool,lkOn,Exported on {0}.,导出于 {0}。
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,您还没有导出这些密钥。请不要关闭此页面。
+tool,lkWarn,Not exported yet. Don't close this page.,尚未导出。请不要关闭此页面。
 tool,lockL,Type your sentence,输入您的句子
 tool,folY,Follows your pattern: year {0}.,按您的规律：{0} 年。
 tool,folM,Follows your pattern: {0}.,按您的规律：{0}。

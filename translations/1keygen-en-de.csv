@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,Merk dir
 tool,blB7,Whoever has your sentence has your disk key.,"Wer deinen Satz hat, hat deinen Laufwerksschlüssel."
 tool,len,Key length (8 to 256),Länge (8 bis 256)
-tool,sym,Add symbols,Symbole hinzufügen
+tool,helpA,Help,Hilfe
+tool,addG1b,If you export your keys:,Wenn Sie Ihre Schlüssel exportieren:
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,"Geben Sie einen Namen ein und lassen Sie den Rest, wie er ist. 1keygen merkt sich alles für Sie."
+tool,addG2b,If you don't export:,Wenn Sie nicht exportieren:
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.","Merken Sie sich den Namen, die Schlüsselnummer und jede Option, die Sie ändern. Treffen Sie für alle Schlüssel dieselbe Auswahl."
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,"1keygen kann diesen Schlüssel nicht aus Ihrem Satz neu erzeugen. Exportieren Sie Ihre Schlüssel, nachdem Sie ihn hinzugefügt haben."
+tool,sym,Symbols to include,"Symbole, die enthalten sein sollen"
 tool,digitsL,Number of digits,Anzahl der Ziffern
 tool,dotsL,Number of dots,Anzahl der Punkte
 tool,label,Drive label,Laufwerksbezeichnung
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,Geben Sie einen Namen ein.
 tool,m_range,Enter a number from {0} to {1}.,Gib eine Zahl von {0} bis {1} ein.
 tool,m_error,Error: {0},Fehler: {0}
 tool,create,Create keys,Schlüssel erstellen
-tool,openList,Open your keys,Meine Schlüssel öffnen
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.",Ihre Schlüssel verwenden diesen Satz. Für einen anderen Satz öffnen Sie 1keygen erneut.
+tool,openList,Unlock,Entsperren
 tool,closeOver,Close and start over,Schließen und neu beginnen
 tool,sentenceL,Your secret sentence,Dein geheimer Satz
 tool,confirmLink,Type it again to be sure,Zur Sicherheit noch einmal eingeben
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,"Prüfe, ob e
 tool,mk_stored,Add key,Schlüssel hinzufügen
 tool,stKeyL,The key,Der Schlüssel
 tool,m_stKey,Type or paste the key.,Tippe den Schlüssel ein oder füge ihn ein.
-tool,m_symNone,Choose at least one symbol.,Wählen Sie mindestens ein Symbol.
 tool,saveLong,Export my keys,Meine Schlüssel exportieren
 tool,myKeysB,My keys,Meine Schlüssel
-tool,stUnsaved,You haven't exported your keys yet,Sie haben Ihre Schlüssel noch nicht exportiert
 tool,stSaved,You exported your keys,Sie haben Ihre Schlüssel exportiert
-tool,stCopy,Your keys are up to date,Ihre Schlüssel sind aktuell
 tool,haveCopy,Open file,Datei öffnen
 tool,m_kept,You added {0} to your keys.,Sie haben {0} zu Ihren Schlüsseln hinzugefügt.
-tool,stChanged,You have changes not exported,Sie haben nicht exportierte Änderungen
 tool,langA,Language,Sprache
 tool,pmodeL,Pattern style,Musterstil
 tool,pEasy,Easy,Einfach
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,Sie haben 3 Bilder hinzugefügt.
 tool,hintPics,three pictures,drei Bilder
 tool,picsEnter,Tap my three pictures,Meine drei Bilder antippen
-tool,svNote,Locked with your sentence.,Mit Ihrem Satz gesperrt.
 tool,s1w,Remember your sentence: only you know it.,Merken Sie sich Ihren Satz: Nur Sie kennen ihn.
 tool,helpMark,?,?
 tool,part1,Type sentence,Satz eingeben
 tool,part2,Add keys,Schlüssel hinzufügen
 tool,part3,Export keys,Schlüssel exportieren
-tool,inclMade,Generated: names and settings only,Erzeugt: nur Namen und Einstellungen
-tool,inclKept,"Stored: included, locked","Gespeichert: enthalten, gesperrt"
 tool,aiNote,Machine translation. You can switch to English at the top.,Maschinelle Übersetzung. Oben können Sie zu Englisch wechseln.
 tool,store,Store,Speichern
 tool,addT,Add a key,Schlüssel hinzufügen
 tool,typeL,Type,Art
 tool,t_recovery,Recovery key,Wiederherstellungsschlüssel
 tool,t_other,Custom key,Eigener Schlüssel
-tool,p_recovery,e.g. laptop disk,z. B. Laptop-Festplatte
+tool,p_recovery,e.g. Outlook,z. B. Outlook
 tool,p_other,e.g. home wifi,z. B. WLAN zu Hause
 tool,nameL,What is it for?,Wofür ist er?
 tool,drawL,Draw your pattern,Zeichne dein Muster
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,{0} erzeugt
 tool,genNewT,Generate new key,Neuen Schlüssel erzeugen
 tool,stoNewT,Store new key,Neuen Schlüssel speichern
 tool,newOf,New {0},Neu: {0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.","Sie haben schon einen Schlüssel mit diesem Namen. Um ihn zu ändern, nutzen Sie Ersetzen unter Meine Schlüssel."
+tool,m_dup,You already have a key with this name.,Sie haben schon einen Schlüssel mit diesem Namen.
 tool,m_pinDigits,A PIN has digits only.,Eine PIN besteht nur aus Ziffern.
 tool,m_patMin,Connect at least 4 dots.,Verbinde mindestens 4 Punkte.
 tool,svLeft,"Removed, not included: {0}","Entfernt, nicht enthalten: {0}"
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,Hat der Druck geklappt?
 tool,rmv,Remove,Entfernen
 tool,repl,Replace,Ersetzen
 tool,spaceLeft,QR code space left: {0}%,Freier Platz im QR-Code: {0} %
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,Zu viele Schlüssel für einen QR-Code. Exportieren Sie sie als Datei.
+tool,freeL,{0}% free,{0} % frei
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,Ihre Schlüssel passen nicht mehr in einen QR-Code. Sie können sie weiterhin als Datei exportieren.
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,"Schlüssel haben höchstens 500 Zeichen. Prüfen Sie, ob Ihrer vollständig ist."
 tool,curOf,Current {0} {1},Aktueller {1} für {0}
 tool,m_replaced,Replaced: {0}.,Ersetzt: {0}.
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.",Wähle alle drei Bilder oder k
 tool,nwPicsOpen,This code needs your three pictures.,Dieser Code braucht deine drei Bilder.
 tool,stepNeed1,Type your sentence first.,Tippe zuerst deinen Satz.
 tool,cancelT,Cancel,Abbrechen
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,"Sie haben Ihre Schlüssel noch nicht exportiert. Exportieren Sie sie, um sie sicher zu behalten."
-tool,uwExport,Export my keys,Meine Schlüssel exportieren
-tool,uwLeave,Leave without saving,Ohne Speichern verlassen
 tool,g1Tap,You haven't added this key. Tap again to discard it.,"Sie haben diesen Schlüssel nicht hinzugefügt. Tippen Sie erneut, um ihn zu verwerfen."
 tool,g1Back,You haven't added this key. Go back again to discard it.,"Sie haben diesen Schlüssel nicht hinzugefügt. Gehen Sie erneut zurück, um ihn zu verwerfen."
-tool,lockA,Lock,Sperren
 tool,stepsA,Steps,Schritte
 tool,faqH,Questions,Fragen
 tool,faqSafeT,Keeping your keys safe,Deine Liste sicher aufbewahren
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,Leicht zu merkende Schlüsselnumme
 tool,perY,Year,Jahr
 tool,perM,Month,Monat
 tool,perQ,Quarter,Quartal
-tool,verHT,What is the key number?,Was ist die Schlüsselnummer?
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.","Wenn Sie Ihre Schlüssel exportieren, lassen Sie sie, wie sie ist. 1keygen merkt sie sich für Sie und schlägt beim Ersetzen die nächste Nummer vor."
-tool,verH2,"If you don't export, remember it with the key's name.","Wenn Sie nicht exportieren, merken Sie sie sich zusammen mit dem Namen des Schlüssels."
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.","Sie haben einen Schlüssel mit diesem Namen entfernt. Um ihn zurückzuholen, tippen Sie unter Meine Schlüssel auf Rückgängig."
 tool,oldK,Old key,Alter Schlüssel
 tool,untilX,until your next export,bis zum nächsten Export
 tool,undo,Undo,Rückgängig
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),Schlüssel in dieser Kopie ({0})
 tool,lkT,Your keys are locked,Ihre Schlüssel sind gesperrt
 tool,lkAuto,Locked after 5 minutes without use.,Nach 5 Minuten ohne Nutzung gesperrt.
 tool,lkOn,Exported on {0}.,Exportiert am {0}.
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,Sie haben diese Schlüssel noch nicht exportiert. Schließen Sie diese Seite nicht.
+tool,lkWarn,Not exported yet. Don't close this page.,Noch nicht exportiert. Schließen Sie diese Seite nicht.
 tool,lockL,Type your sentence,Geben Sie Ihren Satz ein
 tool,folY,Follows your pattern: year {0}.,Nach Ihrem Muster: Jahr {0}.
 tool,folM,Follows your pattern: {0}.,Nach Ihrem Muster: {0}.

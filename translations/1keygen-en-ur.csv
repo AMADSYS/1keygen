@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,یاد رکھیں
 tool,blB7,Whoever has your sentence has your disk key.,جس کے پاس آپ کا جملہ ہے اس کے پاس آپ کی ڈسک کی کلید ہے۔
 tool,len,Key length (8 to 256),لمبائی (8 سے 256)
-tool,sym,Add symbols,علامات شامل کریں
+tool,helpA,Help,مدد
+tool,addG1b,If you export your keys:,اگر آپ اپنی کلیدیں برآمد کرتے ہیں:
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,نام لکھیں اور باقی سب ایسے ہی رہنے دیں۔ 1keygen آپ کے لیے سب یاد رکھتا ہے۔
+tool,addG2b,If you don't export:,اگر آپ برآمد نہیں کرتے:
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.",نام، کلید نمبر اور ہر بدلا ہوا اختیار یاد رکھیں۔ تمام کلیدوں کے لیے وہی انتخاب استعمال کریں۔
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,1keygen یہ کلید آپ کے جملے سے دوبارہ نہیں بنا سکتا۔ اسے شامل کرنے کے بعد اپنی کلیدیں برآمد کریں۔
+tool,sym,Symbols to include,شامل کی جانے والی علامات
 tool,digitsL,Number of digits,ہندسوں کی تعداد
 tool,dotsL,Number of dots,نقطوں کی تعداد
 tool,label,Drive label,ڈرائیو کا لیبل
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,نام لکھیں۔
 tool,m_range,Enter a number from {0} to {1}.,{0} سے {1} تک کا کوئی عدد درج کریں۔
 tool,m_error,Error: {0},خرابی: {0}
 tool,create,Create keys,کلیدیں بنائیں
-tool,openList,Open your keys,میری کلیدیں کھولیں
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.",آپ کی کلیدیں یہی جملہ استعمال کرتی ہیں۔ دوسرا جملہ استعمال کرنے کے لیے 1keygen دوبارہ کھولیں۔
+tool,openList,Unlock,ان لاک کریں
 tool,closeOver,Close and start over,بند کریں اور نئے سرے سے شروع کریں
 tool,sentenceL,Your secret sentence,آپ کا خفیہ جملہ
 tool,confirmLink,Type it again to be sure,تسلی کے لیے دوبارہ لکھیں
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,جانچ لی
 tool,mk_stored,Add key,کلید شامل کریں
 tool,stKeyL,The key,کلید
 tool,m_stKey,Type or paste the key.,کلید لکھیں یا پیسٹ کریں۔
-tool,m_symNone,Choose at least one symbol.,کم از کم ایک علامت منتخب کریں۔
 tool,saveLong,Export my keys,میری کلیدیں ایکسپورٹ کریں
 tool,myKeysB,My keys,میری کلیدیں
-tool,stUnsaved,You haven't exported your keys yet,آپ نے ابھی تک اپنی کلیدیں ایکسپورٹ نہیں کیں
 tool,stSaved,You exported your keys,آپ نے اپنی کلیدیں ایکسپورٹ کیں
-tool,stCopy,Your keys are up to date,آپ کی کلیدیں تازہ ہیں
 tool,haveCopy,Open file,فائل کھولیں
 tool,m_kept,You added {0} to your keys.,آپ نے {0} اپنی کلیدوں میں شامل کیا۔
-tool,stChanged,You have changes not exported,آپ کی کچھ تبدیلیاں ایکسپورٹ نہیں ہوئیں
 tool,langA,Language,زبان
 tool,pmodeL,Pattern style,پیٹرن کا انداز
 tool,pEasy,Easy,آسان
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,آپ نے 3 تصاویر شامل کیں۔
 tool,hintPics,three pictures,تین تصویریں
 tool,picsEnter,Tap my three pictures,میری تین تصویریں ٹیپ کریں
-tool,svNote,Locked with your sentence.,آپ کے جملے سے لاک۔
 tool,s1w,Remember your sentence: only you know it.,اپنا جملہ یاد رکھیں: اسے صرف آپ جانتے ہیں۔
 tool,helpMark,?,؟
 tool,part1,Type sentence,جملہ لکھیں
 tool,part2,Add keys,کلیدیں شامل کریں
 tool,part3,Export keys,کلیدیں ایکسپورٹ کریں
-tool,inclMade,Generated: names and settings only,بنائی گئی: صرف نام اور سیٹنگز
-tool,inclKept,"Stored: included, locked",محفوظ: شامل، لاک
 tool,aiNote,Machine translation. You can switch to English at the top.,مشینی ترجمہ۔ اوپر سے انگریزی منتخب کر سکتے ہیں۔
 tool,store,Store,محفوظ کریں
 tool,addT,Add a key,کلید شامل کریں
 tool,typeL,Type,قسم
 tool,t_recovery,Recovery key,بحالی کی کلید
 tool,t_other,Custom key,حسبِ منشا کلید
-tool,p_recovery,e.g. laptop disk,مثلاً لیپ ٹاپ ڈسک
+tool,p_recovery,e.g. Outlook,مثلاً Outlook
 tool,p_other,e.g. home wifi,مثلاً گھر کا وائی فائی
 tool,nameL,What is it for?,یہ کس کے لیے ہے؟
 tool,drawL,Draw your pattern,اپنا پیٹرن بنائیں
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,{0} بنائی گئی
 tool,genNewT,Generate new key,نئی کلید بنائیں
 tool,stoNewT,Store new key,نئی کلید محفوظ کریں
 tool,newOf,New {0},نیا: {0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.",اس نام کی کلید پہلے سے موجود ہے۔ اسے بدلنے کے لیے میری کلیدیں میں «تبدیل کریں» دبائیں۔
+tool,m_dup,You already have a key with this name.,اس نام کی کلید پہلے سے موجود ہے۔
 tool,m_pinDigits,A PIN has digits only.,پن میں صرف ہندسے ہوتے ہیں۔
 tool,m_patMin,Connect at least 4 dots.,کم از کم 4 نقطے جوڑیں۔
 tool,svLeft,"Removed, not included: {0}",ہٹائی گئی، شامل نہیں: {0}
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,کیا پرنٹ ہوا؟
 tool,rmv,Remove,ہٹائیں
 tool,repl,Replace,تبدیل کریں
 tool,spaceLeft,QR code space left: {0}%,QR کوڈ میں باقی جگہ: {0}%
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,ایک QR کوڈ کے لیے بہت زیادہ کلیدیں۔ انہیں فائل کے طور پر ایکسپورٹ کریں۔
+tool,freeL,{0}% free,{0} خالی
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,آپ کی کلیدیں اب ایک QR کوڈ میں نہیں سماتیں۔ آپ انہیں فائل کے طور پر برآمد کر سکتے ہیں۔
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,کلیدیں زیادہ سے زیادہ 500 حروف کی ہوتی ہیں۔ دیکھیں آپ کی مکمل ہے۔
 tool,curOf,Current {0} {1},{0} کی موجودہ {1}
 tool,m_replaced,Replaced: {0}.,تبدیل کر دی گئی: {0}۔
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.",تینوں تصویریں چن
 tool,nwPicsOpen,This code needs your three pictures.,اس کوڈ کو آپ کی تینوں تصویریں چاہییں۔
 tool,stepNeed1,Type your sentence first.,پہلے اپنا جملہ لکھیں۔
 tool,cancelT,Cancel,منسوخ کریں
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,آپ نے ابھی تک کلیدیں ایکسپورٹ نہیں کیں۔ محفوظ رکھنے کے لیے انہیں ایکسپورٹ کریں۔
-tool,uwExport,Export my keys,میری کلیدیں ایکسپورٹ کریں
-tool,uwLeave,Leave without saving,بغیر محفوظ کیے چھوڑیں
 tool,g1Tap,You haven't added this key. Tap again to discard it.,آپ نے یہ کلید شامل نہیں کی۔ چھوڑنے کے لیے دوبارہ ٹیپ کریں۔
 tool,g1Back,You haven't added this key. Go back again to discard it.,آپ نے یہ کلید شامل نہیں کی۔ چھوڑنے کے لیے دوبارہ پیچھے جائیں۔
-tool,lockA,Lock,مقفل کریں
 tool,stepsA,Steps,مراحل
 tool,faqH,Questions,سوالات
 tool,faqSafeT,Keeping your keys safe,اپنی فہرست کو محفوظ رکھنا
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,یاد رکھنے میں آسان 
 tool,perY,Year,سال
 tool,perM,Month,مہینہ
 tool,perQ,Quarter,سہ ماہی
-tool,verHT,What is the key number?,کلید نمبر کیا ہے؟
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.",اگر آپ اپنی کلیدیں برآمد کرتے ہیں تو اسے ایسے ہی رہنے دیں۔ 1keygen اسے آپ کے لیے یاد رکھتا ہے اور کلید تبدیل کرنے پر اگلا نمبر تجویز کرتا ہے۔
-tool,verH2,"If you don't export, remember it with the key's name.",اگر آپ برآمد نہیں کرتے تو اسے کلید کے نام کے ساتھ یاد رکھیں۔
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.",آپ نے اس نام کی کلید ہٹائی ہے۔ اسے واپس لانے کے لیے میری کلیدیں میں «واپس لائیں» دبائیں۔
 tool,oldK,Old key,پرانی کلید
 tool,untilX,until your next export,اگلی برآمد تک
 tool,undo,Undo,واپس لائیں
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),اس نقل کی کلیدیں ({0})
 tool,lkT,Your keys are locked,آپ کی کلیدیں لاک ہیں
 tool,lkAuto,Locked after 5 minutes without use.,5 منٹ استعمال نہ ہونے پر لاک ہوئیں۔
 tool,lkOn,Exported on {0}.,{0} کو برآمد کی گئیں۔
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,آپ نے یہ کلیدیں ابھی برآمد نہیں کیں۔ یہ صفحہ بند نہ کریں۔
+tool,lkWarn,Not exported yet. Don't close this page.,ابھی ایکسپورٹ نہیں ہوئیں۔ یہ صفحہ بند نہ کریں۔
 tool,lockL,Type your sentence,اپنا جملہ لکھیں
 tool,folY,Follows your pattern: year {0}.,آپ کے طریقے کے مطابق: سال {0}۔
 tool,folM,Follows your pattern: {0}.,آپ کے طریقے کے مطابق: {0}۔

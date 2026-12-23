@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,याद रखें
 tool,blB7,Whoever has your sentence has your disk key.,"जिसके पास आपका वाक्य है, उसके पास आपकी डिस्क की कुंजी है।"
 tool,len,Key length (8 to 256),लंबाई (8 से 256)
-tool,sym,Add symbols,चिह्न जोड़ें
+tool,helpA,Help,मदद
+tool,addG1b,If you export your keys:,अगर आप अपनी कुंजियाँ निर्यात करते हैं:
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,नाम लिखें और बाकी सब वैसा ही रहने दें। 1keygen आपके लिए सब याद रखता है।
+tool,addG2b,If you don't export:,अगर आप निर्यात नहीं करते:
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.","नाम, कुंजी संख्या और बदला हुआ हर विकल्प याद रखें। सभी कुंजियों के लिए वही विकल्प चुनें।"
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,1keygen यह कुंजी आपके वाक्य से दोबारा नहीं बना सकता। इसे जोड़ने के बाद अपनी कुंजियाँ निर्यात करें।
+tool,sym,Symbols to include,शामिल करने के चिह्न
 tool,digitsL,Number of digits,अंकों की संख्या
 tool,dotsL,Number of dots,बिंदुओं की संख्या
 tool,label,Drive label,ड्राइव लेबल
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,नाम लिखें।
 tool,m_range,Enter a number from {0} to {1}.,{0} से {1} के बीच की संख्या दर्ज करें।
 tool,m_error,Error: {0},त्रुटि: {0}
 tool,create,Create keys,कुंजियाँ बनाएँ
-tool,openList,Open your keys,मेरी कुंजियाँ खोलें
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.",आपकी कुंजियाँ इसी वाक्य का उपयोग करती हैं। दूसरा वाक्य इस्तेमाल करने के लिए 1keygen फिर से खोलें।
+tool,openList,Unlock,अनलॉक करें
 tool,closeOver,Close and start over,बंद करें और नए सिरे से शुरू करें
 tool,sentenceL,Your secret sentence,आपका गुप्त वाक्य
 tool,confirmLink,Type it again to be sure,पक्का करने के लिए दोबारा टाइप करें
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,जाँच 
 tool,mk_stored,Add key,कुंजी जोड़ें
 tool,stKeyL,The key,कुंजी
 tool,m_stKey,Type or paste the key.,कुंजी टाइप या पेस्ट करें।
-tool,m_symNone,Choose at least one symbol.,कम से कम एक चिह्न चुनें।
 tool,saveLong,Export my keys,मेरी कुंजियाँ निर्यात करें
 tool,myKeysB,My keys,मेरी कुंजियाँ
-tool,stUnsaved,You haven't exported your keys yet,आपने अभी तक अपनी कुंजियाँ निर्यात नहीं कीं
 tool,stSaved,You exported your keys,आपने अपनी कुंजियाँ निर्यात कीं
-tool,stCopy,Your keys are up to date,आपकी कुंजियाँ अद्यतन हैं
 tool,haveCopy,Open file,फ़ाइल खोलें
 tool,m_kept,You added {0} to your keys.,आपने {0} अपनी कुंजियों में जोड़ा।
-tool,stChanged,You have changes not exported,आपके कुछ बदलाव निर्यात नहीं हुए
 tool,langA,Language,भाषा
 tool,pmodeL,Pattern style,पैटर्न की शैली
 tool,pEasy,Easy,आसान
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,आपने 3 चित्र जोड़े।
 tool,hintPics,three pictures,तीन चित्र
 tool,picsEnter,Tap my three pictures,मेरे तीन चित्र टैप करें
-tool,svNote,Locked with your sentence.,आपके वाक्य से लॉक।
 tool,s1w,Remember your sentence: only you know it.,अपना वाक्य याद रखें: केवल आप उसे जानते हैं।
 tool,helpMark,?,?
 tool,part1,Type sentence,वाक्य लिखें
 tool,part2,Add keys,कुंजियाँ जोड़ें
 tool,part3,Export keys,कुंजियाँ निर्यात करें
-tool,inclMade,Generated: names and settings only,बनाई गई: केवल नाम और सेटिंग्स
-tool,inclKept,"Stored: included, locked","रखी गई: शामिल, लॉक"
 tool,aiNote,Machine translation. You can switch to English at the top.,मशीन अनुवाद। ऊपर से अंग्रेज़ी चुन सकते हैं।
 tool,store,Store,रखें
 tool,addT,Add a key,कुंजी जोड़ें
 tool,typeL,Type,प्रकार
 tool,t_recovery,Recovery key,रिकवरी कुंजी
 tool,t_other,Custom key,कस्टम कुंजी
-tool,p_recovery,e.g. laptop disk,जैसे लैपटॉप डिस्क
+tool,p_recovery,e.g. Outlook,जैसे Outlook
 tool,p_other,e.g. home wifi,जैसे घर का वाई-फ़ाई
 tool,nameL,What is it for?,यह किसके लिए है?
 tool,drawL,Draw your pattern,अपना पैटर्न बनाएँ
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,{0} बनाई गई
 tool,genNewT,Generate new key,नई कुंजी बनाएँ
 tool,stoNewT,Store new key,नई कुंजी रखें
 tool,newOf,New {0},नया: {0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.",इस नाम की एक कुंजी पहले से है। उसे बदलने के लिए मेरी कुंजियाँ में “बदलें” दबाएँ।
+tool,m_dup,You already have a key with this name.,इस नाम की एक कुंजी पहले से है।
 tool,m_pinDigits,A PIN has digits only.,पिन में केवल अंक होते हैं।
 tool,m_patMin,Connect at least 4 dots.,कम से कम 4 बिंदु जोड़ें।
 tool,svLeft,"Removed, not included: {0}","हटाई गई, शामिल नहीं: {0}"
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,क्या प्रिंट हुआ?
 tool,rmv,Remove,हटाएँ
 tool,repl,Replace,बदलें
 tool,spaceLeft,QR code space left: {0}%,QR कोड में बची जगह: {0}%
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,एक QR कोड के लिए बहुत अधिक कुंजियाँ। उन्हें फ़ाइल के रूप में निर्यात करें।
+tool,freeL,{0}% free,{0}% खाली
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,आपकी कुंजियाँ अब एक QR कोड में नहीं आतीं। आप उन्हें फ़ाइल के रूप में निर्यात कर सकते हैं।
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,कुंजियाँ अधिकतम 500 अक्षर की होती हैं। जाँचें कि आपकी पूरी है।
 tool,curOf,Current {0} {1},{0} की मौजूदा {1}
 tool,m_replaced,Replaced: {0}.,बदल दी गई: {0}।
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.","तीनों चित्�
 tool,nwPicsOpen,This code needs your three pictures.,इस कोड के लिए आपके तीन चित्र चाहिए।
 tool,stepNeed1,Type your sentence first.,पहले अपना वाक्य टाइप करें।
 tool,cancelT,Cancel,रद्द करें
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,आपने अभी तक कुंजियाँ निर्यात नहीं कीं। सुरक्षित रखने के लिए उन्हें निर्यात करें।
-tool,uwExport,Export my keys,मेरी कुंजियाँ निर्यात करें
-tool,uwLeave,Leave without saving,बिना सहेजे छोड़ें
 tool,g1Tap,You haven't added this key. Tap again to discard it.,आपने यह कुंजी नहीं जोड़ी। छोड़ने के लिए फिर टैप करें।
 tool,g1Back,You haven't added this key. Go back again to discard it.,आपने यह कुंजी नहीं जोड़ी। छोड़ने के लिए फिर पीछे जाएँ।
-tool,lockA,Lock,लॉक
 tool,stepsA,Steps,चरण
 tool,faqH,Questions,सवाल
 tool,faqSafeT,Keeping your keys safe,अपनी सूची सुरक्षित रखना
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,याद रखने में �
 tool,perY,Year,साल
 tool,perM,Month,महीना
 tool,perQ,Quarter,तिमाही
-tool,verHT,What is the key number?,कुंजी संख्या क्या है?
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.","अगर आप अपनी कुंजियाँ निर्यात करते हैं, तो इसे ऐसे ही रहने दें। 1keygen इसे आपके लिए याद रखता है और कुंजी बदलने पर अगली संख्या सुझाता है।"
-tool,verH2,"If you don't export, remember it with the key's name.","अगर आप निर्यात नहीं करते, तो इसे कुंजी के नाम के साथ याद रखें।"
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.",आपने इस नाम की कुंजी हटाई है। उसे वापस लाने के लिए मेरी कुंजियाँ में “वापस लाएँ” दबाएँ।
 tool,oldK,Old key,पुरानी कुंजी
 tool,untilX,until your next export,अगले निर्यात तक
 tool,undo,Undo,वापस लाएँ
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),इस प्रति की कुं�
 tool,lkT,Your keys are locked,आपकी कुंजियाँ लॉक हैं
 tool,lkAuto,Locked after 5 minutes without use.,5 मिनट तक उपयोग न होने पर लॉक हुईं।
 tool,lkOn,Exported on {0}.,{0} को निर्यात की गईं।
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,आपने ये कुंजियाँ अभी निर्यात नहीं कीं। यह पेज बंद न करें।
+tool,lkWarn,Not exported yet. Don't close this page.,अभी एक्सपोर्ट नहीं हुई हैं। यह पेज बंद न करें।
 tool,lockL,Type your sentence,अपना वाक्य लिखें
 tool,folY,Follows your pattern: year {0}.,आपके तरीके के अनुसार: साल {0}।
 tool,folM,Follows your pattern: {0}.,आपके तरीके के अनुसार: {0}।

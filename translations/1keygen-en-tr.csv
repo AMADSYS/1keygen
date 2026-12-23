@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,Aklınızda bulunsun
 tool,blB7,Whoever has your sentence has your disk key.,"Cümlenizi bilen, disk anahtarınıza da sahip olur."
 tool,len,Key length (8 to 256),Uzunluk (8–256)
-tool,sym,Add symbols,Sembol ekle
+tool,helpA,Help,Yardım
+tool,addG1b,If you export your keys:,Anahtarlarınızı dışa aktarıyorsanız:
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,"bir ad yazın, gerisini olduğu gibi bırakın. 1keygen hepsini sizin için hatırlar."
+tool,addG2b,If you don't export:,Dışa aktarmıyorsanız:
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.","adı, anahtar numarasını ve değiştirdiğiniz her seçeneği aklınızda tutun. Tüm anahtarlarınız için aynı seçimleri kullanın."
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,1keygen bu anahtarı cümlenizden yeniden üretemez. Ekledikten sonra anahtarlarınızı dışa aktarın.
+tool,sym,Symbols to include,Eklenecek semboller
 tool,digitsL,Number of digits,Hane sayısı
 tool,dotsL,Number of dots,Nokta sayısı
 tool,label,Drive label,Sürücü etiketi
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,Bir ad girin.
 tool,m_range,Enter a number from {0} to {1}.,{0} ile {1} arasında bir sayı girin.
 tool,m_error,Error: {0},Hata: {0}
 tool,create,Create keys,Anahtarları oluştur
-tool,openList,Open your keys,Anahtarlarımı aç
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.",Anahtarlarınız bu cümleyi kullanıyor. Başka bir cümle için 1keygen’i yeniden açın.
+tool,openList,Unlock,Kilidi aç
 tool,closeOver,Close and start over,Kapat ve baştan başla
 tool,sentenceL,Your secret sentence,Gizli cümleniz
 tool,confirmLink,Type it again to be sure,Emin olmak için tekrar yazın
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,Bunun 1keygen
 tool,mk_stored,Add key,Anahtarı ekle
 tool,stKeyL,The key,Anahtar
 tool,m_stKey,Type or paste the key.,Anahtarı yazın veya yapıştırın.
-tool,m_symNone,Choose at least one symbol.,En az bir sembol seçin.
 tool,saveLong,Export my keys,Anahtarlarımı dışa aktar
 tool,myKeysB,My keys,Anahtarlarım
-tool,stUnsaved,You haven't exported your keys yet,Anahtarlarınızı henüz dışa aktarmadınız
 tool,stSaved,You exported your keys,Anahtarlarınızı dışa aktardınız
-tool,stCopy,Your keys are up to date,Anahtarlarınız güncel
 tool,haveCopy,Open file,Dosya aç
 tool,m_kept,You added {0} to your keys.,{0} anahtarlarınıza eklendi.
-tool,stChanged,You have changes not exported,Dışa aktarmadığınız değişiklikler var
 tool,langA,Language,Dil
 tool,pmodeL,Pattern style,Desen stili
 tool,pEasy,Easy,Kolay
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,3 resim eklediniz.
 tool,hintPics,three pictures,üç resim
 tool,picsEnter,Tap my three pictures,Üç resmime dokun
-tool,svNote,Locked with your sentence.,Cümlenizle kilitli.
 tool,s1w,Remember your sentence: only you know it.,Cümlenizi hatırlayın: onu yalnızca siz bilirsiniz.
 tool,helpMark,?,?
 tool,part1,Type sentence,Cümleyi yaz
 tool,part2,Add keys,Anahtar ekle
 tool,part3,Export keys,Anahtarları dışa aktar
-tool,inclMade,Generated: names and settings only,Oluşturulan: yalnızca adlar ve ayarlar
-tool,inclKept,"Stored: included, locked","Saklanan: dahil, kilitli"
 tool,aiNote,Machine translation. You can switch to English at the top.,Makine çevirisi. Üstten İngilizceye geçebilirsiniz.
 tool,store,Store,Sakla
 tool,addT,Add a key,Anahtar ekle
 tool,typeL,Type,Tür
 tool,t_recovery,Recovery key,Kurtarma anahtarı
 tool,t_other,Custom key,Özel anahtar
-tool,p_recovery,e.g. laptop disk,örn. dizüstü diski
+tool,p_recovery,e.g. Outlook,örn. Outlook
 tool,p_other,e.g. home wifi,örn. ev wifi
 tool,nameL,What is it for?,Ne için?
 tool,drawL,Draw your pattern,Deseninizi çizin
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,{0} üretilen
 tool,genNewT,Generate new key,Yeni anahtar üret
 tool,stoNewT,Store new key,Yeni anahtar sakla
 tool,newOf,New {0},Yeni: {0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.",Bu adla bir anahtarınız zaten var. Değiştirmek için Anahtarlarım’da Değiştir’i kullanın.
+tool,m_dup,You already have a key with this name.,Bu adla bir anahtarınız zaten var.
 tool,m_pinDigits,A PIN has digits only.,PIN yalnızca rakamlardan oluşur.
 tool,m_patMin,Connect at least 4 dots.,En az 4 noktayı birleştirin.
 tool,svLeft,"Removed, not included: {0}","Kaldırılan, dahil değil: {0}"
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,Yazdırıldı mı?
 tool,rmv,Remove,Kaldır
 tool,repl,Replace,Değiştir
 tool,spaceLeft,QR code space left: {0}%,QR kodunda kalan alan: %{0}
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,Tek bir QR kodu için çok fazla anahtar. Dosya olarak dışa aktarın.
+tool,freeL,{0}% free,%{0} boş
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,Anahtarlarınız artık tek bir QR koduna sığmıyor. Yine de dosya olarak dışa aktarabilirsiniz.
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,Anahtarlar en fazla 500 karakterdir. Sizinkinin eksiksiz olduğunu kontrol edin.
 tool,curOf,Current {0} {1},{0} için mevcut {1}
 tool,m_replaced,Replaced: {0}.,Değiştirildi: {0}.
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.",Üç resmin hepsini seçin vey
 tool,nwPicsOpen,This code needs your three pictures.,Bu kod üç resminizi gerektiriyor.
 tool,stepNeed1,Type your sentence first.,Önce cümlenizi yazın.
 tool,cancelT,Cancel,İptal
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,Anahtarlarınızı henüz dışa aktarmadınız. Güvende tutmak için dışa aktarın.
-tool,uwExport,Export my keys,Anahtarlarımı dışa aktar
-tool,uwLeave,Leave without saving,Kaydetmeden çık
 tool,g1Tap,You haven't added this key. Tap again to discard it.,Bu anahtarı eklemediniz. Bırakmak için yeniden dokunun.
 tool,g1Back,You haven't added this key. Go back again to discard it.,Bu anahtarı eklemediniz. Bırakmak için yeniden geri gidin.
-tool,lockA,Lock,Kilitle
 tool,stepsA,Steps,Adımlar
 tool,faqH,Questions,Sorular
 tool,faqSafeT,Keeping your keys safe,Listenizi güvende tutma
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,Hatırlaması kolay anahtar numara
 tool,perY,Year,Yıl
 tool,perM,Month,Ay
 tool,perQ,Quarter,Çeyrek
-tool,verHT,What is the key number?,Anahtar numarası nedir?
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.",Anahtarlarınızı dışa aktarıyorsanız olduğu gibi bırakın. 1keygen onu sizin için hatırlar ve anahtarı değiştirdiğinizde sıradaki numarayı önerir.
-tool,verH2,"If you don't export, remember it with the key's name.",Dışa aktarmıyorsanız onu anahtarın adıyla birlikte aklınızda tutun.
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.",Bu adla bir anahtarı kaldırdınız. Geri almak için Anahtarlarım’da Geri al’a dokunun.
 tool,oldK,Old key,Eski anahtar
 tool,untilX,until your next export,sonraki dışa aktarmaya kadar
 tool,undo,Undo,Geri al
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),Bu kopyadaki anahtarlar ({0})
 tool,lkT,Your keys are locked,Anahtarlarınız kilitli
 tool,lkAuto,Locked after 5 minutes without use.,5 dakika kullanılmayınca kilitlendi.
 tool,lkOn,Exported on {0}.,Dışa aktarma tarihi: {0}.
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,Bu anahtarları henüz dışa aktarmadınız. Bu sayfayı kapatmayın.
+tool,lkWarn,Not exported yet. Don't close this page.,Henüz dışa aktarılmadı. Bu sayfayı kapatmayın.
 tool,lockL,Type your sentence,Cümlenizi yazın
 tool,folY,Follows your pattern: year {0}.,Düzeninize göre: {0} yılı.
 tool,folM,Follows your pattern: {0}.,Düzeninize göre: {0}.

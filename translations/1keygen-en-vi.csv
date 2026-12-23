@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,Hãy nhớ
 tool,blB7,Whoever has your sentence has your disk key.,Ai có câu của bạn thì có khóa ổ đĩa của bạn.
 tool,len,Key length (8 to 256),Độ dài (8 đến 256)
-tool,sym,Add symbols,Thêm ký hiệu
+tool,helpA,Help,Trợ giúp
+tool,addG1b,If you export your keys:,Nếu bạn xuất khóa:
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,nhập tên và để nguyên phần còn lại. 1keygen nhớ tất cả giúp bạn.
+tool,addG2b,If you don't export:,Nếu bạn không xuất:
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.","hãy nhớ tên, số khóa và mọi tùy chọn bạn thay đổi. Dùng cùng lựa chọn cho mọi khóa."
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,1keygen không thể tạo lại khóa này từ câu của bạn. Hãy xuất khóa sau khi thêm.
+tool,sym,Symbols to include,Ký hiệu cần thêm vào
 tool,digitsL,Number of digits,Số chữ số
 tool,dotsL,Number of dots,Số điểm
 tool,label,Drive label,Nhãn ổ đĩa
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,Nhập tên.
 tool,m_range,Enter a number from {0} to {1}.,Nhập một số từ {0} đến {1}.
 tool,m_error,Error: {0},Lỗi: {0}
 tool,create,Create keys,Tạo khóa
-tool,openList,Open your keys,Mở khóa của tôi
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.","Các khóa của bạn dùng câu này. Để dùng câu khác, hãy mở lại 1keygen."
+tool,openList,Unlock,Mở khóa
 tool,closeOver,Close and start over,Đóng và bắt đầu lại
 tool,sentenceL,Your secret sentence,Câu bí mật của bạn
 tool,confirmLink,Type it again to be sure,Gõ lại lần nữa cho chắc
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,Hãy kiểm t
 tool,mk_stored,Add key,Thêm khóa
 tool,stKeyL,The key,Khóa
 tool,m_stKey,Type or paste the key.,Gõ hoặc dán khóa.
-tool,m_symNone,Choose at least one symbol.,Chọn ít nhất một ký hiệu.
 tool,saveLong,Export my keys,Xuất khóa của tôi
 tool,myKeysB,My keys,Khóa của tôi
-tool,stUnsaved,You haven't exported your keys yet,Bạn chưa xuất khóa
 tool,stSaved,You exported your keys,Bạn đã xuất khóa
-tool,stCopy,Your keys are up to date,Khóa của bạn đã cập nhật
 tool,haveCopy,Open file,Mở tệp
 tool,m_kept,You added {0} to your keys.,Bạn đã thêm {0} vào khóa của mình.
-tool,stChanged,You have changes not exported,Bạn có thay đổi chưa xuất
 tool,langA,Language,Ngôn ngữ
 tool,pmodeL,Pattern style,Kiểu hình mở khóa
 tool,pEasy,Easy,Dễ
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,Bạn đã thêm 3 hình.
 tool,hintPics,three pictures,ba hình
 tool,picsEnter,Tap my three pictures,Chạm vào ba hình của tôi
-tool,svNote,Locked with your sentence.,Được khóa bằng câu của bạn.
 tool,s1w,Remember your sentence: only you know it.,Hãy nhớ câu của bạn: chỉ bạn biết nó.
 tool,helpMark,?,?
 tool,part1,Type sentence,Gõ câu
 tool,part2,Add keys,Thêm khóa
 tool,part3,Export keys,Xuất khóa
-tool,inclMade,Generated: names and settings only,Đã tạo: chỉ tên và cài đặt
-tool,inclKept,"Stored: included, locked","Đã lưu: có trong bản xuất, đã khóa"
 tool,aiNote,Machine translation. You can switch to English at the top.,Bản dịch máy. Bạn có thể chuyển sang tiếng Anh ở phía trên.
 tool,store,Store,Lưu
 tool,addT,Add a key,Thêm khóa
 tool,typeL,Type,Loại
 tool,t_recovery,Recovery key,Khóa khôi phục
 tool,t_other,Custom key,Khóa tùy chỉnh
-tool,p_recovery,e.g. laptop disk,vd: ổ đĩa laptop
+tool,p_recovery,e.g. Outlook,vd: Outlook
 tool,p_other,e.g. home wifi,vd: wifi nhà
 tool,nameL,What is it for?,Dùng cho việc gì?
 tool,drawL,Draw your pattern,Vẽ hình mở khóa của bạn
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,{0} đã tạo
 tool,genNewT,Generate new key,Tạo khóa mới
 tool,stoNewT,Store new key,Lưu khóa mới
 tool,newOf,New {0},Mới: {0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.","Bạn đã có một khóa với tên này. Để đổi nó, hãy dùng Thay thế trong Khóa của tôi."
+tool,m_dup,You already have a key with this name.,Bạn đã có một khóa với tên này.
 tool,m_pinDigits,A PIN has digits only.,Mã PIN chỉ gồm chữ số.
 tool,m_patMin,Connect at least 4 dots.,Nối ít nhất 4 chấm.
 tool,svLeft,"Removed, not included: {0}","Đã gỡ, không kèm theo: {0}"
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,Đã in được chưa?
 tool,rmv,Remove,Gỡ bỏ
 tool,repl,Replace,Thay thế
 tool,spaceLeft,QR code space left: {0}%,Dung lượng còn lại trong mã QR: {0}%
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,Quá nhiều khóa cho một mã QR. Hãy xuất thành tệp.
+tool,freeL,{0}% free,Còn {0}%
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,Khóa của bạn không còn vừa trong một mã QR. Bạn vẫn có thể xuất chúng thành tệp.
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,Khóa tối đa 500 ký tự. Kiểm tra khóa của bạn đã đủ.
 tool,curOf,Current {0} {1},{1} hiện tại của {0}
 tool,m_replaced,Replaced: {0}.,Đã thay thế: {0}.
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.","Chọn cả ba hình, hoặc 
 tool,nwPicsOpen,This code needs your three pictures.,Mã này cần ba hình của bạn.
 tool,stepNeed1,Type your sentence first.,Hãy gõ câu của bạn trước.
 tool,cancelT,Cancel,Hủy
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,Bạn chưa xuất khóa. Hãy xuất để giữ chúng an toàn.
-tool,uwExport,Export my keys,Xuất khóa của tôi
-tool,uwLeave,Leave without saving,Rời đi không lưu
 tool,g1Tap,You haven't added this key. Tap again to discard it.,Bạn chưa thêm khóa này. Nhấn lần nữa để bỏ.
 tool,g1Back,You haven't added this key. Go back again to discard it.,Bạn chưa thêm khóa này. Quay lại lần nữa để bỏ.
-tool,lockA,Lock,Khóa
 tool,stepsA,Steps,Các bước
 tool,faqH,Questions,Câu hỏi
 tool,faqSafeT,Keeping your keys safe,Giữ danh sách của bạn an toàn
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,Số khóa dễ nhớ
 tool,perY,Year,Năm
 tool,perM,Month,Tháng
 tool,perQ,Quarter,Quý
-tool,verHT,What is the key number?,Số khóa là gì?
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.","Nếu bạn xuất khóa, cứ để nguyên. 1keygen nhớ giúp bạn và gợi ý số tiếp theo khi bạn thay thế khóa."
-tool,verH2,"If you don't export, remember it with the key's name.","Nếu bạn không xuất, hãy nhớ nó cùng với tên khóa."
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.","Bạn đã gỡ một khóa với tên này. Để lấy lại, hãy chạm Hoàn tác trong Khóa của tôi."
 tool,oldK,Old key,Khóa cũ
 tool,untilX,until your next export,đến lần xuất tiếp theo
 tool,undo,Undo,Hoàn tác
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),Khóa trong bản sao này ({0})
 tool,lkT,Your keys are locked,Các khóa của bạn đang bị khóa
 tool,lkAuto,Locked after 5 minutes without use.,Đã khóa sau 5 phút không dùng.
 tool,lkOn,Exported on {0}.,Đã xuất ngày {0}.
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,Bạn chưa xuất các khóa này. Đừng đóng trang này.
+tool,lkWarn,Not exported yet. Don't close this page.,Chưa xuất. Đừng đóng trang này.
 tool,lockL,Type your sentence,Nhập câu của bạn
 tool,folY,Follows your pattern: year {0}.,Theo mẫu của bạn: năm {0}.
 tool,folM,Follows your pattern: {0}.,Theo mẫu của bạn: {0}.

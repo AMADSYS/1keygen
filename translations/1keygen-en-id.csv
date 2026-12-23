@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,Perlu diingat
 tool,blB7,Whoever has your sentence has your disk key.,Siapa pun yang memegang kalimat Anda memegang kunci disk Anda.
 tool,len,Key length (8 to 256),Panjang (8 sampai 256)
-tool,sym,Add symbols,Tambah simbol
+tool,helpA,Help,Bantuan
+tool,addG1b,If you export your keys:,Jika Anda mengekspor kunci:
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,ketik nama dan biarkan sisanya apa adanya. 1keygen mengingat semuanya untuk Anda.
+tool,addG2b,If you don't export:,Jika Anda tidak mengekspor:
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.","ingat nama, nomor kunci, dan setiap opsi yang Anda ubah. Gunakan pilihan yang sama untuk semua kunci."
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,1keygen tidak dapat membuat ulang kunci ini dari kalimat Anda. Ekspor kunci Anda setelah menambahkannya.
+tool,sym,Symbols to include,Simbol yang disertakan
 tool,digitsL,Number of digits,Jumlah digit
 tool,dotsL,Number of dots,Jumlah titik
 tool,label,Drive label,Label drive
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,Masukkan nama.
 tool,m_range,Enter a number from {0} to {1}.,Masukkan angka dari {0} sampai {1}.
 tool,m_error,Error: {0},Galat: {0}
 tool,create,Create keys,Buat kunci
-tool,openList,Open your keys,Buka kunci saya
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.","Kunci Anda memakai kalimat ini. Untuk memakai yang lain, buka 1keygen lagi."
+tool,openList,Unlock,Buka kunci
 tool,closeOver,Close and start over,Tutup dan mulai dari awal
 tool,sentenceL,Your secret sentence,Kalimat rahasia Anda
 tool,confirmLink,Type it again to be sure,Ketik lagi untuk memastikan
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,Pastikan itu 
 tool,mk_stored,Add key,Tambah kunci
 tool,stKeyL,The key,Kuncinya
 tool,m_stKey,Type or paste the key.,Ketik atau tempel kuncinya.
-tool,m_symNone,Choose at least one symbol.,Pilih minimal satu simbol.
 tool,saveLong,Export my keys,Ekspor kunci saya
 tool,myKeysB,My keys,Kunci saya
-tool,stUnsaved,You haven't exported your keys yet,Anda belum mengekspor kunci Anda
 tool,stSaved,You exported your keys,Anda sudah mengekspor kunci Anda
-tool,stCopy,Your keys are up to date,Kunci Anda sudah terbaru
 tool,haveCopy,Open file,Buka file
 tool,m_kept,You added {0} to your keys.,Anda menambahkan {0} ke kunci Anda.
-tool,stChanged,You have changes not exported,Ada perubahan yang belum Anda ekspor
 tool,langA,Language,Bahasa
 tool,pmodeL,Pattern style,Gaya pola
 tool,pEasy,Easy,Mudah
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,Anda menambahkan 3 gambar.
 tool,hintPics,three pictures,tiga gambar
 tool,picsEnter,Tap my three pictures,Ketuk tiga gambar saya
-tool,svNote,Locked with your sentence.,Dikunci dengan kalimat Anda.
 tool,s1w,Remember your sentence: only you know it.,Ingat kalimat Anda: hanya Anda yang tahu.
 tool,helpMark,?,?
 tool,part1,Type sentence,Ketik kalimat
 tool,part2,Add keys,Tambah kunci
 tool,part3,Export keys,Ekspor kunci
-tool,inclMade,Generated: names and settings only,Dibuat: hanya nama dan pengaturan
-tool,inclKept,"Stored: included, locked","Disimpan: disertakan, terkunci"
 tool,aiNote,Machine translation. You can switch to English at the top.,Terjemahan mesin. Anda bisa beralih ke bahasa Inggris di atas.
 tool,store,Store,Simpan
 tool,addT,Add a key,Tambah kunci
 tool,typeL,Type,Jenis
 tool,t_recovery,Recovery key,Kunci pemulihan
 tool,t_other,Custom key,Kunci khusus
-tool,p_recovery,e.g. laptop disk,mis. disk laptop
+tool,p_recovery,e.g. Outlook,mis. Outlook
 tool,p_other,e.g. home wifi,mis. wifi rumah
 tool,nameL,What is it for?,Untuk apa?
 tool,drawL,Draw your pattern,Gambar pola Anda
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,{0} dibuat
 tool,genNewT,Generate new key,Buat kunci baru
 tool,stoNewT,Store new key,Simpan kunci baru
 tool,newOf,New {0},Baru: {0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.","Anda sudah punya kunci dengan nama ini. Untuk mengubahnya, gunakan Ganti di Kunci saya."
+tool,m_dup,You already have a key with this name.,Anda sudah punya kunci dengan nama ini.
 tool,m_pinDigits,A PIN has digits only.,PIN hanya berisi angka.
 tool,m_patMin,Connect at least 4 dots.,Hubungkan setidaknya 4 titik.
 tool,svLeft,"Removed, not included: {0}","Dihapus, tidak disertakan: {0}"
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,Apakah sudah tercetak?
 tool,rmv,Remove,Hapus
 tool,repl,Replace,Ganti
 tool,spaceLeft,QR code space left: {0}%,Ruang tersisa di kode QR: {0}%
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,Terlalu banyak kunci untuk satu kode QR. Ekspor sebagai file.
+tool,freeL,{0}% free,{0}% kosong
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,Kunci Anda tidak lagi muat dalam satu kode QR. Anda tetap dapat mengekspornya sebagai file.
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,Kunci dibatasi 500 karakter. Periksa apakah kunci Anda lengkap.
 tool,curOf,Current {0} {1},{1} saat ini untuk {0}
 tool,m_replaced,Replaced: {0}.,Diganti: {0}.
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.","Pilih ketiga gambar, atau tid
 tool,nwPicsOpen,This code needs your three pictures.,Kode ini membutuhkan tiga gambar Anda.
 tool,stepNeed1,Type your sentence first.,Ketik kalimat Anda dulu.
 tool,cancelT,Cancel,Batal
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,Anda belum mengekspor kunci Anda. Ekspor agar tetap aman.
-tool,uwExport,Export my keys,Ekspor kunci saya
-tool,uwLeave,Leave without saving,Keluar tanpa menyimpan
 tool,g1Tap,You haven't added this key. Tap again to discard it.,Anda belum menambahkan kunci ini. Ketuk lagi untuk membuangnya.
 tool,g1Back,You haven't added this key. Go back again to discard it.,Anda belum menambahkan kunci ini. Kembali lagi untuk membuangnya.
-tool,lockA,Lock,Kunci
 tool,stepsA,Steps,Langkah
 tool,faqH,Questions,Pertanyaan
 tool,faqSafeT,Keeping your keys safe,Menjaga daftar Anda tetap aman
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,Nomor kunci yang mudah diingat
 tool,perY,Year,Tahun
 tool,perM,Month,Bulan
 tool,perQ,Quarter,Kuartal
-tool,verHT,What is the key number?,Apa itu nomor kunci?
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.","Jika Anda mengekspor kunci, biarkan apa adanya. 1keygen mengingatnya untuk Anda dan menyarankan nomor berikutnya saat Anda mengganti kunci."
-tool,verH2,"If you don't export, remember it with the key's name.","Jika tidak mengekspor, ingatlah bersama nama kuncinya."
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.","Anda menghapus kunci dengan nama ini. Untuk mengembalikannya, ketuk Urungkan di Kunci saya."
 tool,oldK,Old key,Kunci lama
 tool,untilX,until your next export,sampai ekspor berikutnya
 tool,undo,Undo,Urungkan
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),Kunci dalam salinan ini ({0})
 tool,lkT,Your keys are locked,Kunci Anda terkunci
 tool,lkAuto,Locked after 5 minutes without use.,Terkunci setelah 5 menit tidak dipakai.
 tool,lkOn,Exported on {0}.,Diekspor pada {0}.
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,Anda belum mengekspor kunci ini. Jangan tutup halaman ini.
+tool,lkWarn,Not exported yet. Don't close this page.,Belum diekspor. Jangan tutup halaman ini.
 tool,lockL,Type your sentence,Ketik kalimat Anda
 tool,folY,Follows your pattern: year {0}.,Mengikuti pola Anda: tahun {0}.
 tool,folM,Follows your pattern: {0}.,Mengikuti pola Anda: {0}.

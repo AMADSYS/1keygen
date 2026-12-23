@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,โปรดจำไว้
 tool,blB7,Whoever has your sentence has your disk key.,ใครมีประโยคของคุณ ก็มีกุญแจดิสก์ของคุณ
 tool,len,Key length (8 to 256),ความยาว (8 ถึง 256)
-tool,sym,Add symbols,เพิ่มสัญลักษณ์
+tool,helpA,Help,ความช่วยเหลือ
+tool,addG1b,If you export your keys:,หากคุณส่งออกกุญแจ:
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,พิมพ์ชื่อแล้วปล่อยส่วนที่เหลือไว้ตามเดิม 1keygen จะจำทั้งหมดให้คุณ
+tool,addG2b,If you don't export:,หากคุณไม่ส่งออก:
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.",จำชื่อ หมายเลขกุญแจ และทุกตัวเลือกที่คุณเปลี่ยน ใช้ตัวเลือกเดียวกันกับกุญแจทุกดอก
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,1keygen สร้างกุญแจดอกนี้ใหม่จากประโยคของคุณไม่ได้ ส่งออกกุญแจของคุณหลังจากเพิ่มแล้ว
+tool,sym,Symbols to include,สัญลักษณ์ที่จะใส่ในกุญแจ
 tool,digitsL,Number of digits,จำนวนหลัก
 tool,dotsL,Number of dots,จำนวนจุด
 tool,label,Drive label,ชื่อไดรฟ์
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,ใส่ชื่อ
 tool,m_range,Enter a number from {0} to {1}.,ใส่ตัวเลขตั้งแต่ {0} ถึง {1}
 tool,m_error,Error: {0},ข้อผิดพลาด: {0}
 tool,create,Create keys,สร้างกุญแจ
-tool,openList,Open your keys,เปิดกุญแจของฉัน
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.",กุญแจของคุณใช้ประโยคนี้ หากต้องการใช้ประโยคอื่น ให้เปิด 1keygen อีกครั้ง
+tool,openList,Unlock,ปลดล็อก
 tool,closeOver,Close and start over,ปิดและเริ่มใหม่
 tool,sentenceL,Your secret sentence,ประโยคลับของคุณ
 tool,confirmLink,Type it again to be sure,พิมพ์อีกครั้งเพื่อความแน่ใจ
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,ตรวจ�
 tool,mk_stored,Add key,เพิ่มกุญแจ
 tool,stKeyL,The key,กุญแจ
 tool,m_stKey,Type or paste the key.,พิมพ์หรือวางกุญแจ
-tool,m_symNone,Choose at least one symbol.,เลือกสัญลักษณ์อย่างน้อยหนึ่งตัว
 tool,saveLong,Export my keys,ส่งออกกุญแจของฉัน
 tool,myKeysB,My keys,กุญแจของฉัน
-tool,stUnsaved,You haven't exported your keys yet,คุณยังไม่ได้ส่งออกกุญแจ
 tool,stSaved,You exported your keys,คุณส่งออกกุญแจแล้ว
-tool,stCopy,Your keys are up to date,กุญแจของคุณเป็นปัจจุบัน
 tool,haveCopy,Open file,เปิดไฟล์
 tool,m_kept,You added {0} to your keys.,คุณเพิ่ม {0} ในกุญแจของคุณแล้ว
-tool,stChanged,You have changes not exported,คุณมีการเปลี่ยนแปลงที่ยังไม่ได้ส่งออก
 tool,langA,Language,ภาษา
 tool,pmodeL,Pattern style,ลักษณะรูปแบบ
 tool,pEasy,Easy,ง่าย
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,คุณเพิ่ม 3 รูปแล้ว
 tool,hintPics,three pictures,สามภาพ
 tool,picsEnter,Tap my three pictures,แตะสามภาพของฉัน
-tool,svNote,Locked with your sentence.,ล็อกด้วยประโยคของคุณ
 tool,s1w,Remember your sentence: only you know it.,จำประโยคของคุณ: มีแต่คุณที่รู้
 tool,helpMark,?,?
 tool,part1,Type sentence,พิมพ์ประโยค
 tool,part2,Add keys,เพิ่มกุญแจ
 tool,part3,Export keys,ส่งออกกุญแจ
-tool,inclMade,Generated: names and settings only,สร้าง: เฉพาะชื่อและการตั้งค่า
-tool,inclKept,"Stored: included, locked",เก็บไว้: รวมอยู่ ล็อกแล้ว
 tool,aiNote,Machine translation. You can switch to English at the top.,แปลด้วยเครื่อง เปลี่ยนเป็นภาษาอังกฤษได้ที่ด้านบน
 tool,store,Store,เก็บ
 tool,addT,Add a key,เพิ่มกุญแจ
 tool,typeL,Type,ประเภท
 tool,t_recovery,Recovery key,กุญแจกู้คืน
 tool,t_other,Custom key,กุญแจกำหนดเอง
-tool,p_recovery,e.g. laptop disk,เช่น ดิสก์โน้ตบุ๊ก
+tool,p_recovery,e.g. Outlook,เช่น Outlook
 tool,p_other,e.g. home wifi,เช่น ไวไฟบ้าน
 tool,nameL,What is it for?,ใช้กับอะไร?
 tool,drawL,Draw your pattern,วาดรูปแบบของคุณ
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,สร้าง {0}
 tool,genNewT,Generate new key,สร้างกุญแจใหม่
 tool,stoNewT,Store new key,เก็บกุญแจใหม่
 tool,newOf,New {0},ใหม่: {0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.",คุณมีกุญแจชื่อนี้อยู่แล้ว หากต้องการเปลี่ยน ใช้ แทนที่ ในกุญแจของฉัน
+tool,m_dup,You already have a key with this name.,คุณมีกุญแจชื่อนี้อยู่แล้ว
 tool,m_pinDigits,A PIN has digits only.,PIN มีเฉพาะตัวเลข
 tool,m_patMin,Connect at least 4 dots.,เชื่อมอย่างน้อย 4 จุด
 tool,svLeft,"Removed, not included: {0}",นำออกแล้ว ไม่รวม: {0}
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,พิมพ์ออกมาแล้วหร�
 tool,rmv,Remove,นำออก
 tool,repl,Replace,แทนที่
 tool,spaceLeft,QR code space left: {0}%,พื้นที่ที่เหลือในคิวอาร์โค้ด: {0}%
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,กุญแจมากเกินไปสำหรับรหัส QR เดียว ส่งออกเป็นไฟล์
+tool,freeL,{0}% free,ว่าง {0}%
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,กุญแจของคุณใส่ในคิวอาร์โค้ดเดียวไม่ได้แล้ว คุณยังส่งออกเป็นไฟล์ได้
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,กุญแจยาวได้สูงสุด 500 ตัวอักษร ตรวจว่าของคุณครบ
 tool,curOf,Current {0} {1},{1} ปัจจุบันของ {0}
 tool,m_replaced,Replaced: {0}.,แทนที่แล้ว: {0}
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.",เลือกทั้งส
 tool,nwPicsOpen,This code needs your three pictures.,โค้ดนี้ต้องใช้สามภาพของคุณ
 tool,stepNeed1,Type your sentence first.,พิมพ์ประโยคของคุณก่อน
 tool,cancelT,Cancel,ยกเลิก
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,คุณยังไม่ได้ส่งออกกุญแจ ส่งออกเพื่อให้ปลอดภัย
-tool,uwExport,Export my keys,ส่งออกกุญแจของฉัน
-tool,uwLeave,Leave without saving,ออกโดยไม่บันทึก
 tool,g1Tap,You haven't added this key. Tap again to discard it.,คุณยังไม่ได้เพิ่มกุญแจนี้ แตะอีกครั้งเพื่อทิ้ง
 tool,g1Back,You haven't added this key. Go back again to discard it.,คุณยังไม่ได้เพิ่มกุญแจนี้ ย้อนกลับอีกครั้งเพื่อทิ้ง
-tool,lockA,Lock,ล็อก
 tool,stepsA,Steps,ขั้นตอน
 tool,faqH,Questions,คำถาม
 tool,faqSafeT,Keeping your keys safe,เก็บรายการของคุณให้ปลอดภัย
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,หมายเลขกุญแ�
 tool,perY,Year,ปี
 tool,perM,Month,เดือน
 tool,perQ,Quarter,ไตรมาส
-tool,verHT,What is the key number?,หมายเลขกุญแจคืออะไร
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.",หากคุณส่งออกกุญแจ ปล่อยไว้ตามเดิม 1keygen จะจำให้ และแนะนำหมายเลขถัดไปเมื่อคุณแทนที่กุญแจ
-tool,verH2,"If you don't export, remember it with the key's name.",หากคุณไม่ส่งออก ให้จำไว้พร้อมกับชื่อกุญแจ
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.",คุณนำกุญแจชื่อนี้ออกแล้ว หากต้องการนำกลับมา แตะ เลิกทำ ในกุญแจของฉัน
 tool,oldK,Old key,กุญแจเก่า
 tool,untilX,until your next export,จนถึงการส่งออกครั้งถัดไป
 tool,undo,Undo,เลิกทำ
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),กุญแจในสำเนาน�
 tool,lkT,Your keys are locked,กุญแจของคุณถูกล็อก
 tool,lkAuto,Locked after 5 minutes without use.,ล็อกหลังไม่ได้ใช้งาน 5 นาที
 tool,lkOn,Exported on {0}.,ส่งออกเมื่อ {0}
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,คุณยังไม่ได้ส่งออกกุญแจเหล่านี้ อย่าปิดหน้านี้
+tool,lkWarn,Not exported yet. Don't close this page.,ยังไม่ได้ส่งออก อย่าปิดหน้านี้
 tool,lockL,Type your sentence,พิมพ์ประโยคของคุณ
 tool,folY,Follows your pattern: year {0}.,ตามรูปแบบของคุณ: ปี {0}
 tool,folM,Follows your pattern: {0}.,ตามรูปแบบของคุณ: {0}

@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,Помните
 tool,blB7,Whoever has your sentence has your disk key.,"Кто знает вашу фразу, тот имеет ключ к вашему диску."
 tool,len,Key length (8 to 256),Длина (от 8 до 256)
-tool,sym,Add symbols,Добавить символы
+tool,helpA,Help,Справка
+tool,addG1b,If you export your keys:,Если вы экспортируете ключи:
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,введите имя и оставьте остальное как есть. 1keygen запомнит всё за вас.
+tool,addG2b,If you don't export:,Если вы не экспортируете:
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.","запомните имя, номер ключа и каждый изменённый параметр. Выбирайте одно и то же для всех ключей."
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,"1keygen не может заново создать этот ключ из вашей фразы. Экспортируйте ключи после того, как добавите его."
+tool,sym,Symbols to include,Символы в ключе
 tool,digitsL,Number of digits,Число цифр
 tool,dotsL,Number of dots,Число точек
 tool,label,Drive label,Метка диска
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,Введите имя.
 tool,m_range,Enter a number from {0} to {1}.,Введите число от {0} до {1}.
 tool,m_error,Error: {0},Ошибка: {0}
 tool,create,Create keys,Создать ключи
-tool,openList,Open your keys,Открыть ключи
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.","Ваши ключи используют эту фразу. Чтобы использовать другую, откройте 1keygen заново."
+tool,openList,Unlock,Разблокировать
 tool,closeOver,Close and start over,Закрыть и начать заново
 tool,sentenceL,Your secret sentence,Ваша секретная фраза
 tool,confirmLink,Type it again to be sure,Введите ещё раз для уверенности
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,"Убедит
 tool,mk_stored,Add key,Добавить ключ
 tool,stKeyL,The key,Ключ
 tool,m_stKey,Type or paste the key.,Введите или вставьте ключ.
-tool,m_symNone,Choose at least one symbol.,Выберите хотя бы один символ.
 tool,saveLong,Export my keys,Экспортировать ключи
 tool,myKeysB,My keys,Мои ключи
-tool,stUnsaved,You haven't exported your keys yet,Вы ещё не экспортировали ключи
 tool,stSaved,You exported your keys,Вы экспортировали ключи
-tool,stCopy,Your keys are up to date,Ваши ключи актуальны
 tool,haveCopy,Open file,Открыть файл
 tool,m_kept,You added {0} to your keys.,Вы добавили {0} в свои ключи.
-tool,stChanged,You have changes not exported,У вас есть неэкспортированные изменения
 tool,langA,Language,Язык
 tool,pmodeL,Pattern style,Вид графического ключа
 tool,pEasy,Easy,Простой
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,Вы добавили 3 картинки.
 tool,hintPics,three pictures,три картинки
 tool,picsEnter,Tap my three pictures,Нажать мои три картинки
-tool,svNote,Locked with your sentence.,Заблокировано вашей фразой.
 tool,s1w,Remember your sentence: only you know it.,Помните свою фразу: её знаете только вы.
 tool,helpMark,?,?
 tool,part1,Type sentence,Ввести фразу
 tool,part2,Add keys,Добавить ключи
 tool,part3,Export keys,Экспорт ключей
-tool,inclMade,Generated: names and settings only,Созданные: только имена и настройки
-tool,inclKept,"Stored: included, locked","Сохранённые: включены, заблокированы"
 tool,aiNote,Machine translation. You can switch to English at the top.,Машинный перевод. Вверху можно переключиться на английский.
 tool,store,Store,Сохранить
 tool,addT,Add a key,Добавить ключ
 tool,typeL,Type,Тип
 tool,t_recovery,Recovery key,Ключ восстановления
 tool,t_other,Custom key,Свой ключ
-tool,p_recovery,e.g. laptop disk,напр. диск ноутбука
+tool,p_recovery,e.g. Outlook,напр. Outlook
 tool,p_other,e.g. home wifi,напр. домашний Wi-Fi
 tool,nameL,What is it for?,Для чего он?
 tool,drawL,Draw your pattern,Нарисуйте свой графический ключ
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,Созданные: {0}
 tool,genNewT,Generate new key,Создать новый ключ
 tool,stoNewT,Store new key,Сохранить новый ключ
 tool,newOf,New {0},Новый: {0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.","У вас уже есть ключ с таким именем. Чтобы изменить его, нажмите «Заменить» в разделе «Мои ключи»."
+tool,m_dup,You already have a key with this name.,У вас уже есть ключ с таким именем.
 tool,m_pinDigits,A PIN has digits only.,ПИН-код состоит только из цифр.
 tool,m_patMin,Connect at least 4 dots.,Соедините не меньше 4 точек.
 tool,svLeft,"Removed, not included: {0}","Убраны, не включены: {0}"
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,Страница напечаталась?
 tool,rmv,Remove,Убрать
 tool,repl,Replace,Заменить
 tool,spaceLeft,QR code space left: {0}%,Свободно места в QR-коде: {0}%
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,Слишком много ключей для одного QR-кода. Экспортируйте их файлом.
+tool,freeL,{0}% free,{0}% свободно
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,Ваши ключи больше не помещаются в один QR-код. Их по-прежнему можно экспортировать файлом.
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,"Ключи ограничены 500 символами. Проверьте, что ваш полный."
 tool,curOf,Current {0} {1},Текущий: {1} для {0}
 tool,m_replaced,Replaced: {0}.,Заменено: {0}.
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.",Выберите все три
 tool,nwPicsOpen,This code needs your three pictures.,Для этого кода нужны ваши три картинки.
 tool,stepNeed1,Type your sentence first.,Сначала введите фразу.
 tool,cancelT,Cancel,Отмена
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,"Вы ещё не экспортировали ключи. Экспортируйте их, чтобы не потерять."
-tool,uwExport,Export my keys,Экспортировать ключи
-tool,uwLeave,Leave without saving,Выйти без сохранения
 tool,g1Tap,You haven't added this key. Tap again to discard it.,"Вы не добавили этот ключ. Нажмите ещё раз, чтобы отбросить его."
 tool,g1Back,You haven't added this key. Go back again to discard it.,"Вы не добавили этот ключ. Вернитесь назад ещё раз, чтобы отбросить его."
-tool,lockA,Lock,Заблокировать
 tool,stepsA,Steps,Шаги
 tool,faqH,Questions,Вопросы
 tool,faqSafeT,Keeping your keys safe,Как сохранить список в безопасности
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,"Номер ключа, котор
 tool,perY,Year,Год
 tool,perM,Month,Месяц
 tool,perQ,Quarter,Квартал
-tool,verHT,What is the key number?,Что такое номер ключа?
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.","Если вы экспортируете ключи, оставьте его как есть. 1keygen запомнит его за вас и предложит следующий номер при замене ключа."
-tool,verH2,"If you don't export, remember it with the key's name.","Если вы не экспортируете, запомните его вместе с именем ключа."
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.","Вы убрали ключ с таким именем. Чтобы вернуть его, нажмите «Отменить» в разделе «Мои ключи»."
 tool,oldK,Old key,Старый ключ
 tool,untilX,until your next export,до следующего экспорта
 tool,undo,Undo,Отменить
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),Ключи в этой копии ({0})
 tool,lkT,Your keys are locked,Ваши ключи заблокированы
 tool,lkAuto,Locked after 5 minutes without use.,Заблокированы после 5 минут бездействия.
 tool,lkOn,Exported on {0}.,Экспортированы {0}.
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,Вы ещё не экспортировали эти ключи. Не закрывайте эту страницу.
+tool,lkWarn,Not exported yet. Don't close this page.,Ещё не экспортированы. Не закрывайте эту страницу.
 tool,lockL,Type your sentence,Введите вашу фразу
 tool,folY,Follows your pattern: year {0}.,По вашей схеме: {0} год.
 tool,folM,Follows your pattern: {0}.,По вашей схеме: {0}.

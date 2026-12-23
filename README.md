@@ -12,7 +12,7 @@ Remember one sentence. Get your passwords, PINs and BitLocker keys back, on any 
 ## How to use it
 
 1. **Type your sentence.** A small private memory, in your own language. It never leaves your device.
-2. **Add keys.** Generate a password, a PIN, a phone pattern or a BitLocker key, or store a key you were given, such as a recovery code. The same sentence, name and key number always make the same key.
+2. **Add keys.** Generate a password, a PIN, a phone pattern or a BitLocker key, or store a key you were given, such as your recovery codes. The same sentence, name and key number always make the same key.
 3. **Export your keys.** One QR code or file holds them all, locked with your sentence. Print it or keep it somewhere safe. If you only generate keys, you can skip this step and remember your sentence, names and key numbers instead.
 
 You can also add three pictures (who, what, where) beside the sentence.
@@ -22,7 +22,7 @@ You can also add three pictures (who, what, where) beside the sentence.
 | | English | العربية |
 |---|---|---|
 | Why 1keygen (35 seconds) | [Watch](https://youtu.be/NyW1_RV_8LM) | [شاهد](https://youtu.be/dfBHxQ11cAM) |
-| How to use it (85 seconds) | [Watch](https://youtu.be/k9QiqEDaoQo) | [شاهد](https://youtu.be/nm7C1aao6dY) |
+| How to use it (85 seconds) | [Watch](https://youtu.be/jS8h8FQ4WoU) | [شاهد](https://youtu.be/EkAiJxPrJd4) |
 
 ## What to know before you start
 

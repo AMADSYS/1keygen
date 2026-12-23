@@ -27,7 +27,13 @@ tool,blB6,These lines are for a data drive (E: in the example; use your own driv
 tool,blH7,Keep in mind,覚えておくこと
 tool,blB7,Whoever has your sentence has your disk key.,あなたの文を知る人は、ディスクの鍵も手に入れられます。
 tool,len,Key length (8 to 256),長さ（8〜256）
-tool,sym,Add symbols,記号を追加
+tool,helpA,Help,ヘルプ
+tool,addG1b,If you export your keys:,キーを書き出す場合：
+tool,addG1,type a name and leave the rest as it is. 1keygen remembers it all for you.,名前を入力し、ほかはそのままにしてください。1keygen がすべて代わりに覚えます。
+tool,addG2b,If you don't export:,書き出さない場合：
+tool,addG2,"remember the name, the key number and any option you change. Use the same choices for every key.",名前、キー番号、変更したオプションを覚えておいてください。どの鍵にも同じ設定を使ってください。
+tool,addS,1keygen can't make this key again from your sentence. Export your keys after you add it.,1keygen はこの鍵をあなたの文から作り直せません。追加したら、キーを書き出してください。
+tool,sym,Symbols to include,含める記号
 tool,digitsL,Number of digits,桁数
 tool,dotsL,Number of dots,点の数
 tool,label,Drive label,ドライブラベル
@@ -44,7 +50,8 @@ tool,m_name,Enter a name.,名前を入力してください。
 tool,m_range,Enter a number from {0} to {1}.,{0} から {1} の数を入力してください。
 tool,m_error,Error: {0},エラー: {0}
 tool,create,Create keys,キーを作成
-tool,openList,Open your keys,キーを開く
+tool,sentUsed,"Your keys use this sentence. To use another one, open 1keygen again.",キーはこの文を使っています。別の文を使うには、1keygenをもう一度開いてください。
+tool,openList,Unlock,ロックを解除
 tool,closeOver,Close and start over,閉じて最初からやり直す
 tool,sentenceL,Your secret sentence,あなたの秘密の文
 tool,confirmLink,Type it again to be sure,念のためもう一度入力
@@ -86,15 +93,11 @@ tool,m_loadBad,Check that it is your 1keygen QR code or keys file.,1keygen の Q
 tool,mk_stored,Add key,キーを追加
 tool,stKeyL,The key,鍵
 tool,m_stKey,Type or paste the key.,鍵を入力または貼り付けてください。
-tool,m_symNone,Choose at least one symbol.,記号を 1 つ以上選んでください。
 tool,saveLong,Export my keys,キーをエクスポート
 tool,myKeysB,My keys,自分の鍵
-tool,stUnsaved,You haven't exported your keys yet,まだキーをエクスポートしていません
 tool,stSaved,You exported your keys,キーをエクスポートしました
-tool,stCopy,Your keys are up to date,キーは最新です
 tool,haveCopy,Open file,ファイルを開く
 tool,m_kept,You added {0} to your keys.,{0} をキーに追加しました。
-tool,stChanged,You have changes not exported,エクスポートしていない変更があります
 tool,langA,Language,言語
 tool,pmodeL,Pattern style,パターンの種類
 tool,pEasy,Easy,かんたん
@@ -136,21 +139,18 @@ tool,picsWarn,"Nobody can recover your pictures. Remember them, not their places
 tool,m_picsSet,You added 3 pictures.,画像を 3 つ追加しました。
 tool,hintPics,three pictures,3 つの絵
 tool,picsEnter,Tap my three pictures,自分の 3 つの絵をタップ
-tool,svNote,Locked with your sentence.,文でロックされています。
 tool,s1w,Remember your sentence: only you know it.,文を覚えておいてください。知っているのはあなただけです。
 tool,helpMark,?,?
 tool,part1,Type sentence,文を入力
 tool,part2,Add keys,鍵を追加
 tool,part3,Export keys,キーをエクスポート
-tool,inclMade,Generated: names and settings only,生成：名前と設定のみ
-tool,inclKept,"Stored: included, locked",保存：含む、ロック済み
 tool,aiNote,Machine translation. You can switch to English at the top.,機械翻訳です。上部で英語に切り替えられます。
 tool,store,Store,保存
 tool,addT,Add a key,鍵を追加
 tool,typeL,Type,種類
 tool,t_recovery,Recovery key,回復キー
 tool,t_other,Custom key,カスタムキー
-tool,p_recovery,e.g. laptop disk,例：ノート PC のディスク
+tool,p_recovery,e.g. Outlook,例: Outlook
 tool,p_other,e.g. home wifi,例：自宅の Wi-Fi
 tool,nameL,What is it for?,何に使いますか？
 tool,drawL,Draw your pattern,パターンを描く
@@ -162,7 +162,7 @@ tool,fGen,{0} Generated,生成 {0}
 tool,genNewT,Generate new key,新しい鍵を生成
 tool,stoNewT,Store new key,新しい鍵を保存
 tool,newOf,New {0},新しい{0}
-tool,m_dup,"You already have a key with this name. To change it, use Replace in My keys.",この名前のキーはすでにあります。変えるには、マイキーで「置き換える」を使ってください。
+tool,m_dup,You already have a key with this name.,この名前のキーはすでにあります。
 tool,m_pinDigits,A PIN has digits only.,PIN は数字だけです。
 tool,m_patMin,Connect at least 4 dots.,4 つ以上の点をつないでください。
 tool,svLeft,"Removed, not included: {0}",削除済みのため含まれません：{0}
@@ -171,7 +171,8 @@ tool,m_printAsk,Did it print?,印刷できましたか？
 tool,rmv,Remove,削除
 tool,repl,Replace,置き換える
 tool,spaceLeft,QR code space left: {0}%,QRコードの残り容量：{0}%
-tool,spaceOver,Too many keys for one QR code. Export them as a file.,キーが多すぎて 1 つの QR コードに収まりません。ファイルとしてエクスポートしてください。
+tool,freeL,{0}% free,空き {0}%
+tool,spaceOver,Your keys no longer fit in one QR code. You can still export them as a file.,キーが 1 つの QR コードに収まらなくなりました。ファイルとしてはエクスポートできます。
 tool,m_valMax,Keys are limited to 500 characters. Check yours is complete.,キーは 500 文字までです。すべて入っているか確認してください。
 tool,curOf,Current {0} {1},現在の{1}（{0}）
 tool,m_replaced,Replaced: {0}.,置き換えました：{0}
@@ -190,12 +191,8 @@ tool,nwPics,"Choose all three pictures, or none.",3 つの絵をすべて選ぶ�
 tool,nwPicsOpen,This code needs your three pictures.,このコードには 3 つの絵が必要です。
 tool,stepNeed1,Type your sentence first.,先に文を入力してください。
 tool,cancelT,Cancel,キャンセル
-tool,uwText,You haven't exported your keys yet. Export them to keep them safe.,まだキーをエクスポートしていません。安全に残すためにエクスポートしてください。
-tool,uwExport,Export my keys,キーをエクスポート
-tool,uwLeave,Leave without saving,保存せずに離れる
 tool,g1Tap,You haven't added this key. Tap again to discard it.,このキーはまだ追加していません。破棄するにはもう一度タップしてください。
 tool,g1Back,You haven't added this key. Go back again to discard it.,このキーはまだ追加していません。破棄するにはもう一度戻ってください。
-tool,lockA,Lock,ロック
 tool,stepsA,Steps,手順
 tool,faqH,Questions,よくある質問
 tool,faqSafeT,Keeping your keys safe,リストを安全に保つには
@@ -240,10 +237,6 @@ tool,easyL,Key number that's easy to remember,覚えやすいキー番号
 tool,perY,Year,年
 tool,perM,Month,月
 tool,perQ,Quarter,四半期
-tool,verHT,What is the key number?,キー番号とは？
-tool,verH1,"If you export your keys, leave it as it is. 1keygen remembers it for you, and suggests the next number when you replace the key.",キーを書き出す場合は、そのままでかまいません。1keygen が代わりに覚え、キーを置き換えるときに次の番号を提案します。
-tool,verH2,"If you don't export, remember it with the key's name.",書き出さない場合は、キーの名前と一緒に覚えておいてください。
-tool,m_dupRm,"You removed a key with this name. To get it back, tap Undo in My keys.",この名前のキーは削除済みです。戻すには、マイキーで「元に戻す」をタップしてください。
 tool,oldK,Old key,古いキー
 tool,untilX,until your next export,次の書き出しまで
 tool,undo,Undo,元に戻す
@@ -252,7 +245,7 @@ tool,copyKeysL,Keys in this copy ({0}),このコピーのキー（{0}）
 tool,lkT,Your keys are locked,キーはロックされています
 tool,lkAuto,Locked after 5 minutes without use.,5 分間使われなかったためロックしました。
 tool,lkOn,Exported on {0}.,{0} に書き出し済み。
-tool,lkWarn,You haven't exported these keys yet. Don't close this page.,このキーはまだ書き出されていません。このページを閉じないでください。
+tool,lkWarn,Not exported yet. Don't close this page.,まだエクスポートされていません。このページを閉じないでください。
 tool,lockL,Type your sentence,文を入力してください
 tool,folY,Follows your pattern: year {0}.,あなたの方式：{0} 年。
 tool,folM,Follows your pattern: {0}.,あなたの方式：{0}。
